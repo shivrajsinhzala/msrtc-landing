@@ -304,6 +304,8 @@ const baseJsonLd: unknown[] = [
         <li><a href="https://rtc.shivrajsinh.in/timetables" target="_blank" rel="noopener">National Bus Timetables</a></li>
         <li><a href="https://gsrtc.shivrajsinh.in" target="_blank" rel="noopener">GSRTC Gujarat ST Info</a></li>
         <li><a href="https://transit.shivrajsinh.in" target="_blank" rel="noopener">Stopwatch Transit</a></li>
+        <li><a href="https://bijli.shivrajsinh.in/calculator/msedcl-mahavitaran-bill-calculator" target="_blank" rel="noopener">MSEDCL Mahavitaran Bill Calculator</a></li>
+        <li><a href="https://bijli.shivrajsinh.in/calculator/adani-electricity-mumbai-bill-calculator" target="_blank" rel="noopener">Adani Electricity Mumbai Calculator</a></li>
         <li><a href="/about">About This Site</a></li>
         <li><a href="/privacy">Privacy Policy</a></li>
         <li><a href="/sitemap-index.xml">Sitemap XML</a></li>
@@ -331,73 +333,109 @@ const baseJsonLd: unknown[] = [
     });
   }
 
-  // Maximum Revenue AdSense binding with document-order synchronization & unfilled collapse
-  function initAds() {
-    const slots = document.querySelectorAll('ins.adsbygoogle[data-ad-slot]');
-    if (!slots.length) return;
+  const MSRTC_AD_CLIENT = 'ca-pub-7164999486301748';
 
-    slots.forEach((slot) => {
-      const wrap = slot.closest('.ad-slot-wrap');
-
-      // 1. Cleanly collapse container when AdSense explicitly reports unfilled (prevents blank whitespace)
-      const observer = new MutationObserver(() => {
-        const status = slot.getAttribute('data-ad-status');
-        if (status === 'unfilled') {
-          if (wrap) {
-            wrap.hidden = true;
-            wrap.classList.add('ad-unfilled');
-            wrap.style.display = 'none';
-          }
-          observer.disconnect();
-        } else if (status === 'filled') {
-          if (wrap) wrap.classList.add('ad-filled');
-          observer.disconnect();
+  function observeAdOutcome(slot, wrap) {
+    const observer = new MutationObserver(() => {
+      const status = slot.getAttribute('data-ad-status');
+      if (status === 'unfilled') {
+        if (wrap) {
+          wrap.hidden = true;
+          wrap.classList.add('ad-unfilled');
+          wrap.style.display = 'none';
         }
-      });
-      observer.observe(slot, { attributes: true, attributeFilter: ['data-ad-status'] });
-
-      // 2. Collapse gracefully after 7s if blocked by ad-blocker
-      window.addEventListener('load', () => {
-        setTimeout(() => {
-          if (!slot.getAttribute('data-ad-status') && !slot.querySelector('iframe')) {
-            const scriptBlocked = !window.adsbygoogle?.loaded;
-            if (scriptBlocked && wrap) {
-              wrap.hidden = true;
-              wrap.classList.add('ad-unfilled');
-              wrap.style.display = 'none';
-            }
-          }
-        }, 7000);
-      }, { once: true });
-
-      if (slot.dataset.adsenseRequested === '1') return;
-      slot.dataset.adsenseRequested = '1';
-
-      // 3. Document-order queue matching: Auto Ads inserts <ins> elements into DOM dynamically.
-      // adsbygoogle.push({}) fills the FIRST unprocessed <ins> in document order.
-      // Waiting until this slot is the next one ensures manual high-RPM units always get filled.
-      const SIZE_ATTEMPTS = 120;
-      const pushInOrder = (attemptsLeft) => {
-        const all = [...document.querySelectorAll('ins.adsbygoogle')];
-        const next = all.find((n) => !n.getAttribute('data-adsbygoogle-status'));
-
-        if (next !== slot) {
-          if (attemptsLeft > 0) requestAnimationFrame(() => pushInOrder(attemptsLeft - 1));
-          return;
-        }
-
-        if (slot.getBoundingClientRect().width <= 0) {
-          if (attemptsLeft > 0) requestAnimationFrame(() => pushInOrder(attemptsLeft - 1));
-          return;
-        }
-
-        try {
-          (window.adsbygoogle = window.adsbygoogle || []).push({});
-        } catch {}
-      };
-
-      requestAnimationFrame(() => requestAnimationFrame(() => pushInOrder(SIZE_ATTEMPTS)));
+        observer.disconnect();
+      } else if (status === 'filled') {
+        if (wrap) wrap.classList.add('ad-filled');
+        observer.disconnect();
+      }
     });
+    observer.observe(slot, { attributes: true, attributeFilter: ['data-ad-status'] });
+
+    setTimeout(() => {
+      if (!slot.getAttribute('data-ad-status') && !slot.querySelector('iframe')) {
+        const scriptBlocked = !window.adsbygoogle?.loaded;
+        if (scriptBlocked && wrap) {
+          wrap.hidden = true;
+          wrap.classList.add('ad-unfilled');
+          wrap.style.display = 'none';
+        }
+      }
+    }, 8000);
+  }
+
+  function queueSlotPush(slot) {
+    if (slot.dataset.adsenseRequested === '1') return;
+    slot.dataset.adsenseRequested = '1';
+
+    const SIZE_ATTEMPTS = 360;
+    const pushInOrder = (attemptsLeft) => {
+      const all = [...document.querySelectorAll('ins.adsbygoogle')];
+      const next = all.find((n) => !n.getAttribute('data-adsbygoogle-status'));
+
+      if (next !== slot) {
+        if (attemptsLeft > 0) requestAnimationFrame(() => pushInOrder(attemptsLeft - 1));
+        return;
+      }
+
+      if (slot.getBoundingClientRect().width <= 0) {
+        if (attemptsLeft > 0) requestAnimationFrame(() => pushInOrder(attemptsLeft - 1));
+        return;
+      }
+
+      try {
+        (window.adsbygoogle = window.adsbygoogle || []).push({});
+      } catch {}
+    };
+
+    requestAnimationFrame(() => requestAnimationFrame(() => pushInOrder(SIZE_ATTEMPTS)));
+  }
+
+  function mountLazyAd(wrap) {
+    if (!wrap || wrap.dataset.adBuilt === '1' || wrap.classList.contains('ad-unfilled')) return;
+    const slotId = wrap.getAttribute('data-ad-slot');
+    if (!slotId) return;
+
+    wrap.dataset.adBuilt = '1';
+    const inner = wrap.querySelector('.ad-container-inner') || wrap;
+    const ins = document.createElement('ins');
+    ins.className = 'adsbygoogle';
+    ins.style.display = 'block';
+    ins.setAttribute('data-ad-client', MSRTC_AD_CLIENT);
+    ins.setAttribute('data-ad-slot', slotId);
+    ins.setAttribute('data-ad-format', wrap.getAttribute('data-ad-format') || 'auto');
+    ins.setAttribute('data-full-width-responsive', 'true');
+    inner.appendChild(ins);
+
+    observeAdOutcome(ins, wrap);
+    queueSlotPush(ins);
+  }
+
+  // Maximum Revenue AdSense binding with document-order synchronization, lazy below-fold mounting & unfilled collapse
+  function initAds() {
+    document.querySelectorAll('ins.adsbygoogle[data-ad-slot]').forEach((slot) => {
+      const wrap = slot.closest('.ad-slot-wrap');
+      observeAdOutcome(slot, wrap);
+      queueSlotPush(slot);
+    });
+
+    const lazyWraps = [...document.querySelectorAll('.ad-slot-wrap[data-ad-lazy="1"][data-ad-slot]')];
+    if (!lazyWraps.length) return;
+
+    if (!('IntersectionObserver' in window)) {
+      lazyWraps.forEach(mountLazyAd);
+      return;
+    }
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        io.unobserve(entry.target);
+        mountLazyAd(entry.target);
+      });
+    }, { rootMargin: '750px 0px' });
+
+    lazyWraps.forEach((wrap) => io.observe(wrap));
   }
 
   if (document.readyState === 'loading') {

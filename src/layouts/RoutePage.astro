@@ -62,8 +62,14 @@ const {
 const tel = (n: string) => n.replace(/[^0-9]/g, '');
 
 const startingPrice = fares[0]?.price || '₹200';
-const title = `${originCity} to ${destinationCity} Bus Timetable, Ticket Price & Timing (${startingPrice}) — MSRTC`;
-const metaDesc = `${originCity} to ${destinationCity} MSRTC bus guide: about ${distanceKm} km, ${durationHours}, ${frequency.toLowerCase()}. Indicative timings, fares from ${startingPrice}, and station enquiry numbers.`;
+const rawTitle = `${originCity} to ${destinationCity} Bus Time Table & Fare (${startingPrice}) — MSRTC`;
+const title = rawTitle.length <= 60
+  ? rawTitle
+  : `${originCity} to ${destinationCity} Bus Time Table & Fare`;
+const fullDesc = `${originCity} to ${destinationCity} MSRTC bus timings & fares from ${startingPrice}. First bus ${firstBus}, last ${lastBus} (${durationHours}, ${frequency.toLowerCase()}).`;
+const metaDesc = fullDesc.length <= 160
+  ? fullDesc
+  : `${originCity} to ${destinationCity} MSRTC bus timings, fares from ${startingPrice}. First ${firstBus}, last ${lastBus} (${durationHours}).`;
 const quickAnswer = `${originCity} to ${destinationCity} is about ${distanceKm} km by MSRTC bus and takes ${durationHours} via ${highway}. Buses run ${frequency.toLowerCase()}, with first departure at ${firstBus} and last at ${lastBus}. Fares start from ${startingPrice}. Official helpline: 1800-22-1250.`;
 
 const breadcrumbs = [
@@ -272,6 +278,28 @@ const jsonLd = [
           </div>
         ))}
       </div>
+
+      {(() => {
+        const hasShivneri = fares.some((f) => f.type.toLowerCase().includes('shivneri') || f.type.toLowerCase().includes('volvo'));
+        const hasShivshahi = fares.some((f) => f.type.toLowerCase().includes('shivshahi'));
+        if (!hasShivneri && !hasShivshahi) return null;
+        return (
+          <p style="font-size:0.85rem;color:var(--slate-muted);margin-top:0.75rem;">
+            Guide links:{' '}
+            {hasShivneri && (
+              <a href="/shivneri-volvo-bus-timings-booking-fare" style="color:var(--primary-blue);font-weight:600;text-decoration:none;">
+                Shivneri Bus Booking &amp; Timings
+              </a>
+            )}
+            {hasShivneri && hasShivshahi && ' · '}
+            {hasShivshahi && (
+              <a href="/shivshahi-bus-ticket-price-time-table" style="color:var(--primary-blue);font-weight:600;text-decoration:none;">
+                Shivshahi AC Bus Booking &amp; Fares
+              </a>
+            )}
+          </p>
+        );
+      })()}
     </section>
 
     <!-- Corridor Overview & Travel Guide -->
@@ -316,7 +344,7 @@ const jsonLd = [
     </section>
 
     <!-- Mid-Content Ad Slot -->
-    <AdSlot slotId="5213571252" label="Advertisement" />
+    <AdSlot slotId="5213571252" label="Advertisement" lazy={true} />
 
     <!-- Frequently Asked Questions -->
     <section aria-labelledby="faq-heading" style="margin:2.5rem 0;">
@@ -334,7 +362,7 @@ const jsonLd = [
     </section>
 
     <!-- Pre-Footer High-Impact Bottom Ad Slot -->
-    <AdSlot slotId="4042767848" label="Sponsored" />
+    <AdSlot slotId="4042767848" label="Sponsored" lazy={true} />
 
     <!-- Sibling Routes Grid -->
     {siblingRoutes.length > 0 && (
