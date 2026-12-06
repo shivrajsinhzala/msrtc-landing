@@ -21,9 +21,24 @@ const tel = (n: string) => n.replace(/[^0-9]/g, '');
 const primaryStand = stands[0];
 const primaryNumber = primaryStand.numbers[0];
 
-const title = `${cityName} Bus Stand Enquiry Number & Timings — MSRTC`;
-const description = `Find MSRTC ${cityName} bus stand enquiry phone numbers (${stands.length} stand${multi ? 's' : ''}), station master contacts, 24x7 helpline (1800-22-1250) & bus timings.`;
-const quickAnswer = `The main listed MSRTC enquiry number for ${cityName} is ${primaryNumber}, at ${primaryStand.label}. If the line is busy or unanswered, call the MSRTC toll-free helpline on 1800-22-1250.`;
+const getTerminalLandmark = (label: string, city: string): string => {
+  const escaped = city.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const parenMatch = label.match(/\(([^)]+)\)/);
+  let cleaned = label
+    .replace(/\([^)]*\)/g, '')
+    .replace(new RegExp(`\\b${escaped}\\b`, 'gi'), '')
+    .replace(/\b(Central|General|Main|District|City|New|Old)\b/gi, '')
+    .replace(/\b(Roadways|ST|RTC|MSRTC)\b/gi, '')
+    .replace(/\bBus\s*(Stand|Station|Terminal|Depot)\b/gi, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (!cleaned && parenMatch && !/mahamandal|division/i.test(parenMatch[1])) {
+    cleaned = parenMatch[1].trim();
+  }
+  return cleaned && cleaned.length >= 3 && cleaned.length <= 18 ? cleaned : '';
+};
+
+const landmark = getTerminalLandmark(primaryStand.label, cityName);
 
 // Connected express routes originating or ending at this depot
 const connectedRoutes = ROUTES.filter(
@@ -33,6 +48,28 @@ const connectedRoutes = ROUTES.filter(
     r.originCity.toLowerCase().includes(cityName.toLowerCase()) ||
     r.destinationCity.toLowerCase().includes(cityName.toLowerCase())
 );
+
+const titleCandidates = landmark
+  ? [
+      `${cityName} ${landmark} Bus Stand Contact Number — MSRTC`,
+      `${cityName} ${landmark} Bus Stand Contact Number`,
+      `${cityName} Bus Stand Enquiry Number & Timings — MSRTC`,
+    ]
+  : [
+      `${cityName} Bus Stand Enquiry Number & Timings — MSRTC`,
+      `${cityName} Bus Stand Contact Number & Timings`,
+    ];
+const title = titleCandidates.find((t) => t.length <= 60) || `${cityName} Bus Stand Enquiry Number & Timings — MSRTC`;
+
+const standSummary = stands.slice(0, 2).map((s) => s.label).join(', ') + (stands.length > 2 ? ` & ${stands.length - 2} more` : '');
+const routeHint = connectedRoutes.length > 0 ? `, ${connectedRoutes.length} route timings` : '';
+const descCandidates = [
+  `${standSummary} (${primaryNumber}) — MSRTC ${cityName} bus stand enquiry phone${routeHint} & 24x7 helpline 1800-22-1250.`,
+  `Call ${primaryStand.label} (${primaryNumber}) for MSRTC ${cityName} ST stand enquiry${routeHint} & helpline 1800-22-1250.`,
+  `Find MSRTC ${cityName} bus stand enquiry phone (${primaryNumber}), ${stands.length} stand${multi ? 's' : ''}, 1800-22-1250 helpline & timings.`,
+];
+const description = descCandidates.find((d) => d.length <= 160) || descCandidates[2].slice(0, 157) + '...';
+const quickAnswer = `The main listed MSRTC enquiry number for ${cityName} is ${primaryNumber}, at ${primaryStand.label}. If the line is busy or unanswered, call the MSRTC toll-free helpline on 1800-22-1250.`;
 
 const breadcrumbs = [
   { label: 'Bus Stations', href: '/stations' },

@@ -52,8 +52,8 @@ export const GUIDES = [
   {
     slug: 'msrtc-bus-fare',
     navLabel: 'MSRTC bus fare & concessions',
-    title: 'MSRTC Bus Fare: Shivshahi Ticket Price & Concessions',
-    description: 'How MSRTC bus fares work across Parivartan, Hirkani, Shivshahi and Shivneri, plus the July 2026 fare revision, Mahila Samman and senior citizen concessions.',
+    title: 'MSRTC Bus Fare 2026: Ticket Price, Hike & 50% Concession',
+    description: 'MSRTC ST ticket price after the July 2026 13.56% fare revision: Lal Pari, Hirkani, Shivshahi AC & Shivneri Volvo rates, 50% Women & free 75+ senior travel.',
     h1: 'MSRTC bus fare chart, Shivshahi ticket prices & concessions',
     bodyHtml: `
       <p>MSRTC (Maharashtra State Road Transport Corporation) determines ticket prices using a regulated distance-based tariff structure approved by the Maharashtra State Transport Authority. Your ticket fare depends on the distance travelled, the bus class, road toll charges, and government welfare concessions.</p>
@@ -70,6 +70,17 @@ export const GUIDES = [
         <tr><td><strong>Shivshahi Sleeper</strong></td><td>Air-conditioned sleeper coach for overnight intercity routes</td><td>~1.65x Ordinary fare</td></tr>
         <tr><td><strong>Shivneri (Volvo / Scania)</strong></td><td>Premium multi-axle AC Volvo coaches on express corridors (Mumbai–Pune)</td><td>Premium fixed-slab pricing</td></tr>
         <tr><td><strong>E-Shivneri (Electric AC)</strong></td><td>100% electric premium AC coaches operating on the Mumbai–Pune Expressway</td><td>Same as Shivneri Volvo</td></tr>
+      </table>
+
+      <h2>Indicative Route Fare Examples</h2>
+      <p>Representative starting fares across major Maharashtra ST corridors (verify live fares before booking due to toll &amp; July 2026 tariff updates):</p>
+      <table>
+        <tr><th>Route Corridor</th><th>Ordinary Lal Pari</th><th>AC Shivshahi / Shivneri</th><th>Full Timetable</th></tr>
+        <tr><td><strong>Pune ⇄ Mumbai</strong></td><td>₹210</td><td>₹360 (Shivshahi) / ₹520 (Shivneri)</td><td><a href="/routes/pune-to-mumbai-bus-time-table">View timings</a></td></tr>
+        <tr><td><strong>Solapur ⇄ Pune</strong></td><td>₹340</td><td>₹550 (AC Shivshahi)</td><td><a href="/routes/solapur-to-pune-bus-time-table">View timings</a></td></tr>
+        <tr><td><strong>Mumbai ⇄ Nashik</strong></td><td>₹220</td><td>₹360 (Shivshahi AC)</td><td><a href="/routes/mumbai-to-nashik-bus-time-table">View timings</a></td></tr>
+        <tr><td><strong>Pune ⇄ Shirdi</strong></td><td>₹280</td><td>₹460 (AC Shivshahi)</td><td><a href="/routes/pune-to-shirdi-bus-time-table">View timings</a></td></tr>
+        <tr><td><strong>Nagpur ⇄ Pune</strong></td><td>₹920</td><td>₹1,450 (Shivshahi) / ₹1,750 (Sleeper)</td><td><a href="/routes/nagpur-to-pune-bus-time-table">View timings</a></td></tr>
       </table>
 
       <h2>Government Welfare Concessions & Travel Schemes</h2>
@@ -93,8 +104,8 @@ export const GUIDES = [
   {
     slug: 'msrtc-online-ticket-booking',
     navLabel: 'MSRTC online ticket booking',
-    title: 'MSRTC Online Ticket Booking: How to Book ST Bus Tickets',
-    description: 'Step-by-step guide to booking MSRTC bus tickets online on the official reservation portal and mobile app, with seat selection, payment and cancellations.',
+    title: 'MSRTC Online Ticket Booking 2026: Official App & Portal',
+    description: 'Book MSRTC ST, Shivshahi & Shivneri bus tickets online on npublic.msrtcors.com or mobile app. Seat selection, Mahila Samman 50% discount & cancellation guide.',
     h1: 'MSRTC online ticket booking guide',
     bodyHtml: `
       <p>MSRTC offers online advance seat reservation for intercity and long-distance buses through its official portal and mobile app. The portal shows the booking window and available seats for your travel date.</p>
@@ -210,8 +221,8 @@ export const GUIDES = [
   {
     slug: 'shivneri-volvo-bus-timings-booking-fare',
     navLabel: 'Shivneri bus booking, Volvo timings & fares',
-    title: 'Shivneri Bus Booking, Timings & Fare — MSRTC Pune–Mumbai',
-    description: 'MSRTC Shivneri bus booking & E-Shivneri timings: Mumbai Dadar–Pune Swargate 24x7 schedule, AC Volvo fares, boarding points & online ticket reservation.',
+    title: 'Shivneri Bus Booking, Timings & Fare: Mumbai–Pune 24x7',
+    description: 'MSRTC Shivneri & E-Shivneri AC Volvo booking: Mumbai Dadar–Pune Swargate every 15–20 mins (24x7), fares ₹510–₹560, boarding stops & online seat reservation.',
     h1: 'MSRTC Shivneri Bus Booking, Volvo Timings & Ticket Fares',
     bodyHtml: `
       <p><strong>MSRTC Shivneri</strong> (शिवनेरी बस) is the flagship multi-axle luxury coach service of Maharashtra State Road Transport Corporation. Running non-stop primarily along the Yashwantrao Chavan Mumbai–Pune Expressway, Shivneri bus booking lets passengers reserve Volvo, Scania, and electric <strong>E-Shivneri</strong> AC seats round-the-clock.</p>
@@ -253,8 +264,8 @@ export const GUIDES = [
   {
     slug: 'msrtc-bus-pass-concessions-students-senior-citizens',
     navLabel: 'MSRTC bus pass & travel concessions',
-    title: 'MSRTC Bus Pass & Travel Concessions: Students & Seniors Guide',
-    description: 'Complete guide to MSRTC bus passes, monthly student pass schemes, Mahila Samman 50% discount, and 100% free travel for 75+ senior citizens in Maharashtra.',
+    title: 'MSRTC Bus Pass & Free Travel Concessions (2026 Guide)',
+    description: 'Complete MSRTC 2026 concession guide: 50% Mahila Samman for women, 100% free travel for 75+ senior citizens, 66.67% student monthly pass & Divyangjan rules.',
     h1: 'MSRTC Bus Pass Online, Student Passes & Travel Concession Schemes',
     bodyHtml: `
       <p>Maharashtra State Road Transport Corporation provides statutory social welfare concessions and subsidized bus passes for students, senior citizens, female commuters, persons with disabilities, and state awardees. Understanding the eligibility criteria and documentation requirements ensures seamless travel across Maharashtra.</p>

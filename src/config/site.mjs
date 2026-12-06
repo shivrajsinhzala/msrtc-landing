@@ -1,7 +1,7 @@
 export const SITE = 'https://msrtc.shivrajsinh.in';
 
 // Bump when page content really changes: drives visible dates, dateModified and sitemap lastmod.
-export const LAST_UPDATED = '2026-11-05';
+export const LAST_UPDATED = '2026-12-06';
 
 // Latest fare revision we can cite. Route fares in routes.data.mjs have NOT been re-priced against it.
 export const FARE_REVISION = {
