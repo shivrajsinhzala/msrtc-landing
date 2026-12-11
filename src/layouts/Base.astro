@@ -26,6 +26,7 @@ const AD_CLIENT = SITE_CONFIG.adClient;
 const GA_ID = SITE_CONFIG.gaId;
 const canonical = `${SITE}${path}`;
 const shareImage = `${SITE}/images/hero-msrtc.jpg`;
+const metaDesc = description.length > 160 ? `${description.slice(0, 157).replace(/\s+\S*$/, '')}...` : description;
 
 // The bus operator is its own entity: this site is an independent publisher that writes about it.
 const msrtcEntity = {
@@ -99,7 +100,7 @@ const baseJsonLd: unknown[] = [
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>{title}</title>
-<meta name="description" content={description} />
+<meta name="description" content={metaDesc} />
 <meta name="keywords" content={keywords} />
 <meta name="google-adsense-account" content={AD_CLIENT} />
 
@@ -338,8 +339,8 @@ const baseJsonLd: unknown[] = [
 
   function observeAdOutcome(slot, wrap) {
     const observer = new MutationObserver(() => {
-      const status = slot.getAttribute('data-ad-status');
-      if (status === 'unfilled') {
+      const status = (slot.getAttribute('data-ad-status') || '').toLowerCase();
+      if (status === 'unfilled' || status === 'unfill-optimized' || status.indexOf('unfill') === 0) {
         if (wrap) {
           wrap.hidden = true;
           wrap.classList.add('ad-unfilled');
@@ -347,7 +348,11 @@ const baseJsonLd: unknown[] = [
         }
         observer.disconnect();
       } else if (status === 'filled') {
-        if (wrap) wrap.classList.add('ad-filled');
+        if (wrap) {
+          wrap.hidden = false;
+          wrap.style.display = '';
+          wrap.classList.add('ad-filled');
+        }
         observer.disconnect();
       }
     });
@@ -370,26 +375,21 @@ const baseJsonLd: unknown[] = [
     slot.dataset.adsenseRequested = '1';
 
     const SIZE_ATTEMPTS = 360;
-    const pushInOrder = (attemptsLeft) => {
-      const all = [...document.querySelectorAll('ins.adsbygoogle')];
-      const next = all.find((n) => !n.getAttribute('data-adsbygoogle-status'));
-
-      if (next !== slot) {
-        if (attemptsLeft > 0) requestAnimationFrame(() => pushInOrder(attemptsLeft - 1));
-        return;
-      }
+    const pushSlot = (attemptsLeft) => {
+      if (slot.dataset.pushed === '1' || slot.getAttribute('data-adsbygoogle-status')) return;
 
       if (slot.getBoundingClientRect().width <= 0) {
-        if (attemptsLeft > 0) requestAnimationFrame(() => pushInOrder(attemptsLeft - 1));
+        if (attemptsLeft > 0) requestAnimationFrame(() => pushSlot(attemptsLeft - 1));
         return;
       }
 
+      slot.dataset.pushed = '1';
       try {
         (window.adsbygoogle = window.adsbygoogle || []).push({});
       } catch {}
     };
 
-    requestAnimationFrame(() => requestAnimationFrame(() => pushInOrder(SIZE_ATTEMPTS)));
+    requestAnimationFrame(() => requestAnimationFrame(() => pushSlot(SIZE_ATTEMPTS)));
   }
 
   function mountLazyAd(wrap) {

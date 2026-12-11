@@ -64,6 +64,10 @@ const AD_CLIENT = 'ca-pub-7164999486301748';
     min-height: 100px;
   }
 
+  .ad-slot-wrap:has(ins.adsbygoogle[data-ad-status^="unfill"]) {
+    display: none !important;
+  }
+
   .ad-slot-wrap.ad-filled .ad-container-inner {
     min-height: 0;
   }
