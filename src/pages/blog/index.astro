@@ -1,0 +1,15 @@
+---
+import GuidePage from '../../layouts/GuidePage.astro';
+import { POSTS, formatDate, readMinutes } from '../../data/posts.mjs';
+
+/** The blog hub: every published post, newest first. */
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const bodyHtml = `<p class="lead">Practical, regularly updated guides for travelling on MSRTC (Lalpari, Shivneri, Shivshahi and e-Shivai) buses across Maharashtra.</p>` + (POSTS.length
+  ? `<ul style="list-style:none;padding:0">${POSTS.map((p) => `<li style="padding:1rem 0;border-bottom:1px solid var(--border)"><a href="/blog/${p.slug}"><strong>${esc(p.h1 || p.title)}</strong></a><br><span style="font-size:.85rem;color:var(--slate)">${formatDate(p.published)} · ${readMinutes(p)} min read</span><br>${esc(p.description)}</li>`).join('')}</ul>`
+  : '<p>New posts are on the way.</p>');
+---
+<GuidePage
+  guide={{ slug: 'blog', title: 'MSRTC Blog: Maharashtra ST Bus Travel Guides & Tips', description: 'Practical guides for travelling on MSRTC buses in Maharashtra: routes, bus types, booking, concessions, festival travel and depot information.', h1: 'MSRTC blog', bodyHtml }}
+  path="/blog"
+  otherGuides={[]}
+/>

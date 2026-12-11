@@ -1,0 +1,25 @@
+---
+import GuidePage from '../../layouts/GuidePage.astro';
+import { POSTS, formatDate, readMinutes, postHtml } from '../../data/posts.mjs';
+
+/** One blog post (src/data/posts/<slug>.json), in the same layout as the guide pages. */
+export function getStaticPaths() {
+  return POSTS.map((post) => ({ params: { slug: post.slug }, props: { post } }));
+}
+const { post } = Astro.props;
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const meta = `<p style="font-size:.88rem;color:var(--slate);margin:0 0 1rem">Published ${formatDate(post.published)}${post.modified && post.modified !== post.published ? ` · Updated ${formatDate(post.modified)}` : ''} · ${readMinutes(post)} min read</p><p class="lead">${esc(post.lede)}</p>`;
+const sources = post.sources?.length
+  ? `<h2>Sources</h2><ul>${post.sources.map((s) => `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.label)}</a></li>`).join('')}</ul>`
+  : '';
+const otherGuides = [
+  ...(post.related || []),
+  ...POSTS.filter((p) => p.slug !== post.slug).slice(0, 4).map((p) => ({ href: `/blog/${p.slug}`, label: p.h1 || p.title })),
+  { href: '/blog', label: 'All MSRTC blog posts' },
+];
+---
+<GuidePage
+  guide={{ slug: `blog/${post.slug}`, title: post.title, description: post.description, h1: esc(post.h1 || post.title), bodyHtml: meta + postHtml(post.body) + sources, faq: post.faq || [] }}
+  path={`/blog/${post.slug}`}
+  otherGuides={otherGuides}
+/>
