@@ -1,13 +1,15 @@
 export const SITE = 'https://msrtc.shivrajsinh.in';
 
 // Bump when page content really changes: drives visible dates, dateModified and sitemap lastmod.
-export const LAST_UPDATED = '2026-12-06';
+export const LAST_UPDATED = '2026-12-12';
 
-// Latest fare revision we can cite. Route fares in routes.data.mjs have NOT been re-priced against it.
+// Latest fare revision. Route fares in routes.data.mjs were re-priced against it on 12 Dec 2026:
+// Mumbai-Pune and Pune-Kolhapur are exact portal fares, the rest use the per-stage rates.
 export const FARE_REVISION = {
   label: '13.56% fare revision approved by the State Transport Authority, effective 18 July 2026',
   sourceName: 'PTI via Free Press Journal',
   sourceUrl: 'https://www.freepressjournal.in/mumbai/maharashtra-approves-1356-msrtc-bus-fare-hike-effective-july-18',
+  checkedOn: '12 December 2026',
 };
 
 export const SITE_CONFIG = {

@@ -21,19 +21,19 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹210"
+        "price": "₹315"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹360"
+        "price": "₹460"
       },
       {
         "type": "Shivneri AC Volvo (2x2)",
-        "price": "₹520"
+        "price": "₹615"
       },
       {
         "type": "E-Shivneri (Electric AC)",
-        "price": "₹520"
+        "price": "₹615"
       }
     ],
     "highlights": [
@@ -65,19 +65,19 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹210"
+        "price": "₹315"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹360"
+        "price": "₹460"
       },
       {
         "type": "Shivneri AC Volvo",
-        "price": "₹520"
+        "price": "₹615"
       },
       {
         "type": "E-Shivneri (Electric)",
-        "price": "₹520"
+        "price": "₹615"
       }
     ],
     "highlights": [
@@ -108,15 +108,15 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹290"
+        "price": "₹400"
       },
       {
         "type": "Semi-Luxury (Hirkani)",
-        "price": "₹380"
+        "price": "₹480"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹480"
+        "price": "₹495"
       }
     ],
     "highlights": [
@@ -147,7 +147,7 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹340"
+        "price": "₹455"
       },
       {
         "type": "AC Shivshahi",
@@ -186,11 +186,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹280"
+        "price": "₹390"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹460"
+        "price": "₹485"
       }
     ],
     "highlights": [
@@ -221,15 +221,15 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹320"
+        "price": "₹455"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹520"
+        "price": "₹570"
       },
       {
         "type": "AC Shivneri Volvo",
-        "price": "₹750"
+        "price": "₹620"
       }
     ],
     "highlights": [
@@ -260,11 +260,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹360"
+        "price": "₹500"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹620"
+        "price": "₹625"
       }
     ],
     "highlights": [
@@ -295,11 +295,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹210"
+        "price": "₹295"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹350"
+        "price": "₹370"
       }
     ],
     "highlights": [
@@ -330,11 +330,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹340"
+        "price": "₹480"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹550"
+        "price": "₹595"
       }
     ],
     "highlights": [
@@ -365,7 +365,7 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹200"
+        "price": "₹275"
       },
       {
         "type": "AC Shivshahi",
@@ -404,11 +404,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Parivartan Ordinary",
-        "price": "₹220"
+        "price": "₹330"
       },
       {
         "type": "Shivshahi AC (2x2)",
-        "price": "₹360"
+        "price": "₹410"
       }
     ],
     "highlights": [
@@ -439,11 +439,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Parivartan Ordinary",
-        "price": "₹115"
+        "price": "₹170"
       },
       {
         "type": "Shivshahi AC (2x2)",
-        "price": "₹185"
+        "price": "₹215"
       }
     ],
     "highlights": [
@@ -474,11 +474,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Parivartan Ordinary",
-        "price": "₹310"
+        "price": "₹455"
       },
       {
         "type": "Shivshahi AC (2x2)",
-        "price": "₹490"
+        "price": "₹570"
       }
     ],
     "highlights": [
@@ -509,11 +509,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Parivartan Ordinary",
-        "price": "₹470"
+        "price": "₹730"
       },
       {
         "type": "Shivshahi AC (2x2)",
-        "price": "₹740"
+        "price": "₹910"
       },
       {
         "type": "Shivneri Volvo",
@@ -548,11 +548,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Parivartan Ordinary",
-        "price": "₹140"
+        "price": "₹230"
       },
       {
         "type": "Shivshahi AC (2x2)",
-        "price": "₹225"
+        "price": "₹285"
       }
     ],
     "highlights": [
@@ -583,11 +583,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹280"
+        "price": "₹390"
       },
       {
         "type": "AC Shivshahi (2x2)",
-        "price": "₹460"
+        "price": "₹485"
       }
     ],
     "highlights": [
@@ -618,7 +618,7 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹340"
+        "price": "₹455"
       },
       {
         "type": "AC Shivshahi",
@@ -657,15 +657,15 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹320"
+        "price": "₹455"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹520"
+        "price": "₹570"
       },
       {
         "type": "AC Shivneri Volvo",
-        "price": "₹750"
+        "price": "₹620"
       }
     ],
     "highlights": [
@@ -696,11 +696,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹340"
+        "price": "₹480"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹550"
+        "price": "₹595"
       }
     ],
     "highlights": [
@@ -731,11 +731,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹210"
+        "price": "₹295"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹350"
+        "price": "₹370"
       }
     ],
     "highlights": [
@@ -766,11 +766,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Parivartan Ordinary",
-        "price": "₹310"
+        "price": "₹455"
       },
       {
         "type": "Shivshahi AC (2x2)",
-        "price": "₹490"
+        "price": "₹570"
       }
     ],
     "highlights": [
@@ -801,11 +801,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹185"
+        "price": "₹230"
       },
       {
         "type": "Semi-Luxury (Hirkani)",
-        "price": "₹240"
+        "price": "₹275"
       },
       {
         "type": "AC Shivshahi",
@@ -840,11 +840,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹185"
+        "price": "₹230"
       },
       {
         "type": "Semi-Luxury (Hirkani)",
-        "price": "₹240"
+        "price": "₹275"
       },
       {
         "type": "AC Shivshahi",
@@ -879,11 +879,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Parivartan Ordinary",
-        "price": "₹230"
+        "price": "₹340"
       },
       {
         "type": "Shivshahi AC (2x2)",
-        "price": "₹375"
+        "price": "₹425"
       }
     ],
     "highlights": [
@@ -914,11 +914,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Parivartan Ordinary",
-        "price": "₹230"
+        "price": "₹340"
       },
       {
         "type": "Shivshahi AC (2x2)",
-        "price": "₹375"
+        "price": "₹425"
       }
     ],
     "highlights": [
@@ -949,19 +949,19 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹210"
+        "price": "₹315"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹360"
+        "price": "₹460"
       },
       {
         "type": "Shivneri AC Volvo",
-        "price": "₹520"
+        "price": "₹615"
       },
       {
         "type": "E-Shivneri (Electric AC)",
-        "price": "₹520"
+        "price": "₹615"
       }
     ],
     "highlights": [
@@ -992,19 +992,19 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹210"
+        "price": "₹315"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹360"
+        "price": "₹460"
       },
       {
         "type": "Shivneri AC Volvo",
-        "price": "₹520"
+        "price": "₹615"
       },
       {
         "type": "E-Shivneri (Electric)",
-        "price": "₹520"
+        "price": "₹615"
       }
     ],
     "highlights": [
@@ -1035,15 +1035,15 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹420"
+        "price": "₹625"
       },
       {
         "type": "Semi-Luxury (Hirkani)",
-        "price": "₹540"
+        "price": "₹750"
       },
       {
         "type": "Shivshahi AC (2x2)",
-        "price": "₹670"
+        "price": "₹780"
       }
     ],
     "highlights": [
@@ -1074,15 +1074,15 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹420"
+        "price": "₹625"
       },
       {
         "type": "Semi-Luxury (Hirkani)",
-        "price": "₹540"
+        "price": "₹750"
       },
       {
         "type": "Shivshahi AC (2x2)",
-        "price": "₹670"
+        "price": "₹780"
       }
     ],
     "highlights": [
@@ -1113,11 +1113,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹310"
+        "price": "₹445"
       },
       {
         "type": "AC Shivshahi (2x2)",
-        "price": "₹510"
+        "price": "₹555"
       }
     ],
     "highlights": [
@@ -1148,11 +1148,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹480"
+        "price": "₹730"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹720"
+        "price": "₹910"
       },
       {
         "type": "Shivneri AC Volvo",
@@ -1188,15 +1188,15 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹290"
+        "price": "₹400"
       },
       {
         "type": "Semi-Luxury Hirkani",
-        "price": "₹370"
+        "price": "₹480"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹480"
+        "price": "₹495"
       }
     ],
     "highlights": [
@@ -1228,15 +1228,15 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹920"
+        "price": "₹1,355"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹1,450"
+        "price": "₹1,690"
       },
       {
         "type": "AC Sleeper",
-        "price": "₹1,750"
+        "price": "₹1,825"
       }
     ],
     "highlights": [
@@ -1268,15 +1268,15 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹920"
+        "price": "₹1,355"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹1,450"
+        "price": "₹1,690"
       },
       {
         "type": "AC Sleeper",
-        "price": "₹1,750"
+        "price": "₹1,825"
       }
     ],
     "highlights": [
@@ -1308,11 +1308,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹440"
+        "price": "₹640"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹680"
+        "price": "₹795"
       },
       {
         "type": "Shivneri AC Volvo",
@@ -1348,11 +1348,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹440"
+        "price": "₹640"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹680"
+        "price": "₹795"
       },
       {
         "type": "Shivneri AC Volvo",
@@ -1388,11 +1388,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹310"
+        "price": "₹435"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹490"
+        "price": "₹540"
       }
     ],
     "highlights": [
@@ -1424,7 +1424,7 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹195"
+        "price": "₹260"
       },
       {
         "type": "AC Shivshahi",
@@ -1460,7 +1460,7 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹145"
+        "price": "₹180"
       },
       {
         "type": "AC Shivshahi",
@@ -1496,11 +1496,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹255"
+        "price": "₹365"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹410"
+        "price": "₹455"
       }
     ],
     "highlights": [
@@ -1532,15 +1532,15 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹245"
+        "price": "₹400"
       },
       {
         "type": "Hirkani Asiad",
-        "price": "₹330"
+        "price": "₹480"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹410"
+        "price": "₹495"
       }
     ],
     "highlights": [
@@ -1572,15 +1572,15 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹245"
+        "price": "₹400"
       },
       {
         "type": "Hirkani Asiad",
-        "price": "₹330"
+        "price": "₹480"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹410"
+        "price": "₹495"
       }
     ],
     "highlights": [
@@ -1612,15 +1612,15 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹420"
+        "price": "₹685"
       },
       {
         "type": "Hirkani Asiad",
-        "price": "₹550"
+        "price": "₹820"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹680"
+        "price": "₹850"
       }
     ],
     "highlights": [
@@ -1652,15 +1652,15 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹420"
+        "price": "₹685"
       },
       {
         "type": "Hirkani Asiad",
-        "price": "₹550"
+        "price": "₹820"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹680"
+        "price": "₹850"
       }
     ],
     "highlights": [
@@ -1692,11 +1692,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹340"
+        "price": "₹570"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹480"
+        "price": "₹710"
       }
     ],
     "highlights": [
@@ -1728,11 +1728,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹340"
+        "price": "₹570"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹480"
+        "price": "₹710"
       }
     ],
     "highlights": [
@@ -1764,11 +1764,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹55"
+        "price": "₹90"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹80"
+        "price": "₹115"
       }
     ],
     "highlights": [
@@ -1800,11 +1800,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹55"
+        "price": "₹90"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹80"
+        "price": "₹115"
       }
     ],
     "highlights": [
@@ -1836,11 +1836,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹330"
+        "price": "₹545"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹470"
+        "price": "₹680"
       }
     ],
     "highlights": [
@@ -1872,11 +1872,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹330"
+        "price": "₹545"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹470"
+        "price": "₹680"
       }
     ],
     "highlights": [
@@ -1908,7 +1908,7 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹50"
+        "price": "₹80"
       }
     ],
     "highlights": [
@@ -1940,7 +1940,7 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹50"
+        "price": "₹80"
       }
     ],
     "highlights": [
@@ -1972,11 +1972,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹510"
+        "price": "₹845"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹720"
+        "price": "₹1,050"
       }
     ],
     "highlights": [
@@ -2008,11 +2008,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹510"
+        "price": "₹845"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹720"
+        "price": "₹1,050"
       }
     ],
     "highlights": [
@@ -2044,11 +2044,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹610"
+        "price": "₹1,015"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹860"
+        "price": "₹1,265"
       }
     ],
     "highlights": [
@@ -2080,11 +2080,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹610"
+        "price": "₹1,015"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹860"
+        "price": "₹1,265"
       }
     ],
     "highlights": [
@@ -2116,7 +2116,7 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹35"
+        "price": "₹55"
       }
     ],
     "highlights": [
@@ -2148,7 +2148,7 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹35"
+        "price": "₹55"
       }
     ],
     "highlights": [
@@ -2180,11 +2180,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹490"
+        "price": "₹800"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹690"
+        "price": "₹995"
       }
     ],
     "highlights": [
@@ -2216,11 +2216,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹490"
+        "price": "₹800"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹690"
+        "price": "₹995"
       }
     ],
     "highlights": [
@@ -2252,11 +2252,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹395"
+        "price": "₹650"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹560"
+        "price": "₹810"
       }
     ],
     "highlights": [
@@ -2288,11 +2288,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹395"
+        "price": "₹650"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹560"
+        "price": "₹810"
       }
     ],
     "highlights": [
@@ -2324,11 +2324,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹520"
+        "price": "₹845"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹730"
+        "price": "₹1,050"
       }
     ],
     "highlights": [
@@ -2360,11 +2360,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹520"
+        "price": "₹845"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹730"
+        "price": "₹1,050"
       }
     ],
     "highlights": [
@@ -2396,11 +2396,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹375"
+        "price": "₹615"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹530"
+        "price": "₹765"
       }
     ],
     "highlights": [
@@ -2432,11 +2432,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹375"
+        "price": "₹615"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹530"
+        "price": "₹765"
       }
     ],
     "highlights": [
@@ -2468,11 +2468,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹120"
+        "price": "₹195"
       },
       {
         "type": "Hirkani Asiad",
-        "price": "₹165"
+        "price": "₹230"
       }
     ],
     "highlights": [
@@ -2504,11 +2504,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹120"
+        "price": "₹195"
       },
       {
         "type": "Hirkani Asiad",
-        "price": "₹165"
+        "price": "₹230"
       }
     ],
     "highlights": [
@@ -2540,11 +2540,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹140"
+        "price": "₹240"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹195"
+        "price": "₹300"
       }
     ],
     "highlights": [
@@ -2576,11 +2576,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹140"
+        "price": "₹240"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹195"
+        "price": "₹300"
       }
     ],
     "highlights": [
@@ -2612,11 +2612,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹290"
+        "price": "₹480"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹410"
+        "price": "₹595"
       }
     ],
     "highlights": [
@@ -2648,11 +2648,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹290"
+        "price": "₹480"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹410"
+        "price": "₹595"
       }
     ],
     "highlights": [
@@ -2684,11 +2684,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹305"
+        "price": "₹500"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹430"
+        "price": "₹625"
       }
     ],
     "highlights": [
@@ -2720,11 +2720,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹305"
+        "price": "₹500"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹430"
+        "price": "₹625"
       }
     ],
     "highlights": [
@@ -2756,11 +2756,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹680"
+        "price": "₹1,130"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹970"
+        "price": "₹1,405"
       }
     ],
     "highlights": [
@@ -2792,11 +2792,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹680"
+        "price": "₹1,130"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹970"
+        "price": "₹1,405"
       }
     ],
     "highlights": [
@@ -2828,11 +2828,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹580"
+        "price": "₹960"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹820"
+        "price": "₹1,195"
       }
     ],
     "highlights": [
@@ -2864,11 +2864,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹580"
+        "price": "₹960"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹820"
+        "price": "₹1,195"
       }
     ],
     "highlights": [
@@ -2900,11 +2900,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹830"
+        "price": "₹1,370"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹1180"
+        "price": "₹1,705"
       }
     ],
     "highlights": [
@@ -2936,11 +2936,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹830"
+        "price": "₹1,370"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹1180"
+        "price": "₹1,705"
       }
     ],
     "highlights": [
@@ -2972,11 +2972,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹485"
+        "price": "₹800"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹680"
+        "price": "₹995"
       }
     ],
     "highlights": [
@@ -3008,11 +3008,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹485"
+        "price": "₹800"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹680"
+        "price": "₹995"
       }
     ],
     "highlights": [
@@ -3044,11 +3044,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹385"
+        "price": "₹625"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹540"
+        "price": "₹780"
       }
     ],
     "highlights": [
@@ -3080,11 +3080,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹385"
+        "price": "₹625"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹540"
+        "price": "₹780"
       }
     ],
     "highlights": [
@@ -3116,11 +3116,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹540"
+        "price": "₹900"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹770"
+        "price": "₹1,120"
       }
     ],
     "highlights": [
@@ -3152,11 +3152,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹540"
+        "price": "₹900"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹770"
+        "price": "₹1,120"
       }
     ],
     "highlights": [
@@ -3188,11 +3188,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹670"
+        "price": "₹1,105"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹950"
+        "price": "₹1,375"
       }
     ],
     "highlights": [
@@ -3224,11 +3224,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹670"
+        "price": "₹1,105"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹950"
+        "price": "₹1,375"
       }
     ],
     "highlights": [
@@ -3260,11 +3260,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹300"
+        "price": "₹500"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹425"
+        "price": "₹625"
       }
     ],
     "highlights": [
@@ -3296,11 +3296,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹300"
+        "price": "₹500"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹425"
+        "price": "₹625"
       }
     ],
     "highlights": [
@@ -3332,11 +3332,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹440"
+        "price": "₹730"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹620"
+        "price": "₹910"
       }
     ],
     "highlights": [
@@ -3368,11 +3368,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹440"
+        "price": "₹730"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹620"
+        "price": "₹910"
       }
     ],
     "highlights": [
@@ -3404,11 +3404,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹465"
+        "price": "₹765"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹660"
+        "price": "₹950"
       }
     ],
     "highlights": [
@@ -3440,11 +3440,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹465"
+        "price": "₹765"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹660"
+        "price": "₹950"
       }
     ],
     "highlights": [
@@ -3476,11 +3476,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹180"
+        "price": "₹295"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹260"
+        "price": "₹370"
       }
     ],
     "highlights": [
@@ -3512,11 +3512,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹180"
+        "price": "₹295"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹260"
+        "price": "₹370"
       }
     ],
     "highlights": [
@@ -3548,11 +3548,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹165"
+        "price": "₹275"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹235"
+        "price": "₹340"
       }
     ],
     "highlights": [
@@ -3584,11 +3584,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹165"
+        "price": "₹275"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹235"
+        "price": "₹340"
       }
     ],
     "highlights": [
@@ -3620,11 +3620,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹290"
+        "price": "₹465"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹415"
+        "price": "₹580"
       }
     ],
     "highlights": [
@@ -3656,11 +3656,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹290"
+        "price": "₹465"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹415"
+        "price": "₹580"
       }
     ],
     "highlights": [
@@ -3692,11 +3692,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹290"
+        "price": "₹480"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹410"
+        "price": "₹595"
       }
     ],
     "highlights": [
@@ -3728,11 +3728,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹290"
+        "price": "₹480"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹410"
+        "price": "₹595"
       }
     ],
     "highlights": [
@@ -3764,11 +3764,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹510"
+        "price": "₹845"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹730"
+        "price": "₹1,050"
       }
     ],
     "highlights": [
@@ -3800,11 +3800,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹510"
+        "price": "₹845"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹730"
+        "price": "₹1,050"
       }
     ],
     "highlights": [
@@ -3836,11 +3836,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹570"
+        "price": "₹935"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹810"
+        "price": "₹1,165"
       }
     ],
     "highlights": [
@@ -3872,11 +3872,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹570"
+        "price": "₹935"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹810"
+        "price": "₹1,165"
       }
     ],
     "highlights": [
@@ -3908,11 +3908,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹235"
+        "price": "₹390"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹330"
+        "price": "₹485"
       }
     ],
     "highlights": [
@@ -3944,11 +3944,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹235"
+        "price": "₹390"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹330"
+        "price": "₹485"
       }
     ],
     "highlights": [
@@ -3980,11 +3980,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹410"
+        "price": "₹675"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹580"
+        "price": "₹840"
       }
     ],
     "highlights": [
@@ -4016,11 +4016,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹410"
+        "price": "₹675"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹580"
+        "price": "₹840"
       }
     ],
     "highlights": [
@@ -4052,11 +4052,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹165"
+        "price": "₹275"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹235"
+        "price": "₹340"
       }
     ],
     "highlights": [
@@ -4088,11 +4088,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹165"
+        "price": "₹275"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹235"
+        "price": "₹340"
       }
     ],
     "highlights": [
@@ -4124,11 +4124,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹650"
+        "price": "₹1,070"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹940"
+        "price": "₹1,335"
       }
     ],
     "highlights": [
@@ -4160,11 +4160,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹650"
+        "price": "₹1,070"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹940"
+        "price": "₹1,335"
       }
     ],
     "highlights": [
@@ -4196,11 +4196,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹530"
+        "price": "₹855"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹760"
+        "price": "₹1,065"
       }
     ],
     "highlights": [
@@ -4232,11 +4232,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹530"
+        "price": "₹855"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹760"
+        "price": "₹1,065"
       }
     ],
     "highlights": [
@@ -4268,11 +4268,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹175"
+        "price": "₹285"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹250"
+        "price": "₹355"
       }
     ],
     "highlights": [
@@ -4304,11 +4304,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹175"
+        "price": "₹285"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹250"
+        "price": "₹355"
       }
     ],
     "highlights": [
@@ -4340,11 +4340,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹90"
+        "price": "₹150"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹130"
+        "price": "₹185"
       }
     ],
     "highlights": [
@@ -4376,11 +4376,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹90"
+        "price": "₹150"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹130"
+        "price": "₹185"
       }
     ],
     "highlights": [
@@ -4412,7 +4412,7 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹80"
+        "price": "₹125"
       }
     ],
     "highlights": [
@@ -4444,7 +4444,7 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹80"
+        "price": "₹125"
       }
     ],
     "highlights": [
@@ -4476,11 +4476,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹185"
+        "price": "₹310"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹265"
+        "price": "₹385"
       }
     ],
     "highlights": [
@@ -4512,11 +4512,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹185"
+        "price": "₹310"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹265"
+        "price": "₹385"
       }
     ],
     "highlights": [
@@ -4548,11 +4548,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹175"
+        "price": "₹285"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹250"
+        "price": "₹355"
       }
     ],
     "highlights": [
@@ -4584,11 +4584,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹175"
+        "price": "₹285"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹250"
+        "price": "₹355"
       }
     ],
     "highlights": [
@@ -4620,11 +4620,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹290"
+        "price": "₹480"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹410"
+        "price": "₹595"
       }
     ],
     "highlights": [
@@ -4656,11 +4656,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹290"
+        "price": "₹480"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹410"
+        "price": "₹595"
       }
     ],
     "highlights": [
@@ -4692,11 +4692,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹115"
+        "price": "₹195"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹165"
+        "price": "₹240"
       }
     ],
     "highlights": [
@@ -4728,11 +4728,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹115"
+        "price": "₹195"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹165"
+        "price": "₹240"
       }
     ],
     "highlights": [
@@ -4764,11 +4764,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹75"
+        "price": "₹125"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹110"
+        "price": "₹155"
       }
     ],
     "highlights": [
@@ -4800,11 +4800,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹75"
+        "price": "₹125"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹110"
+        "price": "₹155"
       }
     ],
     "highlights": [
@@ -4836,11 +4836,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹290"
+        "price": "₹480"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹415"
+        "price": "₹595"
       }
     ],
     "highlights": [
@@ -4872,11 +4872,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹290"
+        "price": "₹480"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹415"
+        "price": "₹595"
       }
     ],
     "highlights": [
@@ -4908,11 +4908,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹275"
+        "price": "₹455"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹390"
+        "price": "₹570"
       }
     ],
     "highlights": [
@@ -4944,11 +4944,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹275"
+        "price": "₹455"
       },
       {
         "type": "AC Shivshahi",
-        "price": "₹390"
+        "price": "₹570"
       }
     ],
     "highlights": [

@@ -76,11 +76,11 @@ export const GUIDES = [
       <p>Representative starting fares across major Maharashtra ST corridors (verify live fares before booking due to toll &amp; July 2026 tariff updates):</p>
       <table>
         <tr><th>Route Corridor</th><th>Ordinary Lal Pari</th><th>AC Shivshahi / Shivneri</th><th>Full Timetable</th></tr>
-        <tr><td><strong>Pune ⇄ Mumbai</strong></td><td>₹210</td><td>₹360 (Shivshahi) / ₹520 (Shivneri)</td><td><a href="/routes/pune-to-mumbai-bus-time-table">View timings</a></td></tr>
-        <tr><td><strong>Solapur ⇄ Pune</strong></td><td>₹340</td><td>₹550 (AC Shivshahi)</td><td><a href="/routes/solapur-to-pune-bus-time-table">View timings</a></td></tr>
-        <tr><td><strong>Mumbai ⇄ Nashik</strong></td><td>₹220</td><td>₹360 (Shivshahi AC)</td><td><a href="/routes/mumbai-to-nashik-bus-time-table">View timings</a></td></tr>
-        <tr><td><strong>Pune ⇄ Shirdi</strong></td><td>₹280</td><td>₹460 (AC Shivshahi)</td><td><a href="/routes/pune-to-shirdi-bus-time-table">View timings</a></td></tr>
-        <tr><td><strong>Nagpur ⇄ Pune</strong></td><td>₹920</td><td>₹1,450 (Shivshahi) / ₹1,750 (Sleeper)</td><td><a href="/routes/nagpur-to-pune-bus-time-table">View timings</a></td></tr>
+        <tr><td><strong>Pune ⇄ Mumbai</strong></td><td>₹315</td><td>₹460 (Shivshahi) / ₹615 (Shivneri)</td><td><a href="/routes/pune-to-mumbai-bus-time-table">View timings</a></td></tr>
+        <tr><td><strong>Solapur ⇄ Pune</strong></td><td>₹480</td><td>₹595 (AC Shivshahi)</td><td><a href="/routes/solapur-to-pune-bus-time-table">View timings</a></td></tr>
+        <tr><td><strong>Mumbai ⇄ Nashik</strong></td><td>₹330</td><td>₹410 (Shivshahi AC)</td><td><a href="/routes/mumbai-to-nashik-bus-time-table">View timings</a></td></tr>
+        <tr><td><strong>Pune ⇄ Shirdi</strong></td><td>₹390</td><td>₹485 (AC Shivshahi)</td><td><a href="/routes/pune-to-shirdi-bus-time-table">View timings</a></td></tr>
+        <tr><td><strong>Nagpur ⇄ Pune</strong></td><td>₹1,355</td><td>₹1,690 (Shivshahi) / ₹1,825 (Sleeper)</td><td><a href="/routes/nagpur-to-pune-bus-time-table">View timings</a></td></tr>
       </table>
 
       <h2>Government Welfare Concessions & Travel Schemes</h2>
@@ -194,12 +194,12 @@ export const GUIDES = [
       <h2>Popular Shivshahi Corridors & Indicative Fares</h2>
       <table>
         <tr><th>Corridor</th><th>Indicative Shivshahi Fare</th><th>Frequency</th><th>Average Duration</th></tr>
-        <tr><td><strong>Solapur ⇄ Pune</strong></td><td>₹465</td><td>Every 45–60 mins</td><td>~5 hrs</td></tr>
-        <tr><td><strong>Nagpur ⇄ Pune</strong></td><td>₹1,240 (Seater) / ₹1,480 (Sleeper)</td><td>Evening departures</td><td>~13–14 hrs</td></tr>
-        <tr><td><strong>Mumbai ⇄ Nashik</strong></td><td>₹380</td><td>Every 30–45 mins</td><td>~4.5 hrs</td></tr>
-        <tr><td><strong>Pune ⇄ Kolhapur</strong></td><td>₹430</td><td>Every 30 mins</td><td>~5 hrs</td></tr>
-        <tr><td><strong>Mumbai ⇄ Shirdi</strong></td><td>₹490</td><td>Hourly departures</td><td>~5.5 hrs</td></tr>
-        <tr><td><strong>Pune ⇄ Aurangabad</strong></td><td>₹450</td><td>Every 45 mins</td><td>~5 hrs</td></tr>
+        <tr><td><strong>Solapur ⇄ Pune</strong></td><td>₹595</td><td>Every 45–60 mins</td><td>~5 hrs</td></tr>
+        <tr><td><strong>Nagpur ⇄ Pune</strong></td><td>₹1,690 (Seater) / ₹1,825 (Sleeper)</td><td>Evening departures</td><td>~13–14 hrs</td></tr>
+        <tr><td><strong>Mumbai ⇄ Nashik</strong></td><td>₹410</td><td>Every 30–45 mins</td><td>~4.5 hrs</td></tr>
+        <tr><td><strong>Pune ⇄ Kolhapur</strong></td><td>₹570</td><td>Every 30 mins</td><td>~5 hrs</td></tr>
+        <tr><td><strong>Mumbai ⇄ Shirdi</strong></td><td>₹580</td><td>Hourly departures</td><td>~5.5 hrs</td></tr>
+        <tr><td><strong>Pune ⇄ Aurangabad</strong></td><td>₹570</td><td>Every 45 mins</td><td>~5 hrs</td></tr>
       </table>
 
       <h2>Shivshahi Bus Booking Online Step-by-Step</h2>
@@ -212,9 +212,9 @@ export const GUIDES = [
       </ol>`,
     faq: [
       { q: 'How do I complete Shivshahi bus booking online?', a: 'Visit npublic.msrtcors.com or the MSRTC Bus Reservation mobile app, enter your origin, destination, and date, filter by AC Shivshahi or Shivshahi Sleeper, select seats, and pay via UPI or card.' },
-      { q: 'How much is a Shivshahi bus ticket from Nagpur to Pune?', a: 'Shivshahi seater ticket price from Nagpur to Pune is approximately ₹1,240, while Shivshahi AC Sleeper fare starts around ₹1,480. Fares vary depending on route stages and toll revisions.' },
+      { q: 'How much is a Shivshahi bus ticket from Nagpur to Pune?', a: 'Shivshahi seater ticket price from Nagpur to Pune is approximately ₹1,690, while Shivshahi AC Sleeper fare is around ₹1,825 under the 18 July 2026 fare revision. Fares vary depending on route stages and toll revisions.' },
       { q: 'Is Mahila Samman 50% discount applicable on Shivshahi buses?', a: 'Yes, female passengers travelling within Maharashtra state borders receive a 50% fare concession on MSRTC Shivshahi AC buses under the Mahila Samman Yojana.' },
-      { q: 'What is the ticket price for Solapur to Pune Shivshahi bus?', a: 'The indicative ticket price for an AC Shivshahi bus from Solapur to Pune is approximately ₹465.' },
+      { q: 'What is the ticket price for Solapur to Pune Shivshahi bus?', a: 'The indicative ticket price for an AC Shivshahi bus from Solapur to Pune is approximately ₹595 under the 18 July 2026 fare revision.' },
       { q: 'Can I book Shivshahi sleeper seats online?', a: 'Yes, advance reservation for both Shivshahi 2x2 seater and 2x1 sleeper coaches is available on npublic.msrtcors.com and the MSRTC Bus Reservation mobile app.' },
     ],
   },
@@ -222,7 +222,7 @@ export const GUIDES = [
     slug: 'shivneri-volvo-bus-timings-booking-fare',
     navLabel: 'Shivneri bus booking, Volvo timings & fares',
     title: 'Shivneri Bus Booking, Timings & Fare: Mumbai–Pune 24x7',
-    description: 'MSRTC Shivneri & E-Shivneri AC Volvo booking: Mumbai Dadar–Pune Swargate every 15–20 mins (24x7), fares ₹510–₹560, boarding stops & online seat reservation.',
+    description: 'MSRTC Shivneri & E-Shivneri AC Volvo booking: Mumbai Dadar–Pune Swargate every 15–20 mins (24x7), fare ₹615 Dadar to Swargate, boarding stops & online seat reservation.',
     h1: 'MSRTC Shivneri Bus Booking, Volvo Timings & Ticket Fares',
     bodyHtml: `
       <p><strong>MSRTC Shivneri</strong> (शिवनेरी बस) is the flagship multi-axle luxury coach service of Maharashtra State Road Transport Corporation. Running non-stop primarily along the Yashwantrao Chavan Mumbai–Pune Expressway, Shivneri bus booking lets passengers reserve Volvo, Scania, and electric <strong>E-Shivneri</strong> AC seats round-the-clock.</p>
@@ -237,10 +237,10 @@ export const GUIDES = [
       <h2>Shivneri Timings, Frequency &amp; Indicative Fares</h2>
       <table>
         <tr><th>Route</th><th>Service Type</th><th>Frequency</th><th>Indicative Fare</th></tr>
-        <tr><td><strong>Pune (Swargate) ⇄ Mumbai (Dadar)</strong></td><td>Volvo / E-Shivneri AC</td><td>Every 15–20 mins (24x7)</td><td>₹520</td></tr>
-        <tr><td><strong>Pune (Station) ⇄ Thane (Vandana)</strong></td><td>Volvo / E-Shivneri AC</td><td>Every 30 mins</td><td>₹510</td></tr>
-        <tr><td><strong>Pune (Wakad) ⇄ Borivali (Sukurwadi)</strong></td><td>Volvo / E-Shivneri AC</td><td>Every 30–45 mins</td><td>₹560</td></tr>
-        <tr><td><strong>Pune ⇄ Kolhapur Central</strong></td><td>Shivneri Volvo Multi-Axle</td><td>Every 60 mins</td><td>₹680</td></tr>
+        <tr><td><strong>Pune (Swargate) ⇄ Mumbai (Dadar)</strong></td><td>Volvo / E-Shivneri AC</td><td>Every 15–20 mins (24x7)</td><td>₹615</td></tr>
+        <tr><td><strong>Pune (Station) ⇄ Thane (Vandana)</strong></td><td>Volvo / E-Shivneri AC</td><td>Every 30 mins</td><td>Check portal</td></tr>
+        <tr><td><strong>Pune (Wakad) ⇄ Borivali (Sukurwadi)</strong></td><td>Volvo / E-Shivneri AC</td><td>Every 30–45 mins</td><td>Check portal</td></tr>
+        <tr><td><strong>Pune ⇄ Kolhapur Central</strong></td><td>Shivneri Volvo Multi-Axle</td><td>Every 60 mins</td><td>₹620</td></tr>
       </table>
 
       <h2>How to Book MSRTC Shivneri Bus Tickets Online</h2>
@@ -256,7 +256,7 @@ export const GUIDES = [
     faq: [
       { q: 'How can I do Shivneri bus booking online between Mumbai and Pune?', a: 'Book directly on npublic.msrtcors.com or the MSRTC Bus Reservation app by selecting your exact boarding stand (Dadar Asiad, Thane Vandana, Borivali, Swargate, or Pune Station) and filtering for Shivneri or E-Shivneri AC buses.' },
       { q: 'How frequent are Shivneri buses between Mumbai Dadar and Pune Swargate?', a: 'Shivneri buses depart every 15 to 20 minutes round-the-clock (24 hours a day, 7 days a week) between Dadar and Swargate via the Mumbai-Pune Expressway.' },
-      { q: 'What is the ticket price of a Shivneri bus from Mumbai to Pune?', a: 'Indicative Shivneri Volvo and E-Shivneri fares start around ₹510–₹560 depending on your Mumbai boarding stand, subject to MSRTC July 2026 tariff revisions on npublic.msrtcors.com.' },
+      { q: 'What is the ticket price of a Shivneri bus from Mumbai to Pune?', a: 'Shivneri and E-Shivneri from Mumbai Dadar to Pune Swargate cost ₹615 (MSRTC reservation portal, checked 12 December 2026, after the 18 July 2026 fare revision). Fares from Thane or Borivali differ slightly, so check npublic.msrtcors.com for your stand.' },
       { q: 'Does Shivneri bus stop for refreshments?', a: 'Yes, Shivneri buses operating on the Mumbai-Pune Expressway stop for a designated 15–20 minute food break at food courts along the expressway.' },
       { q: 'Can I buy a current Shivneri bus ticket at Dadar or Swargate without advance booking?', a: 'Yes, current counter tickets are issued at Dadar Asiad and Swargate stands subject to seat availability, though advance Shivneri bus booking online is recommended during weekend peaks.' },
     ],
