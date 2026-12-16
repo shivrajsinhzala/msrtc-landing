@@ -62,14 +62,14 @@ const {
 const tel = (n: string) => n.replace(/[^0-9]/g, '');
 
 const startingPrice = fares[0]?.price || '₹200';
-const rawTitle = `${originCity} to ${destinationCity} Bus Time Table & Fare (${startingPrice}) — MSRTC`;
+const rawTitle = `${originCity} to ${destinationCity} MSRTC Bus Time Table & 2026 Fare`;
 const title = rawTitle.length <= 60
   ? rawTitle
-  : `${originCity} to ${destinationCity} Bus Time Table & Fare`;
-const fullDesc = `${originCity} to ${destinationCity} MSRTC bus timings & fares from ${startingPrice}. First bus ${firstBus}, last ${lastBus} (${durationHours}, ${frequency.toLowerCase()}).`;
+  : `${originCity} to ${destinationCity} Bus Time Table & 2026 Fare`;
+const fullDesc = `Check MSRTC ${originCity} to ${destinationCity} 2026 ST bus timings: first & last bus (${firstBus}–${lastBus}), Lal Pari, Hirkani & AC fares, duration & stand phone.`;
 const metaDesc = fullDesc.length <= 160
   ? fullDesc
-  : `${originCity} to ${destinationCity} MSRTC bus timings, fares from ${startingPrice}. First ${firstBus}, last ${lastBus} (${durationHours}).`;
+  : `Check MSRTC ${originCity} to ${destinationCity} 2026 bus timings (${firstBus}–${lastBus}), ST ticket fares, travel time (${durationHours}) & stand phone.`;
 const quickAnswer = `${originCity} to ${destinationCity} is about ${distanceKm} km by MSRTC bus and takes ${durationHours} via ${highway}. Buses run ${frequency.toLowerCase()}, with first departure at ${firstBus} and last at ${lastBus}. Fares start from ${startingPrice}. Official helpline: 1800-22-1250.`;
 
 const breadcrumbs = [

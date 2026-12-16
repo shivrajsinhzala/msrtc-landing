@@ -64,9 +64,9 @@ const title = titleCandidates.find((t) => t.length <= 60) || `${cityName} Bus St
 const standSummary = stands.slice(0, 2).map((s) => s.label).join(', ') + (stands.length > 2 ? ` & ${stands.length - 2} more` : '');
 const routeHint = connectedRoutes.length > 0 ? `, ${connectedRoutes.length} route timings` : '';
 const descCandidates = [
-  `${standSummary} (${primaryNumber}) — MSRTC ${cityName} bus stand enquiry phone${routeHint} & 24x7 helpline 1800-22-1250.`,
-  `Call ${primaryStand.label} (${primaryNumber}) for MSRTC ${cityName} ST stand enquiry${routeHint} & helpline 1800-22-1250.`,
-  `Find MSRTC ${cityName} bus stand enquiry phone (${primaryNumber}), ${stands.length} stand${multi ? 's' : ''}, 1800-22-1250 helpline & timings.`,
+  `Direct enquiry phone numbers for ${stands.length} ${cityName} MSRTC ST bus stand${multi ? 's' : ''} (${standSummary})${routeHint} & 24x7 helpline.`,
+  `Find direct MSRTC ${cityName} ST bus stand enquiry numbers (${primaryStand.label})${routeHint}, counter timings & 24x7 toll-free helpline.`,
+  `Direct MSRTC ${cityName} bus stand enquiry phone numbers (${stands.length} stand${multi ? 's' : ''}), route timings & 24x7 toll-free helpline.`,
 ];
 const description = descCandidates.find((d) => d.length <= 160) || descCandidates[2].slice(0, 157) + '...';
 const quickAnswer = `The main listed MSRTC enquiry number for ${cityName} is ${primaryNumber}, at ${primaryStand.label}. If the line is busy or unanswered, call the MSRTC toll-free helpline on 1800-22-1250.`;
