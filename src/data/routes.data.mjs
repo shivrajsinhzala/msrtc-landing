@@ -141,17 +141,13 @@ export const ROUTES = [
     "distanceKm": 240,
     "durationHours": "5 - 6 hrs",
     "highway": "Samruddhi Mahamarg / Kasara Ghat NH-160",
-    "frequency": "Hourly morning & evening",
+    "frequency": "3+ daily departures from Dadar",
     "firstBus": "05:30 AM",
     "lastBus": "11:00 PM",
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹455"
-      },
-      {
-        "type": "AC Shivshahi",
-        "price": "₹580"
+        "price": "₹545"
       },
       {
         "type": "AC Sleeper Coach",
@@ -254,17 +250,17 @@ export const ROUTES = [
     "distanceKm": 260,
     "durationHours": "6 - 7 hrs",
     "highway": "Mumbai-Pune Expressway & Wai Ghat (SH-72)",
-    "frequency": "Daily morning tourist departures",
+    "frequency": "5 daily departures from Dadar",
     "firstBus": "06:00 AM",
     "lastBus": "09:30 PM",
     "fares": [
       {
-        "type": "Ordinary Express",
-        "price": "₹500"
+        "type": "Ordinary Express (via Mahad)",
+        "price": "₹455"
       },
       {
-        "type": "AC Shivshahi",
-        "price": "₹625"
+        "type": "Ordinary Express (via Pune)",
+        "price": "₹555"
       }
     ],
     "highlights": [
@@ -439,11 +435,11 @@ export const ROUTES = [
     "fares": [
       {
         "type": "Parivartan Ordinary",
-        "price": "₹170"
+        "price": "₹200"
       },
       {
-        "type": "Shivshahi AC (2x2)",
-        "price": "₹215"
+        "type": "Semi-Luxury (Hirkani)",
+        "price": "₹240"
       }
     ],
     "highlights": [
@@ -795,20 +791,20 @@ export const ROUTES = [
     "distanceKm": 120,
     "durationHours": "3 - 3.5 hrs",
     "highway": "NH-48 & Wai-Panchgani Ghat (SH-72)",
-    "frequency": "Every 45–60 mins",
-    "firstBus": "06:00 AM",
-    "lastBus": "08:30 PM",
+    "frequency": "9 daily buses (Swargate)",
+    "firstBus": "05:30 AM",
+    "lastBus": "07:30 PM",
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹230"
+        "price": "₹245"
       },
       {
         "type": "Semi-Luxury (Hirkani)",
-        "price": "₹275"
+        "price": "₹295"
       },
       {
-        "type": "AC Shivshahi",
+        "type": "AC Electric (e-Bus)",
         "price": "₹340"
       }
     ],
@@ -834,20 +830,20 @@ export const ROUTES = [
     "distanceKm": 120,
     "durationHours": "3 - 3.5 hrs",
     "highway": "Wai Ghat (SH-72) & NH-48",
-    "frequency": "Every 45–60 mins",
+    "frequency": "9 daily buses (Mahabaleshwar)",
     "firstBus": "06:30 AM",
-    "lastBus": "08:45 PM",
+    "lastBus": "06:30 PM",
     "fares": [
       {
         "type": "Ordinary Express",
-        "price": "₹230"
+        "price": "₹245"
       },
       {
         "type": "Semi-Luxury (Hirkani)",
-        "price": "₹275"
+        "price": "₹295"
       },
       {
-        "type": "AC Shivshahi",
+        "type": "AC Electric (e-Bus)",
         "price": "₹340"
       }
     ],
@@ -1382,17 +1378,17 @@ export const ROUTES = [
     "distanceKm": 225,
     "durationHours": "5 - 5.5 hrs",
     "highway": "NH-160 via Kasara Ghat and Sinnar",
-    "frequency": "Every 30–45 mins",
+    "frequency": "5 daily departures from Thane",
     "firstBus": "05:30 AM",
     "lastBus": "11:00 PM",
     "fares": [
       {
         "type": "Ordinary Lal Pari",
-        "price": "₹435"
+        "price": "₹485"
       },
       {
-        "type": "AC Shivshahi",
-        "price": "₹540"
+        "type": "Ordinary Express",
+        "price": "₹500"
       }
     ],
     "highlights": [
