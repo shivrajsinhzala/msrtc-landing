@@ -176,41 +176,51 @@ export const GUIDES = [
   },
   {
     slug: 'shivshahi-bus-ticket-price-time-table',
-    navLabel: 'Shivshahi bus booking, ticket price & timetable',
-    title: 'Shivshahi Bus Booking, Ticket Price & Timetable — MSRTC',
-    description: 'MSRTC AC Shivshahi bus booking guide: ticket prices, sleeper fares, Pune–Nagpur, Solapur–Pune & Mumbai–Nashik timetables, plus 50% Mahila Samman discount.',
-    h1: 'MSRTC Shivshahi Bus Booking, Ticket Price & Timetable',
+    navLabel: 'Shivshahi bus timings, ticket price & PDF',
+    title: 'Shivshahi Bus Timings MSRTC, 2026 Ticket Price & PDF Guide',
+    description: 'Check MSRTC Shivshahi AC bus timings, 2026 seater & sleeper ticket prices, depot timetable PDF access, online booking steps & 50% Mahila Samman discount.',
+    h1: 'MSRTC Shivshahi Bus Timings, 2026 Ticket Price & Timetable PDF Guide',
     bodyHtml: `
-      <p><strong>MSRTC Shivshahi</strong> (शिवशाही बस) is Maharashtra State Transport's premier air-conditioned luxury bus service. Designed to provide comfortable intercity travel at affordable government tariffs, Shivshahi bus booking is available online across all major district headquarters connecting Pune, Mumbai, Nagpur, Solapur, Kolhapur, Nashik, and Chhatrapati Sambhajinagar.</p>
+      <p><strong>MSRTC Shivshahi</strong> (शिवशाही बस) is Maharashtra State Transport's air-conditioned intercity bus service connecting Pune, Mumbai, Nagpur, Solapur, Kolhapur, Nashik, and Chhatrapati Sambhajinagar. Below you will find quick-answer Shivshahi bus timings, 2026 revised seater and sleeper fares, how to access MSRTC timetable PDFs, and step-by-step online booking instructions.</p>
 
-      <h2>Shivshahi Bus Features & Amenities</h2>
+      <h2>Quick Answer: MSRTC Shivshahi Bus Timings &amp; 2026 Fares</h2>
+      <p>Most intercity Shivshahi AC buses run from <strong>05:00 AM to 11:30 PM</strong> (with overnight sleepers departing between <strong>06:00 PM and 10:30 PM</strong>). Under the 18 July 2026 MSRTC fare revision, Shivshahi seater tariffs are calculated at ₹14.20 per 6 km stage and Shivshahi sleeper at ₹15.35 per stage.</p>
+      <table>
+        <tr><th>Corridor</th><th>First / Last Bus</th><th>Frequency</th><th>Indicative 2026 Fare</th><th>Duration</th></tr>
+        <tr><td><strong><a href="/routes/pune-to-solapur-bus-time-table">Pune ⇄ Solapur</a></strong></td><td>05:30 AM – 11:00 PM</td><td>Every 45–60 mins</td><td>₹595</td><td>~5 hrs</td></tr>
+        <tr><td><strong><a href="/routes/pune-to-nagpur-bus-time-table">Pune ⇄ Nagpur</a></strong></td><td>04:30 PM – 09:30 PM</td><td>Evening departures</td><td>₹1,690 (Seater) / ₹1,825 (Sleeper)</td><td>~13–14 hrs</td></tr>
+        <tr><td><strong><a href="/routes/mumbai-to-nashik-bus-time-table">Mumbai ⇄ Nashik</a></strong></td><td>05:00 AM – 11:00 PM</td><td>Every 30–45 mins</td><td>₹410</td><td>~4.5 hrs</td></tr>
+        <tr><td><strong><a href="/routes/pune-to-kolhapur-bus-time-table">Pune ⇄ Kolhapur</a></strong></td><td>05:00 AM – 11:30 PM</td><td>Every 30 mins</td><td>₹570</td><td>~5 hrs</td></tr>
+        <tr><td><strong><a href="/routes/mumbai-to-shirdi-bus-time-table">Mumbai ⇄ Shirdi</a></strong></td><td>05:30 AM – 10:30 PM</td><td>Hourly (check live slots)</td><td>₹580</td><td>~5.5 hrs</td></tr>
+        <tr><td><strong><a href="/routes/pune-to-aurangabad-bus-time-table">Pune ⇄ Chhatrapati Sambhajinagar</a></strong></td><td>05:00 AM – 11:45 PM</td><td>Every 45 mins</td><td>₹570</td><td>~5 hrs</td></tr>
+      </table>
+
+      <h2>MSRTC Shivshahi Bus Timings PDF &amp; Live Timetable</h2>
+      <p>MSRTC does not publish a single statewide <strong>Shivshahi bus timings PDF</strong> because AC coach schedules change by depot roster and season. To get an up-to-date timetable or printable PDF for your route:</p>
+      <ol>
+        <li><strong>Live Departure List (Most Accurate):</strong> Open <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener">npublic.msrtcors.com</a>, enter your origin stand (e.g., <em>SWARGATE</em>, <em>NEW SHIVAJI NAGAR PUNE</em>, <em>DADAR EAST</em>), destination, and date, then filter by <strong>AC Shivshahi</strong> or <strong>Shivshahi Sleeper</strong>.</li>
+        <li><strong>Save as PDF:</strong> On mobile or desktop, use your browser's <em>Print → Save as PDF</em> option on the search results or on our <a href="/routes">MSRTC route timetable pages</a> to keep an offline copy.</li>
+        <li><strong>Official Division Notices:</strong> Seasonal festival and depot timetable circulars are posted on <a href="https://msrtc.maharashtra.gov.in" target="_blank" rel="noopener">msrtc.maharashtra.gov.in</a>. You can also verify today's platform departure by calling the 24×7 helpline <strong>1800-22-1250</strong>.</li>
+      </ol>
+
+      <h2>Shivshahi Bus Features &amp; Amenities</h2>
       <ul>
-        <li><strong>Seating Configuration:</strong> 2x2 luxury reclining pushback seats with ample legroom.</li>
+        <li><strong>Seating Configuration:</strong> 2×2 luxury reclining pushback seats with ample legroom.</li>
         <li><strong>Air Suspension:</strong> Smooth, vibration-free ride on national and state highways.</li>
         <li><strong>Passenger Utilities:</strong> Individual mobile charging sockets, reading lamps, and digital route displays.</li>
-        <li><strong>Shivshahi Sleeper Coaches:</strong> 2x1 AC sleeper layout available on long-distance overnight routes (e.g. Pune–Nagpur, Mumbai–Kolhapur).</li>
+        <li><strong>Shivshahi Sleeper Coaches:</strong> 2×1 AC sleeper layout available on long-distance overnight routes (e.g., Pune–Nagpur, Mumbai–Kolhapur).</li>
       </ul>
-
-      <h2>Popular Shivshahi Corridors & Indicative Fares</h2>
-      <table>
-        <tr><th>Corridor</th><th>Indicative Shivshahi Fare</th><th>Frequency</th><th>Average Duration</th></tr>
-        <tr><td><strong>Solapur ⇄ Pune</strong></td><td>₹595</td><td>Every 45–60 mins</td><td>~5 hrs</td></tr>
-        <tr><td><strong>Nagpur ⇄ Pune</strong></td><td>₹1,690 (Seater) / ₹1,825 (Sleeper)</td><td>Evening departures</td><td>~13–14 hrs</td></tr>
-        <tr><td><strong>Mumbai ⇄ Nashik</strong></td><td>₹410</td><td>Every 30–45 mins</td><td>~4.5 hrs</td></tr>
-        <tr><td><strong>Pune ⇄ Kolhapur</strong></td><td>₹570</td><td>Every 30 mins</td><td>~5 hrs</td></tr>
-        <tr><td><strong>Mumbai ⇄ Shirdi</strong></td><td>₹580</td><td>Hourly departures</td><td>~5.5 hrs</td></tr>
-        <tr><td><strong>Pune ⇄ Aurangabad</strong></td><td>₹570</td><td>Every 45 mins</td><td>~5 hrs</td></tr>
-      </table>
 
       <h2>Shivshahi Bus Booking Online Step-by-Step</h2>
       <ol>
-        <li>Visit the official booking portal <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener">npublic.msrtcors.com</a>.</li>
+        <li>Visit the official booking portal <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener">npublic.msrtcors.com</a> or the MSRTC Bus Reservation app.</li>
         <li>Select origin, destination, and travel date. Filter bus type by selecting <strong>AC Shivshahi</strong>.</li>
         <li>Choose preferred seats or sleeper berths on the interactive seat chart.</li>
-        <li>Enter passenger details. Female passengers can avail the <strong>50% Mahila Samman concession</strong> on eligible routes.</li>
+        <li>Enter passenger details. Female passengers can avail the <strong>50% Mahila Samman concession</strong> on eligible Maharashtra routes.</li>
         <li>Pay via UPI, credit/debit card, or net banking and receive your instant digital SMS/PDF ticket.</li>
       </ol>`,
     faq: [
+      { q: 'Where can I download the MSRTC Shivshahi bus timings PDF?', a: 'MSRTC updates Shivshahi schedules by depot roster rather than issuing one statewide PDF. Check live daily timings on npublic.msrtcors.com by filtering for AC Shivshahi, or save any route timetable page on this site as a PDF via your browser print menu.' },
       { q: 'How do I complete Shivshahi bus booking online?', a: 'Visit npublic.msrtcors.com or the MSRTC Bus Reservation mobile app, enter your origin, destination, and date, filter by AC Shivshahi or Shivshahi Sleeper, select seats, and pay via UPI or card.' },
       { q: 'How much is a Shivshahi bus ticket from Nagpur to Pune?', a: 'Shivshahi seater ticket price from Nagpur to Pune is approximately ₹1,690, while Shivshahi AC Sleeper fare is around ₹1,825 under the 18 July 2026 fare revision. Fares vary depending on route stages and toll revisions.' },
       { q: 'Is Mahila Samman 50% discount applicable on Shivshahi buses?', a: 'Yes, female passengers travelling within Maharashtra state borders receive a 50% fare concession on MSRTC Shivshahi AC buses under the Mahila Samman Yojana.' },
@@ -220,45 +230,55 @@ export const GUIDES = [
   },
   {
     slug: 'shivneri-volvo-bus-timings-booking-fare',
-    navLabel: 'Shivneri bus booking, Volvo timings & fares',
-    title: 'Shivneri Bus Booking, Timings & Fare: Mumbai–Pune 24x7',
-    description: 'MSRTC Shivneri & E-Shivneri AC Volvo booking: Mumbai Dadar–Pune Swargate every 15–20 mins (24x7), fare ₹615 Dadar to Swargate, boarding stops & online seat reservation.',
-    h1: 'MSRTC Shivneri Bus Booking, Volvo Timings & Ticket Fares',
+    navLabel: 'Shivneri bus booking, timings & fares',
+    title: 'Shivneri Bus Booking Online: 2026 Timings, Fare & e-Shivneri',
+    description: 'Book MSRTC Shivneri & e-Shivneri AC Volvo buses online on npublic.msrtcors.com. Check 24x7 Mumbai Dadar–Pune Swargate timings, 2026 fares & boarding points.',
+    h1: 'Shivneri Bus Booking Online: MSRTC Volvo & e-Shivneri Timings & Fare',
     bodyHtml: `
-      <p><strong>MSRTC Shivneri</strong> (शिवनेरी बस) is the flagship multi-axle luxury coach service of Maharashtra State Road Transport Corporation. Running non-stop primarily along the Yashwantrao Chavan Mumbai–Pune Expressway, Shivneri bus booking lets passengers reserve Volvo, Scania, and electric <strong>E-Shivneri</strong> AC seats round-the-clock.</p>
+      <p><strong>MSRTC Shivneri</strong> (शिवनेरी बस) is Maharashtra State Road Transport Corporation's flagship AC luxury bus service running non-stop along the Mumbai–Pune Expressway. Use this guide for online <strong>Shivneri bus booking</strong>, comparing diesel <strong>Shivneri Volvo</strong> vs electric <strong>e-Shivneri</strong> coaches, checking 24×7 departure frequencies, and confirming 2026 ticket fares.</p>
 
-      <h2>Shivneri Bus Booking Boarding Points (Mumbai &amp; Pune)</h2>
-      <p>Shivneri buses depart round-the-clock from multiple boarding points in Mumbai and Pune:</p>
-      <ul>
-        <li><strong>Pune Terminals:</strong> Swargate Bus Station, Pune Railway Station (Platform 1 Stand), Wakad Ginger Hotel Stand, and Hinjawadi Bridge.</li>
-        <li><strong>Mumbai Terminals:</strong> Dadar Asiad Stand (Pritam Hotel), Borivali Sukurwadi, Thane Vandana, and Mumbai Central.</li>
-      </ul>
-
-      <h2>Shivneri Timings, Frequency &amp; Indicative Fares</h2>
+      <h2>Shivneri vs e-Shivneri: Key Differences</h2>
       <table>
-        <tr><th>Route</th><th>Service Type</th><th>Frequency</th><th>Indicative Fare</th></tr>
-        <tr><td><strong>Pune (Swargate) ⇄ Mumbai (Dadar)</strong></td><td>Volvo / E-Shivneri AC</td><td>Every 15–20 mins (24x7)</td><td>₹615</td></tr>
-        <tr><td><strong>Pune (Station) ⇄ Thane (Vandana)</strong></td><td>Volvo / E-Shivneri AC</td><td>Every 30 mins</td><td>Check portal</td></tr>
-        <tr><td><strong>Pune (Wakad) ⇄ Borivali (Sukurwadi)</strong></td><td>Volvo / E-Shivneri AC</td><td>Every 30–45 mins</td><td>Check portal</td></tr>
-        <tr><td><strong>Pune ⇄ Kolhapur Central</strong></td><td>Shivneri Volvo Multi-Axle</td><td>Every 60 mins</td><td>₹620</td></tr>
+        <tr><th>Feature</th><th>Shivneri (Volvo / Scania)</th><th>e-Shivneri (Electric AC)</th></tr>
+        <tr><td><strong>Powertrain</strong></td><td>Diesel multi-axle luxury coach</td><td>12m zero-emission electric AC bus</td></tr>
+        <tr><td><strong>Dadar – Swargate Fare</strong></td><td>₹615 (checked Dec 2026)</td><td>₹615 (same fare as Volvo)</td></tr>
+        <tr><td><strong>Seating Layout</strong></td><td>2×2 AC reclining pushback seats</td><td>2×2 AC pushback seats, quieter cabin</td></tr>
+        <tr><td><strong>Charging &amp; Safety</strong></td><td>AC power / USB ports, CCTV</td><td>USB-C fast charging, CCTV, panic SOS buttons</td></tr>
+        <tr><td><strong>Primary Corridors</strong></td><td>Mumbai–Pune, Pune–Kolhapur</td><td>Dadar–Swargate, Thane–Pune, Borivali–Pune</td></tr>
       </table>
 
-      <h2>How to Book MSRTC Shivneri Bus Tickets Online</h2>
+      <h2>Shivneri Timings, Frequency &amp; 2026 Ticket Fares</h2>
+      <table>
+        <tr><th>Route</th><th>Service Type</th><th>Frequency</th><th>Indicative Fare</th></tr>
+        <tr><td><strong><a href="/routes/mumbai-to-pune-bus-time-table">Mumbai (Dadar) ⇄ Pune (Swargate)</a></strong></td><td>Shivneri Volvo / e-Shivneri AC</td><td>Every 15–20 mins (24×7)</td><td>₹615</td></tr>
+        <tr><td><strong><a href="/routes/thane-to-pune-bus-time-table">Thane (Vandana) ⇄ Pune (Station)</a></strong></td><td>Shivneri Volvo / e-Shivneri AC</td><td>Every 30 mins</td><td>Check portal</td></tr>
+        <tr><td><strong>Borivali (Sukurwadi) ⇄ Pune (Wakad / Swargate)</strong></td><td>Shivneri Volvo / e-Shivneri AC</td><td>Every 30–45 mins</td><td>Check portal</td></tr>
+        <tr><td><strong><a href="/routes/pune-to-kolhapur-bus-time-table">Pune ⇄ Kolhapur Central</a></strong></td><td>Shivneri Volvo Multi-Axle</td><td>Every 60 mins</td><td>₹620</td></tr>
+      </table>
+
+      <h2>How to Do Shivneri Bus Booking Online (Step-by-Step)</h2>
       <ol>
-        <li>Open <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener">npublic.msrtcors.com</a> or the MSRTC Bus Reservation app for advance <strong>Shivneri bus booking</strong>.</li>
-        <li>Select your specific Mumbai–Pune boarding point (such as Dadar Asiad, Borivali Sukurwadi, Thane Vandana, Swargate, or Pune Station).</li>
-        <li>Choose either <strong>Shivneri (AC Volvo/Scania)</strong> or <strong>E-Shivneri (Electric AC)</strong> departure slot and pick your seat.</li>
-        <li>Pay online to receive an instant e-ticket SMS valid for boarding without printing.</li>
+        <li>Open the official MSRTC reservation portal <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener">npublic.msrtcors.com</a> or the MSRTC Bus Reservation mobile app.</li>
+        <li>Enter your exact boarding stand name—use <strong>DADAR EAST</strong> (Pritam Hotel / Asiad stand), <strong>THANE CBS</strong> / Vandana, <strong>SWARGATE</strong>, or <strong>PUNE STATION</strong>.</li>
+        <li>Pick your travel date and filter bus type by <strong>AC Shivneri</strong> or <strong>E-Shivneri</strong> to see live seat availability.</li>
+        <li>Select your seat on the 2×2 chart, enter passenger details, and pay via UPI, debit/credit card, or net banking.</li>
+        <li>Show the SMS / PDF e-ticket along with a valid government ID at the boarding bay—no printout is required.</li>
       </ol>
 
-      <h2>E-Shivneri Electric Fleet</h2>
-      <p>MSRTC has electrified a substantial portion of the Mumbai–Pune fleet with 12-meter air-conditioned electric buses. E-Shivneri provides a zero-emission, noiseless travel experience with identical fares, onboard CCTV surveillance, emergency SOS buttons, and high-speed USB-C fast charging at each seat.</p>`,
+      <h2>Shivneri Bus Boarding Points (Mumbai &amp; Pune)</h2>
+      <p>Shivneri and e-Shivneri buses operate round-the-clock from dedicated expressway stands:</p>
+      <ul>
+        <li><strong>Mumbai &amp; Thane Terminals:</strong> Dadar Asiad Stand (near Pritam Hotel), Borivali Sukurwadi, Thane Vandana ST Stand, and Mumbai Central.</li>
+        <li><strong>Pune Terminals:</strong> Swargate Bus Station, Pune Railway Station (Platform 1 Shivneri Stand), Wakad Ginger Hotel Stand, and Hinjawadi Bridge.</li>
+      </ul>
+      <p>Need route-level timings and return schedules? See our full <a href="/blog/mumbai-pune-shivneri-shivshahi-bus-guide">Mumbai–Pune Shivneri &amp; Shivshahi travel guide</a> or call the 24×7 MSRTC helpline at <strong>1800-22-1250</strong>.</p>`,
     faq: [
-      { q: 'How can I do Shivneri bus booking online between Mumbai and Pune?', a: 'Book directly on npublic.msrtcors.com or the MSRTC Bus Reservation app by selecting your exact boarding stand (Dadar Asiad, Thane Vandana, Borivali, Swargate, or Pune Station) and filtering for Shivneri or E-Shivneri AC buses.' },
-      { q: 'How frequent are Shivneri buses between Mumbai Dadar and Pune Swargate?', a: 'Shivneri buses depart every 15 to 20 minutes round-the-clock (24 hours a day, 7 days a week) between Dadar and Swargate via the Mumbai-Pune Expressway.' },
-      { q: 'What is the ticket price of a Shivneri bus from Mumbai to Pune?', a: 'Shivneri and E-Shivneri from Mumbai Dadar to Pune Swargate cost ₹615 (MSRTC reservation portal, checked 12 December 2026, after the 18 July 2026 fare revision). Fares from Thane or Borivali differ slightly, so check npublic.msrtcors.com for your stand.' },
-      { q: 'Does Shivneri bus stop for refreshments?', a: 'Yes, Shivneri buses operating on the Mumbai-Pune Expressway stop for a designated 15–20 minute food break at food courts along the expressway.' },
-      { q: 'Can I buy a current Shivneri bus ticket at Dadar or Swargate without advance booking?', a: 'Yes, current counter tickets are issued at Dadar Asiad and Swargate stands subject to seat availability, though advance Shivneri bus booking online is recommended during weekend peaks.' },
+      { q: 'How can I do Shivneri bus booking online between Mumbai and Pune?', a: 'Book directly on npublic.msrtcors.com or the MSRTC Bus Reservation app by selecting your exact boarding stand (Dadar East/Asiad, Thane Vandana, Borivali, Swargate, or Pune Station) and filtering for AC Shivneri or e-Shivneri.' },
+      { q: 'What is the difference between Shivneri and e-Shivneri?', a: 'Both are MSRTC AC 2x2 luxury services on the Mumbai–Pune Expressway with the same ₹615 Dadar–Swargate fare. Shivneri runs diesel Volvo/Scania coaches, while e-Shivneri uses 12-metre electric AC buses with a quieter cabin, USB-C charging, CCTV, and SOS buttons.' },
+      { q: 'How frequent are Shivneri buses between Mumbai Dadar and Pune Swargate?', a: 'Shivneri and e-Shivneri buses depart every 15 to 20 minutes round-the-clock (24 hours a day, 7 days a week) between Dadar and Swargate via the Mumbai–Pune Expressway.' },
+      { q: 'What is the ticket price of a Shivneri bus from Mumbai to Pune?', a: 'Shivneri and e-Shivneri from Mumbai Dadar to Pune Swargate cost ₹615 (verified on the MSRTC reservation portal in December 2026, after the 18 July 2026 fare revision). Fares from Thane or Borivali differ slightly, so check npublic.msrtcors.com for your stand.' },
+      { q: 'Does Shivneri bus stop for refreshments?', a: 'Yes, Shivneri buses operating on the Mumbai–Pune Expressway stop for a designated 15–20 minute food break at expressway food courts.' },
+      { q: 'Can I buy a current Shivneri bus ticket at Dadar or Swargate without advance booking?', a: 'Yes, current counter tickets are issued at Dadar Asiad and Swargate stands subject to seat availability, though advance Shivneri bus booking online is recommended on Friday evenings, weekends, and holidays.' },
     ],
   },
   {

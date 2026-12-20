@@ -61,16 +61,25 @@ const {
 
 const tel = (n: string) => n.replace(/[^0-9]/g, '');
 
+const displayCity = (c: string) =>
+  c === 'Chhatrapati Sambhajinagar' ? 'Chhatrapati Sambhajinagar (Aurangabad)' : c;
+const originDisplay = displayCity(originCity);
+const destDisplay = displayCity(destinationCity);
+const hasSambhajinagar =
+  originCity === 'Chhatrapati Sambhajinagar' || destinationCity === 'Chhatrapati Sambhajinagar';
+
 const startingPrice = fares[0]?.price || '₹200';
-const rawTitle = `${originCity} to ${destinationCity} MSRTC Bus Time Table & 2026 Fare`;
-const title = rawTitle.length <= 60
+const rawTitle = hasSambhajinagar
+  ? `${originDisplay} to ${destDisplay} Bus Timetable`
+  : `${originCity} to ${destinationCity} MSRTC Bus Time Table & 2026 Fare`;
+const title = rawTitle.length <= 65
   ? rawTitle
   : `${originCity} to ${destinationCity} Bus Time Table & 2026 Fare`;
-const fullDesc = `Check MSRTC ${originCity} to ${destinationCity} 2026 ST bus timings: first & last bus (${firstBus}–${lastBus}), Lal Pari, Hirkani & AC fares, duration & stand phone.`;
+const fullDesc = `Check MSRTC ${originDisplay} to ${destDisplay} 2026 ST bus timings: first & last bus (${firstBus}–${lastBus}), Lal Pari, Hirkani & AC fares, duration & stand phone.`;
 const metaDesc = fullDesc.length <= 160
   ? fullDesc
-  : `Check MSRTC ${originCity} to ${destinationCity} 2026 bus timings (${firstBus}–${lastBus}), ST ticket fares, travel time (${durationHours}) & stand phone.`;
-const quickAnswer = `${originCity} to ${destinationCity} is about ${distanceKm} km by MSRTC bus and takes ${durationHours} via ${highway}. Buses run ${frequency.toLowerCase()}, with first departure at ${firstBus} and last at ${lastBus}. Fares start from ${startingPrice}. Official helpline: 1800-22-1250.`;
+  : `Check MSRTC ${originDisplay} to ${destDisplay} 2026 bus timings (${firstBus}–${lastBus}), ST ticket fares, duration (${durationHours}) & stand phone.`;
+const quickAnswer = `${originDisplay} to ${destDisplay} is about ${distanceKm} km by MSRTC bus and takes ${durationHours} via ${highway}. Buses run ${frequency.toLowerCase()}, with first departure at ${firstBus} and last at ${lastBus}. Fares start from ${startingPrice}. Official helpline: 1800-22-1250.`;
 
 const breadcrumbs = [
   { label: 'Routes & Timetables', href: '/routes' },
@@ -79,25 +88,34 @@ const breadcrumbs = [
 
 const faqs = [
   {
-    q: `How often do buses run from ${originCity} to ${destinationCity}?`,
-    a: `MSRTC buses on the ${originCity} to ${destinationCity} route run ${frequency.toLowerCase()}, as an indicative guide. The first listed departure from ${originCity} is ${firstBus} and the last is ${lastBus}. Confirm exact departures on the MSRTC portal or helpline.`,
+    q: `How often do buses run from ${originDisplay} to ${destDisplay}?`,
+    a: `MSRTC buses on the ${originDisplay} to ${destDisplay} route run ${frequency.toLowerCase()}, as an indicative guide. The first listed departure from ${originCity} is ${firstBus} and the last is ${lastBus}. Confirm exact departures on the MSRTC portal or helpline.`,
   },
   {
-    q: `What is the ticket fare for ${originCity} to ${destinationCity} MSRTC buses?`,
+    q: `What is the ticket fare for ${originDisplay} to ${destDisplay} MSRTC buses?`,
     a: `Indicative fares run from about ${fares[0].price} for ${fares[0].type} to about ${fares[fares.length - 1].price} for ${fares[fares.length - 1].type}. These may not include the latest fare revision, so check the MSRTC portal for the current price. Women passengers can get a 50% concession under Mahila Samman Yojana.`,
   },
   {
     q: `What is the travel distance and duration between ${originCity} and ${destinationCity}?`,
-    a: `The road distance between ${originCity} and ${destinationCity} is approximately ${distanceKm} km via ${highway}, taking on average ${durationHours}.`,
+    a: `The road distance between ${originDisplay} and ${destDisplay} is approximately ${distanceKm} km via ${highway}, taking on average ${durationHours}.`,
   },
   {
     q: `Where does the bus depart from in ${originCity}, and what is the enquiry desk phone?`,
     a: `Buses depart from ${originStandName}. Passengers can verify platform departures directly with the station counter at ${originStandPhone} or call the statewide MSRTC helpline at 1800-22-1250.`,
   },
+  ...(hasSambhajinagar
+    ? [
+        {
+          q: `Is the ${originCity} to ${destinationCity} ST bus the same as the Sambhaji Nagar / Aurangabad bus?`,
+          a: `Yes. Aurangabad was officially renamed Chhatrapati Sambhajinagar (commonly searched as Sambhaji Nagar). MSRTC ST and Shivshahi AC buses on this corridor run ${frequency.toLowerCase()} between ${originStandName} and ${destinationStandName}, taking ${durationHours} with indicative fares starting from ${startingPrice}.`,
+        },
+      ]
+    : []),
 ];
 
 const regionalTerms = `${originCity} ते ${destinationCity} एसटी बस वेळापत्रक, तिकीट दर, पहिली बस, अंतिम बस, शिवशाही बस`;
-const keywords = `${originCity} to ${destinationCity} bus timetable, ${originCity} to ${destinationCity} bus ticket price, ${originCity} to ${destinationCity} msrtc schedule, ${originCity} to ${destinationCity} shivshahi bus, ${regionalTerms}`;
+const aliasKeywords = hasSambhajinagar ? `, ${originCity} to sambhaji nagar bus, ${originCity} to aurangabad msrtc bus, sambhajinagar bus timetable` : '';
+const keywords = `${originCity} to ${destinationCity} bus timetable, ${originCity} to ${destinationCity} bus ticket price, ${originCity} to ${destinationCity} msrtc schedule, ${originCity} to ${destinationCity} shivshahi bus${aliasKeywords}, ${regionalTerms}`;
 
 const jsonLd = [
   {
@@ -147,7 +165,7 @@ const jsonLd = [
         Independent MSRTC Route Guide · Indicative Reference
       </div>
       <h1 class="section-title" style="font-size:2.2rem;margin-bottom:0.4rem;">
-        {originCity} to {destinationCity} Bus Timetable &amp; Fares
+        {originDisplay} to {destDisplay} Bus Timetable &amp; Fares
       </h1>
       <p style="font-size:0.95rem;font-weight:600;color:var(--primary-blue);margin-bottom:0.75rem;">
         {originCity} ते {destinationCity} एसटी बस वेळापत्रक व तिकीट दर
