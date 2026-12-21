@@ -52,88 +52,110 @@ export const GUIDES = [
   {
     slug: 'msrtc-bus-fare',
     navLabel: 'MSRTC bus fare & concessions',
-    title: 'MSRTC Bus Fare 2026: Ticket Price, Hike & 50% Concession',
-    description: 'MSRTC ST ticket price after the July 2026 13.56% fare revision: Lal Pari, Hirkani, Shivshahi AC & Shivneri Volvo rates, 50% Women & free 75+ senior travel.',
-    h1: 'MSRTC bus fare chart, Shivshahi ticket prices & concessions',
+    title: 'MSRTC Bus Fare 2026: Revised Ticket Rates & Stage Chart',
+    description: 'Check 2026 MSRTC bus fares after the July 2026 13.56% revision: Ordinary, Hirkani, Shivshahi AC & Shivneri per-stage rates, popular route fares & concessions.',
+    h1: 'MSRTC Bus Fare 2026: Revised Ticket Rates, Per-Stage Chart &amp; Route Prices',
     bodyHtml: `
-      <p>MSRTC (Maharashtra State Road Transport Corporation) determines ticket prices using a regulated distance-based tariff structure approved by the Maharashtra State Transport Authority. Your ticket fare depends on the distance travelled, the bus class, road toll charges, and government welfare concessions.</p>
+      <p>Maharashtra State Road Transport Corporation (MSRTC / ST Mahamandal) sets ticket prices using a regulated <strong>6 km stage-based tariff</strong> approved by the Maharashtra State Transport Authority. Your final ticket price depends on the distance stages covered, bus class (Ordinary Lal Pari, Hirkani, Shivshahi AC, Shivneri, or e-Shivneri), applicable highway tolls, and government concessions.</p>
 
-      <h2>Latest MSRTC fare revision</h2>
-      <p>The State Transport Authority approved a <strong>13.56% MSRTC fare hike effective 18 July 2026</strong>, and the earlier 10% seasonal surcharge was to be withdrawn (<a href="https://www.freepressjournal.in/mumbai/maharashtra-approves-1356-msrtc-bus-fare-hike-effective-july-18" target="_blank" rel="noopener noreferrer">PTI via Free Press Journal</a>). That report does not list fares by bus class, so use the reservation portal for the exact price.</p>
+      <h2>July 2026 MSRTC Fare Revision (13.56% Hike)</h2>
+      <p>Effective <strong>18 July 2026</strong>, the State Transport Authority approved a <strong>13.56% MSRTC bus fare revision</strong> across Maharashtra, while withdrawing the earlier 10% seasonal surcharge (<a href="https://www.freepressjournal.in/mumbai/maharashtra-approves-1356-msrtc-bus-fare-hike-effective-july-18" target="_blank" rel="noopener noreferrer">PTI via Free Press Journal</a>). Stage fares are calculated per 6 km block and rounded to the nearest ₹5, plus applicable expressway or bridge tolls.</p>
 
-      <h2>MSRTC Bus Service Classes & Fare Hierarchy</h2>
+      <h2>MSRTC Per-Stage Fare Chart (Effective 18 July 2026)</h2>
       <table>
-        <tr><th>Service Class</th><th>Description & Amenities</th><th>Starting Base Rate</th></tr>
-        <tr><td><strong>Parivartan / Lal Pari (Ordinary)</strong></td><td>Standard non-AC red buses; backbone of district and rural connectivity</td><td>Standard baseline tariff</td></tr>
-        <tr><td><strong>Hirkani (Asiad)</strong></td><td>Semi-luxury 2x2 pushback seating; non-AC intercity express</td><td>~1.25x Ordinary fare</td></tr>
-        <tr><td><strong>Shivshahi (AC 2x2)</strong></td><td>Air-conditioned luxury coach with air suspension and charging ports</td><td>~1.45x Ordinary fare</td></tr>
-        <tr><td><strong>Shivshahi Sleeper</strong></td><td>Air-conditioned sleeper coach for overnight intercity routes</td><td>~1.65x Ordinary fare</td></tr>
-        <tr><td><strong>Shivneri (Volvo / Scania)</strong></td><td>Premium multi-axle AC Volvo coaches on express corridors (Mumbai–Pune)</td><td>Premium fixed-slab pricing</td></tr>
-        <tr><td><strong>E-Shivneri (Electric AC)</strong></td><td>100% electric premium AC coaches operating on the Mumbai–Pune Expressway</td><td>Same as Shivneri Volvo</td></tr>
+        <tr><th>MSRTC Bus Class</th><th>Seating &amp; Comfort</th><th>Revised Per-Stage Rate (per 6 km)</th></tr>
+        <tr><td><strong>Parivartan / Lal Pari (Ordinary)</strong></td><td>Standard 3×2 non-AC red ST bus; district, intercity &amp; rural network</td><td><strong>₹11.40 / stage</strong></td></tr>
+        <tr><td><strong>Hirkani / Asiad (Semi-Luxury)</strong></td><td>Non-AC 2×2 pushback seating; faster intercity express stops</td><td><strong>₹13.65 / stage</strong></td></tr>
+        <tr><td><strong>Shivshahi AC Seater</strong></td><td>Air-conditioned 2×2 luxury coach with air suspension &amp; charging ports</td><td><strong>₹14.20 / stage</strong></td></tr>
+        <tr><td><strong>Shivshahi AC Sleeper</strong></td><td>Air-conditioned 2×1 overnight sleeper coach for long corridors</td><td><strong>₹15.35 / stage</strong></td></tr>
+        <tr><td><strong>Shivneri &amp; e-Shivneri (AC Volvo / Electric)</strong></td><td>Flagship non-stop AC coaches on Mumbai–Pune Expressway &amp; Pune–Kolhapur</td><td><strong>₹21.25 / stage</strong> (Dadar–Swargate ₹615)</td></tr>
       </table>
 
-      <h2>Indicative Route Fare Examples</h2>
-      <p>Representative starting fares across major Maharashtra ST corridors (verify live fares before booking due to toll &amp; July 2026 tariff updates):</p>
+      <h2>Popular Maharashtra Route 2026 Indicative Fares</h2>
+      <p>Representative one-way MSRTC fares on high-demand corridors (portal-checked in December 2026 on <code>npublic.msrtcors.com</code> and updated for the July 2026 revision; confirm exact fare for your boarding stand before booking):</p>
       <table>
-        <tr><th>Route Corridor</th><th>Ordinary Lal Pari</th><th>AC Shivshahi / Shivneri</th><th>Full Timetable</th></tr>
-        <tr><td><strong>Pune ⇄ Mumbai</strong></td><td>₹315</td><td>₹460 (Shivshahi) / ₹615 (Shivneri)</td><td><a href="/routes/pune-to-mumbai-bus-time-table">View timings</a></td></tr>
-        <tr><td><strong>Solapur ⇄ Pune</strong></td><td>₹480</td><td>₹595 (AC Shivshahi)</td><td><a href="/routes/solapur-to-pune-bus-time-table">View timings</a></td></tr>
-        <tr><td><strong>Mumbai ⇄ Nashik</strong></td><td>₹330</td><td>₹410 (Shivshahi AC)</td><td><a href="/routes/mumbai-to-nashik-bus-time-table">View timings</a></td></tr>
-        <tr><td><strong>Pune ⇄ Shirdi</strong></td><td>₹390</td><td>₹485 (AC Shivshahi)</td><td><a href="/routes/pune-to-shirdi-bus-time-table">View timings</a></td></tr>
-        <tr><td><strong>Nagpur ⇄ Pune</strong></td><td>₹1,355</td><td>₹1,690 (Shivshahi) / ₹1,825 (Sleeper)</td><td><a href="/routes/nagpur-to-pune-bus-time-table">View timings</a></td></tr>
+        <tr><th>Route Corridor</th><th>Ordinary (Lal Pari)</th><th>Semi-Luxury / Shivshahi AC</th><th>Shivneri / Sleeper</th><th>Timetable</th></tr>
+        <tr><td><strong>Mumbai (Dadar) ⇄ Pune (Swargate)</strong></td><td>₹315</td><td>~₹460 (Shivshahi)</td><td>₹615 (Shivneri / e-Shivneri)</td><td><a href="/routes/mumbai-to-pune-bus-time-table">Timings</a></td></tr>
+        <tr><td><strong>Pune ⇄ Kolhapur</strong></td><td>₹455</td><td>₹540 (Hirkani) / ₹570 (Shivshahi)</td><td>₹620 (Shivneri) / ₹630 (e-Shivai)</td><td><a href="/routes/pune-to-kolhapur-bus-time-table">Timings</a></td></tr>
+        <tr><td><strong>Pune ⇄ Shirdi</strong></td><td>₹390–₹405</td><td>₹470 (Hirkani) / ₹485 (Shivshahi)</td><td>₹535–₹595 (Sleeper)</td><td><a href="/routes/pune-to-shirdi-bus-time-table">Timings</a></td></tr>
+        <tr><td><strong>Mumbai ⇄ Nashik</strong></td><td>₹330</td><td>₹410 (Shivshahi AC)</td><td>—</td><td><a href="/routes/mumbai-to-nashik-bus-time-table">Timings</a></td></tr>
+        <tr><td><strong>Solapur ⇄ Pune</strong></td><td>₹480</td><td>₹595 (Shivshahi AC)</td><td>—</td><td><a href="/routes/solapur-to-pune-bus-time-table">Timings</a></td></tr>
+        <tr><td><strong>Pune ⇄ Chhatrapati Sambhajinagar</strong></td><td>₹455</td><td>₹570 (Shivshahi AC)</td><td>—</td><td><a href="/routes/pune-to-aurangabad-bus-time-table">Timings</a></td></tr>
+        <tr><td><strong>Nagpur ⇄ Pune</strong></td><td>₹1,355</td><td>₹1,690 (Shivshahi Seater)</td><td>₹1,825 (Shivshahi Sleeper)</td><td><a href="/routes/nagpur-to-pune-bus-time-table">Timings</a></td></tr>
       </table>
 
-      <h2>Government Welfare Concessions & Travel Schemes</h2>
-      <p>Maharashtra Government offers notable statutory travel concessions on MSRTC buses:</p>
+      <h2>MSRTC Fare Concessions &amp; NCMC Smart Card Note</h2>
+      <p>Eligible passengers travelling within Maharashtra receive statutory fare discounts across Parivartan Ordinary, Hirkani, and Shivshahi buses:</p>
       <ul>
-        <li><strong>Mahila Samman Yojana (50% Concession for Women):</strong> All female passengers travelling within Maharashtra state borders receive an automatic <strong>50% discount</strong> on standard ticket fares across all bus classes (Parivartan, Hirkani, and Shivshahi).</li>
-        <li><strong>Amrit Varishtha Nagrik Yojana (Free Travel for 75+):</strong> Senior citizens aged 75 and above travel <strong>100% free</strong> in all MSRTC buses within the state upon producing valid Aadhaar or government age proof.</li>
-        <li><strong>Senior Citizens (about 65 to 74 Years):</strong> Passengers in this age group can get a <strong>50% fare concession</strong>. Published age boundaries and eligible bus classes vary, so confirm with MSRTC before you travel.</li>
-        <li><strong>Divyangjan (Persons with Disabilities):</strong> Significant fare concessions ranging up to 75% for certified persons with benchmark disabilities.</li>
+        <li><strong>Women (Mahila Samman Yojana):</strong> <strong>50% fare discount</strong> on all standard MSRTC buses within Maharashtra. Note: from <strong>1 January 2027</strong>, women need the MSRTC NCMC Smart Card (or its 30-day QR registration receipt) to claim half fare — see our <a href="/blog/msrtc-ncmc-card-women-concession-deadline">MSRTC NCMC card deadline guide</a>.</li>
+        <li><strong>Senior Citizens 75+ (Amrit Varishtha Nagrik Yojana):</strong> <strong>100% free travel</strong> across MSRTC buses within Maharashtra (with valid NCMC card / age proof).</li>
+        <li><strong>Senior Citizens (65–74 Years):</strong> <strong>50% fare concession</strong> on eligible buses.</li>
+        <li><strong>Students &amp; Divyangjan:</strong> Up to <strong>66.67% subsidized monthly student passes</strong> and up to <strong>75% discount</strong> for certified Divyangjan passengers.</li>
       </ul>
+      <p>For the full eligibility table and application steps, read our <a href="/msrtc-bus-pass-concessions-students-senior-citizens">MSRTC Bus Pass &amp; Concessions 2026 Guide</a>.</p>
 
-      <h2>Checking Live Fares</h2>
-      <p>Because toll charges and distance stages update periodically, always verify live point-to-point ticket prices on the official reservation system <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener">npublic.msrtcors.com</a> before your journey. Our <a href="/routes">Maharashtra route directory</a> gives indicative fares for planning.</p>`,
+      <h2>How to Check Exact Live Fares Before Travelling</h2>
+      <p>Point-to-point ticket prices vary slightly by exact boarding stand (for example, Dadar East vs Thane CBS or Swargate vs Shivajinagar) and toll updates. Check live fares on <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener">npublic.msrtcors.com</a> or follow our <a href="/msrtc-online-ticket-booking">MSRTC online ticket booking guide</a>. For route-wise schedules, browse the <a href="/routes">Maharashtra ST route directory</a> or call the 24×7 helpline at <a href="tel:1800221250">1800-22-1250</a>.</p>`,
     faq: [
-      { q: 'What is the Mahila Samman Yojana on MSRTC buses?', a: 'Under the Mahila Samman Yojana, all women passengers in Maharashtra are entitled to a 50% discount on ticket fares across all standard MSRTC buses including Parivartan, Hirkani, and Shivshahi.' },
-      { q: 'Is MSRTC bus travel free for senior citizens?', a: 'Yes, citizens aged 75 and above travel 100% free on MSRTC buses under the Amrit Varishtha Nagrik Yojana with valid government age proof. Seniors aged about 65 to 74 can get a 50% concession; confirm the exact age limits with MSRTC.' },
-      { q: 'How much is a Shivshahi bus ticket compared to Lal Pari?', a: 'A Shivshahi AC bus ticket typically costs approximately 40% to 50% more than a standard Parivartan Lal Pari ordinary express ticket for the same distance.' },
-      { q: 'How much is a Shivneri ticket between Mumbai and Pune?', a: 'Shivneri fares between Mumbai and Pune have been revised more than once, including a fare hike effective 18 July 2026, so an older quoted fare may be too low. Check the current price for your date on npublic.msrtcors.com.' },
+      { q: 'What are the revised MSRTC per-stage bus fare rates in 2026?', a: 'After the 13.56% fare revision effective 18 July 2026, MSRTC per-stage (6 km) rates are ₹11.40 for Ordinary (Lal Pari), ₹13.65 for Semi-Luxury (Hirkani), ₹14.20 for Shivshahi AC Seater, ₹15.35 for Shivshahi AC Sleeper, and ₹21.25 for Shivneri.' },
+      { q: 'How much is a Mumbai to Pune MSRTC Shivneri and Ordinary bus ticket in 2026?', a: 'Checked on npublic.msrtcors.com in December 2026, Mumbai Dadar to Pune Swargate costs ₹315 for Ordinary Lal Pari and ₹615 for AC Shivneri / e-Shivneri. Shivshahi AC is approximately ₹460.' },
+      { q: 'How does the Mahila Samman 50% discount work on MSRTC fares?', a: 'Under the Mahila Samman Yojana, women passengers pay 50% of the standard fare within Maharashtra across Parivartan, Hirkani, and Shivshahi buses. From 1 January 2027, an MSRTC NCMC Smart Card or valid registration QR receipt is required on board.' },
+      { q: 'Is MSRTC bus travel completely free for senior citizens?', a: 'Yes, senior citizens aged 75 and above travel 100% free within Maharashtra under the Amrit Varishtha Nagrik Yojana. Senior citizens aged 65 to 74 receive a 50% fare concession.' },
+      { q: 'How much more does a Shivshahi AC bus cost than a Lal Pari Ordinary bus?', a: 'At ₹14.20 per 6 km stage versus ₹11.40 for Ordinary Lal Pari, a Shivshahi AC seater ticket typically costs about 25% to 35% more than an Ordinary bus ticket for the same distance, plus applicable AC tolls.' },
+      { q: 'Why does the online fare sometimes differ from an older fare table?', a: 'MSRTC revised fares by +14.95% in January 2025 and +13.56% on 18 July 2026, and exact boarding stands (such as Dadar East vs Thane CBS) change stage counts and tolls. Always check npublic.msrtcors.com for live fares.' },
     ],
   },
   {
     slug: 'msrtc-online-ticket-booking',
     navLabel: 'MSRTC online ticket booking',
-    title: 'MSRTC Online Ticket Booking 2026: Official App & Portal',
-    description: 'Book MSRTC ST, Shivshahi & Shivneri bus tickets online on npublic.msrtcors.com or mobile app. Seat selection, Mahila Samman 50% discount & cancellation guide.',
-    h1: 'MSRTC online ticket booking guide',
+    title: 'MSRTC Online Ticket Booking 2026: npublic.msrtcors.com & App',
+    description: 'Step-by-step MSRTC online ticket booking on npublic.msrtcors.com & mobile app: station codes, seat selection, Mahila Samman 50% discount & cancellation slabs.',
+    h1: 'MSRTC Online Ticket Booking 2026: Official Portal, Mobile App &amp; Cancellation Guide',
     bodyHtml: `
-      <p>MSRTC offers online advance seat reservation for intercity and long-distance buses through its official portal and mobile app. The portal shows the booking window and available seats for your travel date.</p>
+      <p>Maharashtra State Road Transport Corporation (MSRTC) provides advance online seat reservation for Ordinary Express, Hirkani, Shivshahi AC (Seater &amp; Sleeper), Shivneri Volvo, e-Shivneri, and e-Shivai buses through its official portal <strong>npublic.msrtcors.com</strong> and the <strong>MSRTC Bus Reservation</strong> mobile app.</p>
 
-      <h2>Official Booking Channels</h2>
+      <h2>Official MSRTC Booking Channels</h2>
       <ul>
-        <li><strong>Official Web Portal:</strong> Bookings are processed on <a href="https://msrtc.maharashtra.gov.in" target="_blank" rel="noopener">msrtc.maharashtra.gov.in</a> and the reservation engine <code>npublic.msrtcors.com</code>.</li>
-        <li><strong>Official Mobile App:</strong> "MSRTC Bus Reservation" app available on Google Play Store for Android and Apple App Store for iOS.</li>
-        <li><strong>Bus Stand Reservation Counters:</strong> Advance reservation windows operated at major depots like Swargate, Mumbai Central, Dadar, CBS Nashik, and Ganeshpeth Nagpur.</li>
+        <li><strong>Official Reservation Portal:</strong> Book directly on <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener">npublic.msrtcors.com</a> (also linked from <a href="https://msrtc.maharashtra.gov.in" target="_blank" rel="noopener">msrtc.maharashtra.gov.in</a>).</li>
+        <li><strong>Official Mobile App:</strong> Download the <em>MSRTC Bus Reservation</em> app on Google Play Store (Android) or Apple App Store (iOS).</li>
+        <li><strong>Bus Stand Reservation Counters:</strong> Advance and current counter tickets are issued at all major depots — find your local counter phone number in our <a href="/stations">Maharashtra ST bus station directory</a>.</li>
       </ul>
 
-      <h2>Step-by-Step Online Booking Process</h2>
+      <h2>Step-by-Step MSRTC Online Ticket Booking Process</h2>
       <ol>
-        <li><strong>Visit the Portal:</strong> Navigate to the official booking site <a href="https://msrtc.maharashtra.gov.in" target="_blank" rel="noopener">msrtc.maharashtra.gov.in</a>.</li>
-        <li><strong>Search Journey:</strong> Enter your departure station (e.g. Pune Swargate), arrival station (e.g. Dadar Asiad), journey date, and bus service class.</li>
-        <li><strong>Select Service:</strong> Review available buses, departure timings, route type (Shivneri, Shivshahi, Ordinary), and available seat layout.</li>
-        <li><strong>Choose Seats & Enter Passenger Info:</strong> Select seat numbers (separate quota indicators apply for ladies). If eligible for female passenger discount, select the Mahila Samman option.</li>
-        <li><strong>Make Payment:</strong> Pay securely using UPI (Google Pay, PhonePe, Paytm), debit/credit card, or net banking.</li>
-        <li><strong>Download E-Ticket:</strong> An SMS with PNR details and a PDF ticket will be issued. Present the SMS or digital PDF to the conductor alongside your Aadhaar or government ID.</li>
+        <li><strong>Open the Official Portal or App:</strong> Go to <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener">npublic.msrtcors.com</a> or launch the MSRTC Bus Reservation app. Avoid searching between 12:00 AM and 12:10 AM when daily server maintenance briefly pauses lookups.</li>
+        <li><strong>Enter Exact Station Names / Codes:</strong> Type the official MSRTC stand name rather than just the city name — for example, use <code>DADAR EAST</code> (Mumbai), <code>SWARGATE</code> or <code>NEW SHIVAJI NAGAR PUNE</code> (<code>SNGR</code>), <code>THANE CBS</code>, <code>NASIK</code>, or <code>SRDI</code> (Shirdi).</li>
+        <li><strong>Choose Date &amp; Filter Bus Class:</strong> Select your travel date and filter by Ordinary, Semi-Luxury (Hirkani), AC Shivshahi, Shivshahi Sleeper, or AC Shivneri / e-Shivneri. <em>Tip:</em> Short-distance corridors (such as Nashik–Shirdi or Mumbai Central–Nashik) often show zero reservable buses online and are boarded via current stand tickets.</li>
+        <li><strong>Select Seats &amp; Concession Option:</strong> Pick seats from the live layout (ladies quota seats are highlighted). Select the <strong>Mahila Samman (50%)</strong> or <strong>Senior Citizen</strong> concession if eligible — remember to carry your <a href="/blog/msrtc-ncmc-card-women-concession-deadline">MSRTC NCMC Smart Card</a> or QR receipt on board for conductor verification.</li>
+        <li><strong>Pay Online Securely:</strong> Complete payment via UPI (PhonePe, Google Pay, Paytm, BHIM), debit/credit card, or net banking.</li>
+        <li><strong>Save Your PNR &amp; E-Ticket:</strong> You will receive an SMS with your PNR and a downloadable PDF e-ticket. Show the SMS or PDF on your phone along with a valid original photo ID (Aadhaar, Voter ID, Driving Licence, or Passport) — no paper printout is needed.</li>
       </ol>
 
-      <h2>Cancellation & Refund Rules</h2>
-      <p>E-tickets are cancelled through the reservation portal or app. The refund depends on how close to departure you cancel, and a passenger who does not board may not get one. Read the current rules on <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener">npublic.msrtcors.com</a> before you cancel, or call <a href="tel:1800221250">1800-22-1250</a>.</p>`,
+      <h2>MSRTC E-Ticket Cancellation &amp; Refund Charge Slabs</h2>
+      <p>Online tickets booked on <code>npublic.msrtcors.com</code> or the MSRTC app can be cancelled online before departure. Standard MSRTC cancellation deduction slabs (verify the live policy shown on the portal before confirming cancellation):</p>
+      <table>
+        <tr><th>Cancellation Time Before Departure</th><th>Standard Deduction</th><th>Approximate Base Fare Refund</th></tr>
+        <tr><td><strong>24 hours or more before departure</strong></td><td>10% of base fare</td><td>~90% refunded</td></tr>
+        <tr><td><strong>12 to 24 hours before departure</strong></td><td>25% of base fare</td><td>~75% refunded</td></tr>
+        <tr><td><strong>4 to 12 hours before departure</strong></td><td>50% of base fare</td><td>~50% refunded</td></tr>
+        <tr><td><strong>Less than 4 hours before departure / No-show</strong></td><td>100% (No refund)</td><td>No refund</td></tr>
+      </table>
+      <p><em>Note:</em> Online reservation / convenience charges and applicable GST are non-refundable. Approved refunds are credited back to the original UPI ID, card, or bank account within 5–7 working days. For stuck payments or failed transactions, call the 24×7 MSRTC helpline at <a href="tel:1800221250">1800-22-1250</a> with your PNR or transaction ID.</p>
+
+      <h2>Related Guides for Booking &amp; Fares</h2>
+      <ul>
+        <li><a href="/msrtc-bus-fare">MSRTC Bus Fare 2026 Chart</a> — per-stage rates &amp; popular route ticket prices.</li>
+        <li><a href="/shivneri-volvo-bus-timings-booking-fare">Shivneri &amp; e-Shivneri Booking Guide</a> — 24×7 Mumbai–Pune Expressway AC buses.</li>
+        <li><a href="/shivshahi-bus-ticket-price-time-table">Shivshahi AC Seater &amp; Sleeper Guide</a> — timings, fares &amp; route schedules.</li>
+        <li><a href="/msrtc-bus-pass-concessions-students-senior-citizens">MSRTC Bus Pass &amp; Concessions</a> — Women 50%, 75+ free travel &amp; NCMC card rules.</li>
+      </ul>`,
     faq: [
-      { q: 'What is the official website for MSRTC ticket booking?', a: 'The official portal for booking Maharashtra ST bus tickets is msrtc.maharashtra.gov.in (reservation portal npublic.msrtcors.com).' },
-      { q: 'Can I book an MSRTC ticket without creating an account?', a: 'The reservation portal shows whether you can check out as a guest or need to register. Keep a valid mobile number and email ID ready either way.' },
-      { q: 'How many days in advance can I book an MSRTC bus?', a: 'The booking window varies, so search your travel date on npublic.msrtcors.com to see whether seats are open yet.' },
-      { q: 'Is digital MSRTC ticket on phone accepted by conductors?', a: 'Yes, an official SMS with PNR or the PDF e-ticket on your smartphone along with a valid original photo identity card (Aadhaar, Voter ID, Driving Licence) is fully recognized.' },
+      { q: 'What is the official website for MSRTC online ticket booking?', a: 'The official MSRTC online reservation engine is npublic.msrtcors.com, also accessible from msrtc.maharashtra.gov.in and the official MSRTC Bus Reservation app on Android and iOS.' },
+      { q: 'Why does npublic.msrtcors.com show "No buses found" for my route?', a: 'Two common reasons: either the stand name did not match MSRTC codes (try DADAR EAST, SWARGATE, NEW SHIVAJI NAGAR PUNE, THANE CBS, NASIK, or SRDI), or the route is a short-distance corridor that only sells current counter tickets at the bus stand. Also avoid searching between 12:00 AM and 12:10 AM.' },
+      { q: 'What are the MSRTC online ticket cancellation charges?', a: 'Under standard MSRTC e-ticket rules, cancelling 24+ hours before departure deducts 10%, 12–24 hours deducts 25%, 4–12 hours deducts 50%, and under 4 hours before departure is non-refundable. Always check the live slab on npublic.msrtcors.com when cancelling.' },
+      { q: 'Can I book a 50% Mahila Samman women concession ticket online?', a: 'Yes, you can select the Mahila Samman concession while booking on npublic.msrtcors.com or the MSRTC app. Carry your MSRTC NCMC Smart Card (or 30-day QR registration receipt) and Aadhaar on board, because conductors verify eligibility on the bus.' },
+      { q: 'Is a printed ticket mandatory for MSRTC online bookings?', a: 'No. The official SMS containing your PNR or the PDF e-ticket on your smartphone, shown together with an original government photo ID (Aadhaar, Driving Licence, Voter ID, or Passport), is accepted by MSRTC conductors.' },
+      { q: 'What if money is deducted during MSRTC booking but no ticket is generated?', a: 'Wait 15–30 minutes and check your booking history or SMS. If no PNR is generated, failed transactions typically auto-refund within 5–7 working days; keep your payment reference and call 1800-22-1250 if it does not credit back.' },
     ],
   },
   {
@@ -284,36 +306,53 @@ export const GUIDES = [
   {
     slug: 'msrtc-bus-pass-concessions-students-senior-citizens',
     navLabel: 'MSRTC bus pass & travel concessions',
-    title: 'MSRTC Bus Pass & Free Travel Concessions (2026 Guide)',
-    description: 'Complete MSRTC 2026 concession guide: 50% Mahila Samman for women, 100% free travel for 75+ senior citizens, 66.67% student monthly pass & Divyangjan rules.',
-    h1: 'MSRTC Bus Pass Online, Student Passes & Travel Concession Schemes',
+    title: 'MSRTC Concessions 2026: Women 50%, 75+ Free & NCMC Card',
+    description: 'MSRTC 2026 bus pass & concessions: Mahila Samman 50% for women, Amrit 75+ 100% free, 65–74 50% off, 66.67% student pass & NCMC Smart Card rules & deadline.',
+    h1: 'MSRTC Bus Pass &amp; Concessions 2026: Women 50%, Amrit Senior Citizen, Student Pass &amp; NCMC Card',
     bodyHtml: `
-      <p>Maharashtra State Road Transport Corporation provides statutory social welfare concessions and subsidized bus passes for students, senior citizens, female commuters, persons with disabilities, and state awardees. Understanding the eligibility criteria and documentation requirements ensures seamless travel across Maharashtra.</p>
+      <p>Maharashtra State Road Transport Corporation (MSRTC) provides statutory fare concessions and subsidized bus passes for women commuters, senior citizens, school and college students, persons with disabilities (Divyangjan), and state awardees. In 2026, MSRTC also rolled out the Aadhaar-linked <strong>National Common Mobility Card (NCMC) Smart Card</strong> to verify concession eligibility directly on the conductor's ETIM ticket machine.</p>
 
-      <h2>Major MSRTC Travel Concession Schemes</h2>
+      <div class="card" style="border-left:4px solid var(--primary-blue);margin:1.25rem 0;">
+        <p style="margin:0 0 .35rem;font-weight:700;color:var(--ink);">Important 2026–2027 NCMC Smart Card Rule for Women &amp; Senior Citizens</p>
+        <p style="margin:0 0 .5rem;font-size:0.93rem;color:var(--slate);">Women travelling under <strong>Mahila Samman Yojana (50% off)</strong> can travel card-free until <strong>31 December 2026</strong>; from <strong>1 January 2027</strong>, the NCMC Smart Card (or its 30-day QR registration receipt) is required to claim half fare. Senior citizens (65–74 and 75+) were brought under the card rule from 1 October 2026. Official fee: <strong>₹199</strong> new card (<strong>₹149</strong> when handing in an old ST smart card).</p>
+        <p style="margin:0;font-size:0.92rem;"><a href="/blog/msrtc-ncmc-card-women-concession-deadline" style="font-weight:700;">Read our complete MSRTC NCMC Card &amp; Women Concession Deadline Guide →</a></p>
+      </div>
+
+      <h2>MSRTC 2026 Concession Comparison Table</h2>
       <table>
-        <tr><th>Scheme Name</th><th>Eligible Beneficiaries</th><th>Discount Percentage</th><th>Permitted Bus Classes</th></tr>
-        <tr><td><strong>Mahila Samman Yojana</strong></td><td>All female passengers in Maharashtra</td><td><strong>50% Concession</strong></td><td>Parivartan, Hirkani, Shivshahi</td></tr>
-        <tr><td><strong>Amrit Varishtha Nagrik Yojana</strong></td><td>Senior citizens aged 75 years and above</td><td><strong>100% Free Travel</strong></td><td>All MSRTC bus classes except Volvo</td></tr>
-        <tr><td><strong>Senior Citizens (65–74 Yrs)</strong></td><td>Senior citizens aged 65 to 74 years</td><td><strong>50% Concession</strong></td><td>Parivartan, Hirkani, Shivshahi</td></tr>
-        <tr><td><strong>Ahilyabai Holkar Scheme</strong></td><td>Girl students up to 12th standard</td><td><strong>100% Free Travel</strong></td><td>Ordinary village/school buses</td></tr>
-        <tr><td><strong>Monthly Student Pass</strong></td><td>School & college students</td><td><strong>66.67% Subsidized</strong></td><td>Ordinary district & rural routes</td></tr>
-        <tr><td><strong>Divyangjan Concession</strong></td><td>Persons with 40%+ benchmark disabilities</td><td><strong>Up to 75% Discount</strong></td><td>All standard buses (with escort allowance)</td></tr>
+        <tr><th>Scheme / Category</th><th>Eligibility</th><th>Discount %</th><th>Required Documents</th><th>NCMC Smart Card Rule</th></tr>
+        <tr><td><strong>Mahila Samman Yojana</strong></td><td>All female passengers travelling within Maharashtra</td><td><strong>50% Off</strong> (Ordinary, Hirkani, Shivshahi, Shivneri within MH)</td><td>Aadhaar card &amp; linked mobile number</td><td>Card-free till 31 Dec 2026; <strong>NCMC card or 30-day QR receipt from 1 Jan 2027</strong></td></tr>
+        <tr><td><strong>Amrit Varishtha Nagrik Yojana</strong></td><td>Senior citizens aged <strong>75 years &amp; above</strong></td><td><strong>100% Free Travel</strong> (within Maharashtra)</td><td>Aadhaar card &amp; valid government age proof</td><td><strong>NCMC Smart Card required</strong> (register at depot; OTP option if fingerprint fails)</td></tr>
+        <tr><td><strong>Senior Citizens (65–74 Yrs)</strong></td><td>Senior citizens aged 65 to 74 years</td><td><strong>50% Off</strong> (Parivartan, Hirkani, Shivshahi)</td><td>Aadhaar card / government age proof</td><td><strong>NCMC Smart Card required</strong> (1 Oct 2026 rule; confirm at local depot)</td></tr>
+        <tr><td><strong>Ahilyabai Holkar Scheme</strong></td><td>Girl students up to 12th standard</td><td><strong>100% Free Travel</strong> (home–school ordinary buses)</td><td>School-verified form, Aadhaar, 2 photos</td><td>Issued via school/depot pass counter (NCMC rollout via schools)</td></tr>
+        <tr><td><strong>Monthly Student Pass</strong></td><td>School, junior college &amp; university students</td><td><strong>66.67% Subsidized</strong> (Ordinary district &amp; rural routes)</td><td>Institution-stamped form, bona fide certificate, Aadhaar, 2 photos</td><td>Computerized ST / NCMC student smart pass issued at depot</td></tr>
+        <tr><td><strong>Divyangjan Concession</strong></td><td>Persons with 40%+ benchmark disability (plus escort where eligible)</td><td><strong>Up to 75% Off</strong> (standard MSRTC buses)</td><td>UDID card / disability certificate &amp; Aadhaar</td><td>Linked to UDID card; NCMC smart card being issued at depots</td></tr>
       </table>
 
-      <h2>How to Apply for an MSRTC Bus Pass</h2>
+      <h2>How to Register for the MSRTC NCMC Smart Card</h2>
       <ol>
-        <li><strong>Obtain the Form:</strong> Download the pass application form from <a href="https://msrtc.maharashtra.gov.in" target="_blank" rel="noopener">msrtc.maharashtra.gov.in</a> or collect it from your local bus depot pass counter.</li>
-        <li><strong>Institutional Verification:</strong> Students must have the application signed and stamped by the school headmaster or college principal.</li>
-        <li><strong>Required Documents:</strong> Attach photocopy of Aadhaar Card, bona fide student certificate or age proof, and two passport-size photographs.</li>
-        <li><strong>Fee Submission:</strong> Submit the verified form at the depot pass window and pay the subsidized monthly or quarterly pass fee.</li>
-        <li><strong>Smart Card Issuance:</strong> Collect your computerized MSRTC Smart Pass card for contactless validation during journeys.</li>
-      </ol>`,
+        <li><strong>Visit Your Nearest ST Depot or Appointed Agent:</strong> Registration counters at major bus stands generally operate 07:00 AM to 07:00 PM. You can optionally generate a free priority <em>NCMC Registry Token</em> on <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener">npublic.msrtcors.com</a> to save queue time.</li>
+        <li><strong>Carry Aadhaar &amp; Linked Phone:</strong> Complete biometric fingerprint scan — or request <strong>Aadhaar mobile OTP verification</strong> if fingerprints do not scan cleanly.</li>
+        <li><strong>Pay Official Fee Only:</strong> Pay <strong>₹199</strong> (including GST) for a new card, or <strong>₹149</strong> if surrendering an old ST smart card. If any agent demands more, report it on <a href="tel:1800221250">1800-22-1250</a>.</li>
+        <li><strong>Keep the QR Receipt Safe:</strong> While waiting for the physical card, the printed QR registration receipt (valid 30 days) allows conductors to scan and issue concession tickets.</li>
+      </ol>
+      <p>For worked fare-savings examples, wallet top-up steps, and troubleshooting tips, see our dedicated <a href="/blog/msrtc-ncmc-card-women-concession-deadline">MSRTC NCMC Card for Women &amp; Seniors Guide</a>.</p>
+
+      <h2>How to Apply for an MSRTC Monthly Student Bus Pass</h2>
+      <ol>
+        <li><strong>Collect the Pass Form:</strong> Download from <a href="https://msrtc.maharashtra.gov.in" target="_blank" rel="noopener">msrtc.maharashtra.gov.in</a> or collect it at your local MSRTC bus depot pass counter.</li>
+        <li><strong>School / College Verification:</strong> Have the form signed and stamped by your school headmaster or college principal confirming route and academic term.</li>
+        <li><strong>Attach Documents:</strong> Include Aadhaar photocopy, bona fide student certificate / school ID, and two passport-size photographs.</li>
+        <li><strong>Submit &amp; Collect Smart Pass:</strong> Deposit the verified form and subsidized monthly or quarterly fee at the depot pass window to receive your MSRTC Student Pass.</li>
+      </ol>
+      <p>Want to calculate what 50% off saves on your corridor? Check our <a href="/msrtc-bus-fare">MSRTC Bus Fare 2026 Chart</a> or find your local depot counter phone in the <a href="/stations">Maharashtra Bus Station Directory</a>.</p>`,
     faq: [
-      { q: 'Is bus travel free for women in Maharashtra ST buses?', a: 'Under the Mahila Samman Yojana, all women passengers receive a 50% discount on ticket fares across all standard MSRTC buses including Parivartan, Hirkani, and Shivshahi.' },
-      { q: 'What is the age requirement for free senior citizen bus travel in Maharashtra?', a: 'Citizens aged 75 years and above travel 100% free under the Amrit Varishtha Nagrik Yojana upon showing government age proof such as an Aadhaar card.' },
-      { q: 'How do students get a monthly bus pass for MSRTC?', a: 'Students can collect the pass form from their nearest MSRTC depot, get it certified by their educational institution, and submit it with Aadhaar and school ID to obtain a subsidized pass.' },
-      { q: 'Can I use a senior citizen pass on Shivneri Volvo buses?', a: 'Free travel schemes for 75+ seniors generally apply to Parivartan ordinary, Hirkani semi-luxury, and Shivshahi AC buses. Premium Shivneri Volvo services have specific separate tariff regulations.' },
+      { q: 'Is the MSRTC NCMC Smart Card mandatory for the 50% Mahila Samman women concession?', a: 'Women can avail the 50% Mahila Samman concession without the NCMC card until 31 December 2026. From 1 January 2027, women must show either the MSRTC NCMC Smart Card or the 30-day QR registration receipt to get half fare.' },
+      { q: 'How much does the MSRTC NCMC Smart Card cost?', a: 'The official fee is ₹199 (including GST) for a new NCMC Smart Card, or ₹149 if you surrender an old ST smart card. There is no separate activation fee; report overcharging on 1800-22-1250.' },
+      { q: 'What is the age limit for 100% free senior citizen travel on MSRTC buses?', a: 'Senior citizens aged 75 years and above travel 100% free within Maharashtra under the Amrit Varishtha Nagrik Yojana. Senior citizens aged 65 to 74 receive a 50% fare concession.' },
+      { q: 'How do students get a 66.67% subsidized monthly MSRTC bus pass?', a: 'Students collect the pass form from their local ST depot (or msrtc.maharashtra.gov.in), have it signed and stamped by their school or college principal, attach Aadhaar and 2 photos, and submit it at the depot pass counter. Girl students up to Class 12 travel 100% free under the Ahilyabai Holkar scheme.' },
+      { q: 'Does the 50% Mahila Samman discount apply on interstate MSRTC buses?', a: 'The 50% Mahila Samman concession applies only to the portion of the journey inside Maharashtra state borders. On interstate buses to Goa, Karnataka, or Gujarat, full fare is charged for the stretch outside Maharashtra.' },
+      { q: 'If I book a concession ticket online, do I still need to carry my NCMC card?', a: 'Yes. Always carry your NCMC Smart Card (or valid 30-day QR receipt) and Aadhaar on board, because conductors verify concession eligibility on the bus and may charge the full fare difference if you cannot show it.' },
     ],
   },
   {

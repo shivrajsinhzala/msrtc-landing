@@ -15,6 +15,12 @@ export const DEPOTS = [
   {
     city: 'pune',
     region: 'Pune',
+    portalCode: 'SWARGATE / NEW SHIVAJI NAGAR PUNE (SNGR)',
+    boardingTips: [
+      'Swargate Bus Station handles South & West Maharashtra routes (Mumbai Shivneri/e-Shivneri, Kolhapur, Satara, Mahabaleshwar, Solapur, Konkan).',
+      'Shivajinagar (Wakdewadi / New Shivajinagar) is the primary stand for North Maharashtra and Marathwada corridors including Nashik, Shirdi, Chhatrapati Sambhajinagar, and Ahmednagar.',
+      'Pune Railway Station ST Stand runs dedicated Shivneri & e-Shivneri Expressway coaches to Mumbai Dadar, Thane, and Borivali.',
+    ],
     stands: [
       { label: 'Swargate Bus Station', numbers: ['020-24449980', '020-24441591'] },
       { label: 'Shivajinagar (Wakdewadi) Bus Station', numbers: ['020-25536970', '020-25827551'] },
@@ -24,6 +30,12 @@ export const DEPOTS = [
   {
     city: 'mumbai',
     region: 'Mumbai',
+    portalCode: 'DADAR EAST / MUMBAI CENTRAL',
+    boardingTips: [
+      'Dadar East (Asiad / Pritam Hotel Stand) is the main Expressway hub for 24×7 Shivneri and e-Shivneri buses to Pune Swargate and Pune Station.',
+      'Mumbai Central Bus Station and Parel Bus Depot operate long-distance Konkan (Ratnagiri, Sindhudurg, Goa), Kolhapur, Shirdi, and Western Maharashtra ST services.',
+      'Borivali (Sukurwadi) serves Western Suburbs passengers heading to Pune, Nashik, Shirdi, and North Maharashtra; Kurla Nehru Nagar connects Eastern Suburbs to Pune and Konkan.',
+    ],
     stands: [
       { label: 'Mumbai Central Bus Station', numbers: ['022-23024074', '022-23072371'] },
       { label: 'Parel Bus Depot', numbers: ['022-24229905'] },
@@ -34,6 +46,12 @@ export const DEPOTS = [
   {
     city: 'thane',
     region: 'Thane',
+    portalCode: 'THANE CBS / THANE VANDANA',
+    boardingTips: [
+      'Thane Vandana Bus Station is the main boarding stand for Mumbai–Pune Shivneri/e-Shivneri and Pune-bound AC coaches.',
+      'Thane CBS (Central Bus Station) handles Shirdi, Nashik, Konkan, and inter-district Parivartan and Hirkani departures.',
+      'Kalyan and Bhiwandi stands serve suburban commuters and direct buses toward Ahmednagar, Pune, and Nashik via Murbad or Kasara.',
+    ],
     stands: [
       { label: 'Thane Vandana Bus Station', numbers: ['022-25332504'] },
       { label: 'Thane CBS (Central Bus Station)', numbers: ['022-25334884'] },
@@ -83,6 +101,13 @@ export const DEPOTS = [
   {
     city: 'nashik',
     region: 'Nashik',
+    portalCode: 'NASIK / NASIK CBS',
+    boardingTips: [
+      'Nashik CBS (Central Bus Stand, next to Thakkar Bazar) is the primary city hub for Pune, Shirdi, Chhatrapati Sambhajinagar (Aurangabad), Ahmednagar, and Trimbakeshwar buses.',
+      'Mahamarg Bus Station (Mumbai Naka / Highway Stand) handles express highway departures toward Mumbai (Dadar, Borivali, Thane), Kalyan, and long-distance Shivshahi AC coaches so buses avoid inner-city traffic.',
+      'Thakkar Bazar / New CBS platforms serve frequent district and North Maharashtra (Dhule, Jalgaon, Malegaon) departures; confirm whether your bus departs from Old CBS or Mahamarg before heading out.',
+      'Nashik Road Bus Station (near Nashik Road Railway Station) is convenient for rail-to-bus transfers toward Shirdi, Sinnar, Sangamner, and Pune.',
+    ],
     stands: [
       { label: 'Nashik CBS (Thakkar Bazar)', numbers: ['0253-2309308'] },
       { label: 'Mahamarg Bus Station', numbers: ['0253-2309309'] },
@@ -127,6 +152,11 @@ export const DEPOTS = [
   {
     city: 'shirdi',
     region: 'Shirdi',
+    portalCode: 'SRDI (SHIRDI)',
+    boardingTips: [
+      'Shirdi Sai Baba Temple Bus Stand is within walking distance of the temple gates and operates frequent Ordinary, Hirkani, and Sleeper buses to Pune, Mumbai, Thane, and Nashik.',
+      'Online bookings for Shirdi use the station code SRDI on npublic.msrtcors.com; during major festivals and weekends, book return seats early as evening Pune departures fill quickly.',
+    ],
     stands: [
       { label: 'Shirdi Sai Baba Temple Bus Stand', numbers: ['02423-255222'] },
       { label: 'Kopargaon Bus Stand', numbers: ['02423-222225'] },
@@ -136,6 +166,11 @@ export const DEPOTS = [
     city: 'chhatrapati-sambhajinagar',
     region: 'Chhatrapati Sambhajinagar',
     alsoKnownAs: 'Aurangabad',
+    portalCode: 'AURANGABAD / SAMBHAJINAGAR CBS',
+    boardingTips: [
+      'Central Bus Stand (CBS) handles major intercity corridors to Pune, Mumbai, Nashik, Jalgaon, and Ajanta/Ellora tourist services.',
+      'CIDCO Bus Station is the preferred boarding point for East-side residents and buses heading toward Jalna, Beed, Nanded, and Marathwada districts.',
+    ],
     stands: [
       { label: 'Central Bus Stand (CBS)', numbers: ['0240-2240184', '0240-2242148'] },
       { label: 'CIDCO Bus Station', numbers: ['0240-2240149'] },
@@ -204,6 +239,10 @@ export const DEPOTS = [
   {
     city: 'solapur',
     region: 'Solapur',
+    boardingTips: [
+      'Solapur Central Bus Station runs frequent Parivartan and Shivshahi AC buses to Pune, Tuljapur, Pandharpur, Kolhapur, and Hyderabad/Karnataka border routes.',
+      'Pandharpur Bus Station and Akkalkot Stand handle high-frequency pilgrimage buses; confirm platform bays during Ashadhi and Kartiki Ekadashi.',
+    ],
     stands: [
       { label: 'Solapur Central Bus Station', numbers: ['0217-2733333', '0217-2733343'] },
       { label: 'Pandharpur Bus Station', numbers: ['02186-223178', '02186-223114'] },
@@ -213,6 +252,10 @@ export const DEPOTS = [
   {
     city: 'kolhapur',
     region: 'Kolhapur',
+    boardingTips: [
+      'Kolhapur CBS Bus Station is the main intercity hub for Pune (Shivneri, e-Shivai, Shivshahi, Ordinary), Mumbai, Satara, Sangli, and Goa/Belagavi routes.',
+      'Rankala Bus Station primarily serves Konkan-bound buses (Ratnagiri, Malvan, Sawantwadi via Gaganbawda/Phonda) and western taluka routes.',
+    ],
     stands: [
       { label: 'Kolhapur CBS Bus Station', numbers: ['0231-2650620', '0231-2651447'] },
       { label: 'Rankala Bus Station', numbers: ['0231-2624462'] },
@@ -289,6 +332,10 @@ export const DEPOTS = [
   {
     city: 'nagpur',
     region: 'Nagpur',
+    boardingTips: [
+      'Ganeshpeth Central Bus Station is Nagpur’s main MSRTC terminal for Amravati, Wardha, Akola, Chandrapur, Yavatmal, and overnight Pune Shivshahi Seater/Sleeper coaches.',
+      'Mor Bhavan Bus Station serves city and suburban transit along with select regional ST departures; confirm your departure stand on your e-ticket before travelling.',
+    ],
     stands: [
       { label: 'Ganeshpeth Central Bus Station', numbers: ['0712-2726221', '0712-2526357'] },
       { label: 'Mor Bhavan Bus Station', numbers: ['0712-2533355'] },

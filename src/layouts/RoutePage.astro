@@ -61,12 +61,14 @@ const {
 
 const tel = (n: string) => n.replace(/[^0-9]/g, '');
 
+const isSambhajinagar = (c: string) =>
+  c === 'Chhatrapati Sambhajinagar' || c === 'Aurangabad';
 const displayCity = (c: string) =>
-  c === 'Chhatrapati Sambhajinagar' ? 'Chhatrapati Sambhajinagar (Aurangabad)' : c;
+  isSambhajinagar(c) ? 'Chhatrapati Sambhajinagar (Aurangabad)' : c;
 const originDisplay = displayCity(originCity);
 const destDisplay = displayCity(destinationCity);
 const hasSambhajinagar =
-  originCity === 'Chhatrapati Sambhajinagar' || destinationCity === 'Chhatrapati Sambhajinagar';
+  isSambhajinagar(originCity) || isSambhajinagar(destinationCity);
 
 const startingPrice = fares[0]?.price || '₹200';
 const rawTitle = hasSambhajinagar
@@ -83,30 +85,30 @@ const quickAnswer = `${originDisplay} to ${destDisplay} is about ${distanceKm} k
 
 const breadcrumbs = [
   { label: 'Routes & Timetables', href: '/routes' },
-  { label: `${originCity} to ${destinationCity}`, href: path },
+  { label: `${originDisplay} to ${destDisplay}`, href: path },
 ];
 
 const faqs = [
   {
     q: `How often do buses run from ${originDisplay} to ${destDisplay}?`,
-    a: `MSRTC buses on the ${originDisplay} to ${destDisplay} route run ${frequency.toLowerCase()}, as an indicative guide. The first listed departure from ${originCity} is ${firstBus} and the last is ${lastBus}. Confirm exact departures on the MSRTC portal or helpline.`,
+    a: `MSRTC buses on the ${originDisplay} to ${destDisplay} route run ${frequency.toLowerCase()}, as an indicative guide. The first listed departure from ${originDisplay} is ${firstBus} and the last is ${lastBus}. Confirm exact departures on the MSRTC portal or helpline.`,
   },
   {
     q: `What is the ticket fare for ${originDisplay} to ${destDisplay} MSRTC buses?`,
     a: `Indicative fares run from about ${fares[0].price} for ${fares[0].type} to about ${fares[fares.length - 1].price} for ${fares[fares.length - 1].type}. These may not include the latest fare revision, so check the MSRTC portal for the current price. Women passengers can get a 50% concession under Mahila Samman Yojana.`,
   },
   {
-    q: `What is the travel distance and duration between ${originCity} and ${destinationCity}?`,
+    q: `What is the travel distance and duration between ${originDisplay} and ${destDisplay}?`,
     a: `The road distance between ${originDisplay} and ${destDisplay} is approximately ${distanceKm} km via ${highway}, taking on average ${durationHours}.`,
   },
   {
-    q: `Where does the bus depart from in ${originCity}, and what is the enquiry desk phone?`,
+    q: `Where does the bus depart from in ${originDisplay}, and what is the enquiry desk phone?`,
     a: `Buses depart from ${originStandName}. Passengers can verify platform departures directly with the station counter at ${originStandPhone} or call the statewide MSRTC helpline at 1800-22-1250.`,
   },
   ...(hasSambhajinagar
     ? [
         {
-          q: `Is the ${originCity} to ${destinationCity} ST bus the same as the Sambhaji Nagar / Aurangabad bus?`,
+          q: `Is the ${originDisplay} to ${destDisplay} ST bus the same as the Sambhaji Nagar / Aurangabad bus?`,
           a: `Yes. Aurangabad was officially renamed Chhatrapati Sambhajinagar (commonly searched as Sambhaji Nagar). MSRTC ST and Shivshahi AC buses on this corridor run ${frequency.toLowerCase()} between ${originStandName} and ${destinationStandName}, taking ${durationHours} with indicative fares starting from ${startingPrice}.`,
         },
       ]
@@ -114,14 +116,18 @@ const faqs = [
 ];
 
 const regionalTerms = `${originCity} ते ${destinationCity} एसटी बस वेळापत्रक, तिकीट दर, पहिली बस, अंतिम बस, शिवशाही बस`;
-const aliasKeywords = hasSambhajinagar ? `, ${originCity} to sambhaji nagar bus, ${originCity} to aurangabad msrtc bus, sambhajinagar bus timetable` : '';
+const aliasKeywords = hasSambhajinagar
+  ? isSambhajinagar(originCity)
+    ? `, aurangabad to ${destinationCity} bus, sambhaji nagar to ${destinationCity} bus, chhatrapati sambhajinagar to ${destinationCity} msrtc bus`
+    : `, ${originCity} to aurangabad bus, ${originCity} to sambhaji nagar bus, ${originCity} to chhatrapati sambhajinagar msrtc bus`
+  : '';
 const keywords = `${originCity} to ${destinationCity} bus timetable, ${originCity} to ${destinationCity} bus ticket price, ${originCity} to ${destinationCity} msrtc schedule, ${originCity} to ${destinationCity} shivshahi bus${aliasKeywords}, ${regionalTerms}`;
 
 const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'BusTrip',
-    name: `${originCity} to ${destinationCity} MSRTC Bus`,
+    name: `${originDisplay} to ${destDisplay} MSRTC Bus`,
     url: `${SITE}${path}`,
     description: metaDesc,
     departureBusStop: {
@@ -230,7 +236,7 @@ const jsonLd = [
     <!-- Bus Ticket Fare Breakdown -->
     <section aria-labelledby="fare-table-heading" style="margin:2.5rem 0;">
       <h2 class="section-title" id="fare-table-heading" style="font-size:1.55rem;margin-bottom:0.35rem;">
-        {originCity} to {destinationCity} Bus Ticket Prices &amp; Categories
+        {originDisplay} to {destDisplay} Bus Ticket Prices &amp; Categories
       </h2>
       <p class="section-subtitle" style="margin-bottom:1rem;">
         Indicative one-way fares by MSRTC service class on this corridor:
@@ -367,7 +373,7 @@ const jsonLd = [
     <!-- Frequently Asked Questions -->
     <section aria-labelledby="faq-heading" style="margin:2.5rem 0;">
       <h2 class="section-title" id="faq-heading" style="font-size:1.55rem;margin-bottom:1rem;">
-        Frequently Asked Questions — {originCity} to {destinationCity}
+        Frequently Asked Questions — {originDisplay} to {destDisplay}
       </h2>
       <div style="display:flex;flex-direction:column;gap:1rem;">
         {faqs.map((f) => (

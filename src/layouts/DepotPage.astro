@@ -7,7 +7,14 @@ import { SITE } from '../config/site.mjs';
 
 interface Stand { label: string; numbers: string[]; }
 interface Props {
-  depot: { city: string; region: string; alsoKnownAs?: string; stands: Stand[] };
+  depot: {
+    city: string;
+    region: string;
+    alsoKnownAs?: string;
+    portalCode?: string;
+    boardingTips?: string[];
+    stands: Stand[];
+  };
   cityName: string;
   path: string;
   siblingLinks: { href: string; label: string }[];
@@ -41,13 +48,15 @@ const getTerminalLandmark = (label: string, city: string): string => {
 const landmark = getTerminalLandmark(primaryStand.label, cityName);
 
 // Connected express routes originating or ending at this depot
-const connectedRoutes = ROUTES.filter(
-  (r) =>
-    r.originCity.toLowerCase().includes(depot.city.toLowerCase()) ||
-    r.destinationCity.toLowerCase().includes(depot.city.toLowerCase()) ||
-    r.originCity.toLowerCase().includes(cityName.toLowerCase()) ||
-    r.destinationCity.toLowerCase().includes(cityName.toLowerCase())
-);
+const matchTokens = [depot.city, cityName, depot.alsoKnownAs]
+  .filter(Boolean)
+  .map((t) => (t as string).toLowerCase());
+
+const connectedRoutes = ROUTES.filter((r) => {
+  const orig = r.originCity.toLowerCase();
+  const dest = r.destinationCity.toLowerCase();
+  return matchTokens.some((tok) => orig.includes(tok) || dest.includes(tok));
+});
 
 const titleCandidates = landmark
   ? [
@@ -76,23 +85,53 @@ const breadcrumbs = [
   { label: `${cityName} Bus Station`, href: path },
 ];
 
+const defaultBoardingTips = [
+  `${primaryStand.label} is the primary MSRTC inquiry and boarding terminal for ${cityName} division; arrive 15–20 minutes before departure to confirm your platform bay.`,
+  multi
+    ? `${cityName} has ${stands.length} listed stands (${stands.map((s) => s.label).join(', ')}). Check your e-ticket or call ${primaryNumber} to verify which stand your bus departs from.`
+    : `For short-distance district and taluka buses from ${cityName}, current tickets are issued at the stand counter or on board by the conductor.`,
+  `When searching online on npublic.msrtcors.com, type the official stand name${depot.portalCode ? ` (e.g. ${depot.portalCode})` : ` for ${cityName}`} and avoid searching between 12:00 AM and 12:10 AM during daily server maintenance.`,
+];
+const boardingTips = depot.boardingTips && depot.boardingTips.length > 0 ? depot.boardingTips : defaultBoardingTips;
+
+const topCorridorNames = connectedRoutes
+  .slice(0, 4)
+  .map((r) => `${r.originCity}–${r.destinationCity}`)
+  .join(', ');
+
 const faqs = [
   {
     q: `What is the published MSRTC enquiry number for ${cityName} bus station?`,
-    a: `The primary telephone inquiry desk at ${cityName} bus station is ${primaryNumber}. For 24x7 customer support across Maharashtra, passengers can also dial toll-free 1800-22-1250.`,
+    a: `The primary telephone inquiry desk at ${cityName} (${primaryStand.label}) is ${primaryNumber}. For 24x7 statewide customer support, delays, or refund help, dial the toll-free MSRTC helpline 1800-22-1250.`,
   },
   {
-    q: `Which ${cityName} bus stands are listed here?`,
-    a: `This page lists ${stands.length} bus stand${multi ? 's' : ''} for ${cityName}: ${stands.map(s => s.label).join(', ')}.`,
+    q: `Which ${cityName} MSRTC bus stands are listed on this page?`,
+    a: `This directory covers ${stands.length} MSRTC bus stand${multi ? 's' : ''} in ${cityName} division: ${stands.map((s) => s.label).join(', ')}.`,
   },
   {
-    q: `What if the local ${cityName} enquiry line is busy?`,
-    a: `During morning and evening rush hours, local station lines can experience high traffic. In that case, call the 24x7 central toll-free helpline at 1800-22-1250 or check schedules on the official portal msrtc.maharashtra.gov.in.`,
+    q: `What if the local ${cityName} ST bus stand phone line is busy or unanswered?`,
+    a: `Local depot counters experience heavy call volume during morning (06:00–10:00 AM) and evening (05:00–09:00 PM) rush hours. Call the 24x7 toll-free MSRTC helpline at 1800-22-1250 or check live bus availability on npublic.msrtcors.com.`,
   },
   {
-    q: `Can I reserve MSRTC bus tickets from ${cityName} online?`,
-    a: `Yes, seat bookings for Shivneri, Shivshahi, and Ordinary buses departing ${cityName} can be made on npublic.msrtcors.com or via the MSRTC Bus Reservation mobile app.`,
+    q: `How do I book MSRTC bus tickets online from ${cityName}?`,
+    a: `Book advance seats on npublic.msrtcors.com or the official MSRTC Bus Reservation mobile app (Android/iOS) by selecting your ${cityName} boarding stand${depot.portalCode ? ` (${depot.portalCode})` : ''}, travel date, and bus class, then paying via UPI, card, or net banking.`,
   },
+  {
+    q: `Which MSRTC bus classes operate from ${cityName} bus depot?`,
+    a: `Depending on the route, ${cityName} division operates Parivartan (Lal Pari Ordinary), Hirkani (Asiad Semi-Luxury 2x2), and Shivshahi AC (Seater and overnight Sleeper) coaches, with Shivneri / e-Shivneri or e-Shivai electric AC services on select express corridors.`,
+  },
+  {
+    q: `Are 50% Women (Mahila Samman) and 75+ Senior Citizen concessions available at ${cityName} depot?`,
+    a: `Yes. Women receive 50% off under Mahila Samman Yojana and senior citizens aged 75+ travel 100% free within Maharashtra under Amrit Varishtha Nagrik Yojana. MSRTC NCMC Smart Card registration (₹199 new / ₹149 with old card) is available at major ST bus stands.`,
+  },
+  ...(connectedRoutes.length > 0
+    ? [
+        {
+          q: `What are the popular intercity ST bus routes from ${cityName}?`,
+          a: `This page links directly to ${connectedRoutes.length} intercity MSRTC timetables serving ${cityName}, including ${topCorridorNames}. Check each route page for indicative first/last bus timings, distance, and revised 2026 fares.`,
+        },
+      ]
+    : []),
 ];
 
 const regionalTerms = `${cityName} एसटी बस चौकशी क्रमांक, ${cityName} बस स्थानक संपर्क, एसटी वेळापत्रक, शिवशाही बस`;
@@ -146,6 +185,32 @@ const jsonLd = [
       <p class="section-subtitle" style="font-size:1.05rem;line-height:1.6;max-width:760px;">
         {quickAnswer}
       </p>
+
+      <!-- Depot Quick-Spec Strip -->
+      <div class="route-spec-grid">
+        <div class="route-spec-cell">
+          <div class="route-spec-label">MSRTC Division</div>
+          <div class="route-spec-value">{depot.region}</div>
+        </div>
+        <div class="route-spec-cell">
+          <div class="route-spec-label">Enquiry Desk</div>
+          <div class="route-spec-value">24×7 (Main Stand)</div>
+        </div>
+        <div class="route-spec-cell">
+          <div class="route-spec-label">Toll-Free Helpline</div>
+          <div class="route-spec-value" style="color:var(--primary-blue);">1800-22-1250</div>
+        </div>
+        <div class="route-spec-cell">
+          <div class="route-spec-label">Listed Bus Stands</div>
+          <div class="route-spec-value">{stands.length} Stand{multi ? 's' : ''}</div>
+        </div>
+        <div class="route-spec-cell">
+          <div class="route-spec-label">Connected Timetables</div>
+          <div class="route-spec-value" style="color:var(--success);">
+            {connectedRoutes.length > 0 ? `${connectedRoutes.length} Direct Routes` : 'District & Intercity'}
+          </div>
+        </div>
+      </div>
 
       <!-- Key Numbers Call Action Strip -->
       <div class="dial-action-strip" style="margin-top:1.25rem;">
@@ -230,6 +295,74 @@ const jsonLd = [
             </div>
           </div>
         ))}
+      </div>
+    </section>
+
+    <!-- Stand-Specific Boarding Tips & Platform Guide -->
+    <section aria-labelledby="boarding-tips-heading" style="margin:2.5rem 0;">
+      <h2 class="section-title" id="boarding-tips-heading" style="font-size:1.55rem;margin-bottom:0.35rem;">
+        {cityName} Bus Stand Boarding Tips &amp; Passenger Guide
+      </h2>
+      <p class="section-subtitle" style="margin-bottom:1rem;">
+        Practical platform, stand selection, and departure advice for travellers boarding at {cityName}:
+      </p>
+      <div class="card" style="margin:0;">
+        <ul style="margin:0;padding-left:1.25rem;color:var(--slate);font-size:0.93rem;line-height:1.75;">
+          {boardingTips.map((tip) => (
+            <li style="margin-bottom:0.45rem;">{tip}</li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <!-- MSRTC Bus Classes & Online Booking Guide -->
+    <section aria-labelledby="classes-booking-heading" style="margin:2.5rem 0;">
+      <h2 class="section-title" id="classes-booking-heading" style="font-size:1.55rem;margin-bottom:0.35rem;">
+        MSRTC Bus Classes, Online Booking &amp; Concessions at {cityName}
+      </h2>
+      <p class="section-subtitle" style="margin-bottom:1rem;">
+        Revised 2026 per-stage tariff tiers (18 July 2026 revision) and booking channels serving {cityName} division:
+      </p>
+      <div class="table-container" style="margin-bottom:1.25rem;">
+        <table class="depot-table">
+          <thead>
+            <tr>
+              <th scope="col">MSRTC Service Class</th>
+              <th scope="col">Seating &amp; Comfort</th>
+              <th scope="col">2026 Stage Rate (per 6 km)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Parivartan / Lal Pari (Ordinary)</strong></td>
+              <td>Non-AC 3×2 standard ST bus; highest frequency on district &amp; highway routes</td>
+              <td>₹11.40 / stage</td>
+            </tr>
+            <tr>
+              <td><strong>Hirkani / Asiad (Semi-Luxury)</strong></td>
+              <td>Non-AC 2×2 pushback seating with faster intercity stops</td>
+              <td>₹13.65 / stage</td>
+            </tr>
+            <tr>
+              <td><strong><a href="/shivshahi-bus-ticket-price-time-table">Shivshahi AC Seater / Sleeper</a></strong></td>
+              <td>AC 2×2 luxury seater &amp; 2×1 overnight sleeper coaches</td>
+              <td>₹14.20 (Seater) / ₹15.35 (Sleeper)</td>
+            </tr>
+            <tr>
+              <td><strong><a href="/shivneri-volvo-bus-timings-booking-fare">Shivneri / e-Shivneri / e-Shivai</a></strong></td>
+              <td>Premium AC Volvo &amp; electric coaches on select express corridors</td>
+              <td>₹21.25 / stage (corridor fixed slabs)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card" style="margin:0;">
+        <p style="font-size:0.93rem;line-height:1.7;color:var(--slate);margin:0 0 0.65rem;">
+          <strong>Online Booking &amp; Helpline:</strong> Reserve intercity seats in advance at <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener noreferrer">npublic.msrtcors.com</a> or on the official <em>MSRTC Bus Reservation</em> mobile app. See our <a href="/msrtc-online-ticket-booking">step-by-step online booking &amp; cancellation guide</a> and <a href="/msrtc-bus-fare">2026 MSRTC bus fare chart</a>. For platform enquiries, dial <a href={`tel:${tel(primaryNumber)}`}>{primaryNumber}</a>; for 24×7 complaints, refunds, or schedule checks, call toll-free <a href="tel:1800221250">1800-22-1250</a>.
+        </p>
+        <p style="font-size:0.93rem;line-height:1.7;color:var(--slate);margin:0;">
+          <strong>Concessions &amp; NCMC Card:</strong> Women get 50% off under Mahila Samman Yojana and senior citizens aged 75+ travel 100% free within Maharashtra. Check <a href="/msrtc-bus-pass-concessions-students-senior-citizens">MSRTC Bus Pass &amp; Concessions</a> and our <a href="/blog/msrtc-ncmc-card-women-concession-deadline">NCMC Smart Card deadline guide</a> before travelling.
+        </p>
       </div>
     </section>
 
