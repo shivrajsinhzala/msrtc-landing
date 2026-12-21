@@ -4953,5 +4953,466 @@ export const ROUTES = [
       "Connecting Western & Southern Maharashtra"
     ],
     "description": "MSRTC operates regular and express bus services connecting Kolhapur and Solapur over a distance of 235 km via via Miraj & Sangli (NH-166). Departures run every 30 mins, starting from 05:30 AM until 10:30 PM. Passengers can book online via npublic.msrtcors.com or consult station enquiry at 0231-2650620."
+  },
+  {
+    "id": "pune-to-bhimashankar",
+    "slug": "pune-to-bhimashankar-bus-time-table",
+    "stateId": "maharashtra",
+    "corporation": "MSRTC",
+    "originCity": "Pune",
+    "destinationCity": "Bhimashankar",
+    "originDepotSlug": "pune-bus-station-contact-number",
+    "originStandName": "Shivajinagar Bus Stand Pune",
+    "originStandPhone": "020-25536970",
+    "destinationDepotSlug": "pune-bus-station-contact-number",
+    "destinationStandName": "Bhimashankar ST Bus Stand",
+    "destinationStandPhone": "020-25536970",
+    "distanceKm": 110,
+    "durationHours": "3.5 - 4 hrs",
+    "highway": "via Rajgurunagar, Manchar & Ghodegaon (NH-60)",
+    "frequency": "Every 30–45 mins",
+    "firstBus": "05:30 AM",
+    "lastBus": "04:00 PM",
+    "fares": [
+      { "type": "Ordinary Lal Pari", "price": "₹215" },
+      { "type": "Semi-Luxury Hirkani", "price": "₹260" }
+    ],
+    "highlights": [
+      "Direct Jyotirlinga pilgrimage corridor from Pune Shivajinagar",
+      "Extra Shravan & Mahashivratri special ST buses",
+      "Drops directly near Bhimashankar Temple parking stand"
+    ],
+    "description": "MSRTC runs frequent daily pilgrimage buses from Pune Shivajinagar to Bhimashankar Jyotirlinga covering 110 km via Rajgurunagar and Manchar. First departure leaves at 05:30 AM with the last direct bus around 04:00 PM."
+  },
+  {
+    "id": "bhimashankar-to-pune",
+    "slug": "bhimashankar-to-pune-bus-time-table",
+    "stateId": "maharashtra",
+    "corporation": "MSRTC",
+    "originCity": "Bhimashankar",
+    "destinationCity": "Pune",
+    "originDepotSlug": "pune-bus-station-contact-number",
+    "originStandName": "Bhimashankar ST Bus Stand",
+    "originStandPhone": "020-25536970",
+    "destinationDepotSlug": "pune-bus-station-contact-number",
+    "destinationStandName": "Shivajinagar Bus Stand Pune",
+    "destinationStandPhone": "020-25536970",
+    "distanceKm": 110,
+    "durationHours": "3.5 - 4 hrs",
+    "highway": "via Ghodegaon, Manchar & Rajgurunagar (NH-60)",
+    "frequency": "Every 30–45 mins",
+    "firstBus": "07:00 AM",
+    "lastBus": "06:30 PM",
+    "fares": [
+      { "type": "Ordinary Lal Pari", "price": "₹215" },
+      { "type": "Semi-Luxury Hirkani", "price": "₹260" }
+    ],
+    "highlights": [
+      "Direct return ST buses from Bhimashankar temple stand to Pune Shivajinagar",
+      "Board early before 06:30 PM last departure",
+      "50% women concession under Mahila Samman Yojana"
+    ],
+    "description": "Return MSRTC buses from Bhimashankar to Pune Shivajinagar operate throughout the day over 110 km via Manchar and Rajgurunagar, with the final return ST bus typically departing by 06:30 PM."
+  },
+  {
+    "id": "pune-to-trimbakeshwar",
+    "slug": "pune-to-trimbakeshwar-bus-time-table",
+    "stateId": "maharashtra",
+    "corporation": "MSRTC",
+    "originCity": "Pune",
+    "destinationCity": "Trimbakeshwar",
+    "originDepotSlug": "pune-bus-station-contact-number",
+    "originStandName": "Shivajinagar Bus Stand Pune",
+    "originStandPhone": "020-25536970",
+    "destinationDepotSlug": "nashik-bus-station-contact-number",
+    "destinationStandName": "Trimbakeshwar ST Bus Stand",
+    "destinationStandPhone": "0253-2309308",
+    "distanceKm": 240,
+    "durationHours": "5.5 - 6.5 hrs",
+    "highway": "Pune-Nashik Highway (NH-60) via Sangamner & Nashik",
+    "frequency": "Hourly direct & via Nashik CBS",
+    "firstBus": "05:30 AM",
+    "lastBus": "09:00 PM",
+    "fares": [
+      { "type": "Ordinary Lal Pari", "price": "₹455" },
+      { "type": "Semi-Luxury Hirkani", "price": "₹545" },
+      { "type": "AC Shivshahi", "price": "₹570" }
+    ],
+    "highlights": [
+      "Direct Jyotirlinga pilgrimage route from Pune Shivajinagar",
+      "Frequent connections via Nashik CBS (28 km shuttle to Trimbak)",
+      "Online booking available on npublic.msrtcors.com"
+    ],
+    "description": "MSRTC connects Pune Shivajinagar to Trimbakeshwar Jyotirlinga over 240 km via Sangamner and Nashik. Direct pilgrimage buses and frequent Nashik CBS shuttles run daily from 05:30 AM to 09:00 PM."
+  },
+  {
+    "id": "trimbakeshwar-to-pune",
+    "slug": "trimbakeshwar-to-pune-bus-time-table",
+    "stateId": "maharashtra",
+    "corporation": "MSRTC",
+    "originCity": "Trimbakeshwar",
+    "destinationCity": "Pune",
+    "originDepotSlug": "nashik-bus-station-contact-number",
+    "originStandName": "Trimbakeshwar ST Bus Stand",
+    "originStandPhone": "0253-2309308",
+    "destinationDepotSlug": "pune-bus-station-contact-number",
+    "destinationStandName": "Shivajinagar Bus Stand Pune",
+    "destinationStandPhone": "020-25536970",
+    "distanceKm": 240,
+    "durationHours": "5.5 - 6.5 hrs",
+    "highway": "via Nashik CBS & Sangamner (NH-60)",
+    "frequency": "Hourly direct & via Nashik CBS",
+    "firstBus": "06:00 AM",
+    "lastBus": "08:30 PM",
+    "fares": [
+      { "type": "Ordinary Lal Pari", "price": "₹455" },
+      { "type": "Semi-Luxury Hirkani", "price": "₹545" },
+      { "type": "AC Shivshahi", "price": "₹570" }
+    ],
+    "highlights": [
+      "Return ST service from Trimbakeshwar to Pune Shivajinagar",
+      "Seamless 15-min shuttle link to Nashik CBS for late evening buses",
+      "Women 50% concession and 75+ senior citizen free travel"
+    ],
+    "description": "Return MSRTC buses from Trimbakeshwar to Pune cover 240 km via Nashik and Sangamner, running from 06:00 AM to 08:30 PM with additional evening connections via Nashik CBS."
+  },
+  {
+    "id": "alibaug-to-mumbai",
+    "slug": "alibaug-to-mumbai-bus-time-table",
+    "stateId": "maharashtra",
+    "corporation": "MSRTC",
+    "originCity": "Alibaug",
+    "destinationCity": "Mumbai",
+    "originDepotSlug": "raigad-bus-station-contact-number",
+    "originStandName": "Alibaug ST Bus Stand",
+    "originStandPhone": "02141-222079",
+    "destinationDepotSlug": "mumbai-bus-station-contact-number",
+    "destinationStandName": "Mumbai Central / Dadar / Borivali ST Stand",
+    "destinationStandPhone": "022-23024074",
+    "distanceKm": 95,
+    "durationHours": "3 - 3.5 hrs",
+    "highway": "via Wadkhal, Pen & Panvel (NH-66)",
+    "frequency": "Every 30 mins",
+    "firstBus": "05:00 AM",
+    "lastBus": "09:30 PM",
+    "fares": [
+      { "type": "Ordinary Lal Pari", "price": "₹180" },
+      { "type": "Semi-Luxury Hirkani", "price": "₹220" },
+      { "type": "AC Shivshahi", "price": "₹225" }
+    ],
+    "highlights": [
+      "All-weather road return from Alibaug when Mandwa ferries pause in monsoon",
+      "Direct drops at Panvel, Dadar, Mumbai Central & Borivali",
+      "High weekend frequency for Konkan coastal commuters"
+    ],
+    "description": "MSRTC operates frequent return buses from Alibaug ST Stand to Mumbai (Mumbai Central, Dadar, and Borivali) over 95 km via Pen and Panvel, starting 05:00 AM through 09:30 PM."
+  },
+  {
+    "id": "mumbai-to-ganpatipule",
+    "slug": "mumbai-to-ganpatipule-bus-time-table",
+    "stateId": "maharashtra",
+    "corporation": "MSRTC",
+    "originCity": "Mumbai",
+    "destinationCity": "Ganpatipule",
+    "originDepotSlug": "mumbai-bus-station-contact-number",
+    "originStandName": "Mumbai Central / Parel ST Depot",
+    "originStandPhone": "022-23024074",
+    "destinationDepotSlug": "ratnagiri-bus-station-contact-number",
+    "destinationStandName": "Ganpatipule ST Bus Stand",
+    "destinationStandPhone": "02352-222254",
+    "distanceKm": 345,
+    "durationHours": "8.5 - 9.5 hrs",
+    "highway": "Mumbai-Goa Highway (NH-66) via Chiplun & Nivali",
+    "frequency": "6–8 daily & overnight buses",
+    "firstBus": "06:30 AM",
+    "lastBus": "10:00 PM",
+    "fares": [
+      { "type": "Ordinary Lal Pari", "price": "₹660" },
+      { "type": "Semi-Luxury Hirkani", "price": "₹790" },
+      { "type": "AC Shivshahi", "price": "₹825" }
+    ],
+    "highlights": [
+      "Direct Konkan temple & beach corridor from Mumbai Central / Parel",
+      "Overnight Shivshahi & Hirkani buses reach Ganpatipule by morning darshan",
+      "Extra Ganeshotsav and winter holiday specials"
+    ],
+    "description": "MSRTC runs direct day and overnight buses from Mumbai to Ganpatipule covering 345 km along NH-66 via Mahad, Chiplun, and Sangameshwar with fares starting around ₹660."
+  },
+  {
+    "id": "ganpatipule-to-mumbai",
+    "slug": "ganpatipule-to-mumbai-bus-time-table",
+    "stateId": "maharashtra",
+    "corporation": "MSRTC",
+    "originCity": "Ganpatipule",
+    "destinationCity": "Mumbai",
+    "originDepotSlug": "ratnagiri-bus-station-contact-number",
+    "originStandName": "Ganpatipule ST Bus Stand",
+    "originStandPhone": "02352-222254",
+    "destinationDepotSlug": "mumbai-bus-station-contact-number",
+    "destinationStandName": "Mumbai Central / Parel / Borivali ST Stand",
+    "destinationStandPhone": "022-23024074",
+    "distanceKm": 345,
+    "durationHours": "8.5 - 9.5 hrs",
+    "highway": "Mumbai-Goa Highway (NH-66) via Chiplun & Panvel",
+    "frequency": "6–8 daily & overnight buses",
+    "firstBus": "07:00 AM",
+    "lastBus": "09:30 PM",
+    "fares": [
+      { "type": "Ordinary Lal Pari", "price": "₹660" },
+      { "type": "Semi-Luxury Hirkani", "price": "₹790" },
+      { "type": "AC Shivshahi", "price": "₹825" }
+    ],
+    "highlights": [
+      "Convenient overnight return buses reaching Mumbai by early morning",
+      "Stops at Panvel, Sion, Dadar, and Mumbai Central",
+      "Advance seat booking on npublic.msrtcors.com"
+    ],
+    "description": "Return MSRTC buses from Ganpatipule to Mumbai cover 345 km along NH-66 via Chiplun and Panvel, offering both daytime and overnight services from 07:00 AM to 09:30 PM."
+  },
+  {
+    "id": "nagpur-to-shirdi",
+    "slug": "nagpur-to-shirdi-bus-time-table",
+    "stateId": "maharashtra",
+    "corporation": "MSRTC",
+    "originCity": "Nagpur",
+    "destinationCity": "Shirdi",
+    "originDepotSlug": "nagpur-bus-station-contact-number",
+    "originStandName": "Ganeshpeth Bus Stand Nagpur",
+    "originStandPhone": "0712-2726221",
+    "destinationDepotSlug": "shirdi-bus-station-contact-number",
+    "destinationStandName": "Shirdi ST Bus Stand",
+    "destinationStandPhone": "02423-255222",
+    "distanceKm": 600,
+    "durationHours": "10 - 12 hrs",
+    "highway": "Samruddhi Mahamarg / NH-53 via Amravati & Chhatrapati Sambhajinagar",
+    "frequency": "4–6 daily & overnight sleepers",
+    "firstBus": "07:00 AM",
+    "lastBus": "09:00 PM",
+    "fares": [
+      { "type": "Ordinary Express", "price": "₹1,140" },
+      { "type": "AC Shivshahi", "price": "₹1,420" },
+      { "type": "Shivshahi Sleeper", "price": "₹1,535" }
+    ],
+    "highlights": [
+      "Major Vidarbha-to-Shirdi Sai Baba pilgrimage corridor",
+      "Overnight sleeper & AC Shivshahi departures from Ganeshpeth",
+      "Faster transit via Samruddhi Mahamarg expressway stretches"
+    ],
+    "description": "MSRTC connects Nagpur Ganeshpeth to Shirdi over 600 km with long-distance express and overnight AC Shivshahi / Sleeper services, starting at 07:00 AM with evening departures until 09:00 PM."
+  },
+  {
+    "id": "shirdi-to-nagpur",
+    "slug": "shirdi-to-nagpur-bus-time-table",
+    "stateId": "maharashtra",
+    "corporation": "MSRTC",
+    "originCity": "Shirdi",
+    "destinationCity": "Nagpur",
+    "originDepotSlug": "shirdi-bus-station-contact-number",
+    "originStandName": "Shirdi ST Bus Stand",
+    "originStandPhone": "02423-255222",
+    "destinationDepotSlug": "nagpur-bus-station-contact-number",
+    "destinationStandName": "Ganeshpeth Bus Stand Nagpur",
+    "destinationStandPhone": "0712-2726221",
+    "distanceKm": 600,
+    "durationHours": "10 - 12 hrs",
+    "highway": "Samruddhi Mahamarg / via Chhatrapati Sambhajinagar & Amravati",
+    "frequency": "4–6 daily & overnight sleepers",
+    "firstBus": "07:30 AM",
+    "lastBus": "08:30 PM",
+    "fares": [
+      { "type": "Ordinary Express", "price": "₹1,140" },
+      { "type": "AC Shivshahi", "price": "₹1,420" },
+      { "type": "Shivshahi Sleeper", "price": "₹1,535" }
+    ],
+    "highlights": [
+      "Direct return ST & Shivshahi sleeper from Shirdi to Nagpur Ganeshpeth",
+      "Overnight departures arrive in Nagpur the next morning",
+      "Reserve berths online on npublic.msrtcors.com"
+    ],
+    "description": "Return MSRTC buses from Shirdi to Nagpur cover 600 km via Chhatrapati Sambhajinagar and Amravati, with daytime express and overnight sleeper departures from 07:30 AM to 08:30 PM."
+  },
+  {
+    "id": "kolhapur-to-goa",
+    "slug": "kolhapur-to-goa-bus-time-table",
+    "stateId": "maharashtra",
+    "corporation": "MSRTC",
+    "originCity": "Kolhapur",
+    "destinationCity": "Goa",
+    "originDepotSlug": "kolhapur-bus-station-contact-number",
+    "originStandName": "Kolhapur CBS Bus Station",
+    "originStandPhone": "0231-2650620",
+    "destinationDepotSlug": "sindhudurg-bus-station-contact-number",
+    "destinationStandName": "Panaji / Mapusa KTC Bus Stand Goa",
+    "destinationStandPhone": "0832-2438034",
+    "distanceKm": 230,
+    "durationHours": "5.5 - 6.5 hrs",
+    "highway": "via Gaganbawda / Amboli Ghat & Sawantwadi (NH-66)",
+    "frequency": "Every 45–60 mins",
+    "firstBus": "05:30 AM",
+    "lastBus": "10:00 PM",
+    "fares": [
+      { "type": "Ordinary Lal Pari", "price": "₹445" },
+      { "type": "Semi-Luxury Hirkani", "price": "₹530" },
+      { "type": "AC Shivshahi", "price": "₹555" }
+    ],
+    "highlights": [
+      "Popular Western Maharashtra to North Goa (Mapusa & Panaji) interstate route",
+      "Scenic Sahyadri ghat crossing via Amboli or Gaganbawda",
+      "Joint MSRTC & Kadamba (KTC) daily departures"
+    ],
+    "description": "MSRTC operates frequent interstate buses from Kolhapur CBS to Goa (Mapusa and Panaji) over 230 km via Amboli/Gaganbawda Ghat and Sawantwadi, running from 05:30 AM to 10:00 PM."
+  },
+  {
+    "id": "goa-to-kolhapur",
+    "slug": "goa-to-kolhapur-bus-time-table",
+    "stateId": "maharashtra",
+    "corporation": "MSRTC",
+    "originCity": "Goa",
+    "destinationCity": "Kolhapur",
+    "originDepotSlug": "sindhudurg-bus-station-contact-number",
+    "originStandName": "Panaji / Mapusa KTC Bus Stand Goa",
+    "originStandPhone": "0832-2438034",
+    "destinationDepotSlug": "kolhapur-bus-station-contact-number",
+    "destinationStandName": "Kolhapur CBS Bus Station",
+    "destinationStandPhone": "0231-2650620",
+    "distanceKm": 230,
+    "durationHours": "5.5 - 6.5 hrs",
+    "highway": "via Sawantwadi & Amboli / Gaganbawda Ghat",
+    "frequency": "Every 45–60 mins",
+    "firstBus": "06:00 AM",
+    "lastBus": "09:30 PM",
+    "fares": [
+      { "type": "Ordinary Lal Pari", "price": "₹445" },
+      { "type": "Semi-Luxury Hirkani", "price": "₹530" },
+      { "type": "AC Shivshahi", "price": "₹555" }
+    ],
+    "highlights": [
+      "Direct return from Panaji & Mapusa to Kolhapur Mahalaxmi / CBS",
+      "Ideal link to Pune and Mumbai expressway buses from Kolhapur",
+      "Daytime and evening interstate departures"
+    ],
+    "description": "Return MSRTC buses from Goa (Panaji/Mapusa) to Kolhapur CBS cover 230 km via Sawantwadi and the Sahyadri ghats, departing every 45–60 minutes from 06:00 AM to 09:30 PM."
+  },
+  {
+    "id": "pune-to-lonavala",
+    "slug": "pune-to-lonavala-bus-time-table",
+    "stateId": "maharashtra",
+    "corporation": "MSRTC",
+    "originCity": "Pune",
+    "destinationCity": "Lonavala",
+    "originDepotSlug": "pune-bus-station-contact-number",
+    "originStandName": "Shivajinagar / Swargate Bus Station Pune",
+    "originStandPhone": "020-25536970",
+    "destinationDepotSlug": "pune-bus-station-contact-number",
+    "destinationStandName": "Lonavala ST Bus Stand",
+    "destinationStandPhone": "02114-273842",
+    "distanceKm": 65,
+    "durationHours": "1.5 - 2 hrs",
+    "highway": "Old Mumbai-Pune Highway (NH-48) / Expressway",
+    "frequency": "Every 15–20 mins",
+    "firstBus": "05:30 AM",
+    "lastBus": "10:30 PM",
+    "fares": [
+      { "type": "Ordinary Lal Pari", "price": "₹125" },
+      { "type": "Semi-Luxury Hirkani", "price": "₹150" },
+      { "type": "AC Shivshahi", "price": "₹155" }
+    ],
+    "highlights": [
+      "High-frequency weekend hill-station & daily commuter link",
+      "Board from Shivajinagar, Wakdewadi, or Pimpri-Chinchwad stops",
+      "Drops directly at Lonavala ST Stand near market & railway station"
+    ],
+    "description": "MSRTC runs buses every 15–20 minutes from Pune to Lonavala covering 65 km via NH-48, with departures from 05:30 AM to 10:30 PM and indicative fares starting at ₹125."
+  },
+  {
+    "id": "lonavala-to-pune",
+    "slug": "lonavala-to-pune-bus-time-table",
+    "stateId": "maharashtra",
+    "corporation": "MSRTC",
+    "originCity": "Lonavala",
+    "destinationCity": "Pune",
+    "originDepotSlug": "pune-bus-station-contact-number",
+    "originStandName": "Lonavala ST Bus Stand",
+    "originStandPhone": "02114-273842",
+    "destinationDepotSlug": "pune-bus-station-contact-number",
+    "destinationStandName": "Shivajinagar / Swargate Bus Station Pune",
+    "destinationStandPhone": "020-25536970",
+    "distanceKm": 65,
+    "durationHours": "1.5 - 2 hrs",
+    "highway": "Old Mumbai-Pune Highway (NH-48) / Expressway",
+    "frequency": "Every 15–20 mins",
+    "firstBus": "06:00 AM",
+    "lastBus": "11:00 PM",
+    "fares": [
+      { "type": "Ordinary Lal Pari", "price": "₹125" },
+      { "type": "Semi-Luxury Hirkani", "price": "₹150" },
+      { "type": "AC Shivshahi", "price": "₹155" }
+    ],
+    "highlights": [
+      "Frequent return buses to Wakad, Shivajinagar & Swargate",
+      "Reliable alternative when Pune–Lonavala local trains are crowded",
+      "First bus at 06:00 AM; late evening services until 11:00 PM"
+    ],
+    "description": "Return MSRTC buses from Lonavala ST Stand to Pune run every 15–20 minutes over 65 km via NH-48, serving commuters and weekend travellers from 06:00 AM to 11:00 PM."
+  },
+  {
+    "id": "mahabaleshwar-to-mumbai",
+    "slug": "mahabaleshwar-to-mumbai-bus-time-table",
+    "stateId": "maharashtra",
+    "corporation": "MSRTC",
+    "originCity": "Mahabaleshwar",
+    "destinationCity": "Mumbai",
+    "originDepotSlug": "satara-bus-station-contact-number",
+    "originStandName": "Mahabaleshwar ST Bus Stand",
+    "originStandPhone": "02168-260254",
+    "destinationDepotSlug": "mumbai-bus-station-contact-number",
+    "destinationStandName": "Dadar East / Mumbai Central ST Stand",
+    "destinationStandPhone": "022-23024074",
+    "distanceKm": 260,
+    "durationHours": "6 - 7 hrs",
+    "highway": "via Poladpur & Mahad (NH-66) or via Wai & Pune Expressway",
+    "frequency": "5–6 daily departures",
+    "firstBus": "06:30 AM",
+    "lastBus": "08:30 PM",
+    "fares": [
+      { "type": "Ordinary Express (via Mahad)", "price": "₹455" },
+      { "type": "Ordinary Express (via Pune)", "price": "₹555" }
+    ],
+    "highlights": [
+      "Direct hill-station return from Mahabaleshwar market ST stand to Dadar & Mumbai Central",
+      "Both scenic Poladpur-Mahad and Panchgani-Pune routes available",
+      "Book return seats early during winter & summer weekends"
+    ],
+    "description": "Return MSRTC buses from Mahabaleshwar to Mumbai (Dadar East and Mumbai Central) cover 260 km via Mahad or via Pune Expressway, operating from 06:30 AM to 08:30 PM."
+  },
+  {
+    "id": "shirdi-to-thane",
+    "slug": "shirdi-to-thane-bus-time-table",
+    "stateId": "maharashtra",
+    "corporation": "MSRTC",
+    "originCity": "Shirdi",
+    "destinationCity": "Thane",
+    "originDepotSlug": "shirdi-bus-station-contact-number",
+    "originStandName": "Shirdi ST Bus Stand",
+    "originStandPhone": "02423-255222",
+    "destinationDepotSlug": "thane-bus-station-contact-number",
+    "destinationStandName": "Thane CBS Vandana ST Stand",
+    "destinationStandPhone": "022-25332504",
+    "distanceKm": 225,
+    "durationHours": "5 - 6 hrs",
+    "highway": "via Sinnar, Nashik & Kasara Ghat (NH-160)",
+    "frequency": "5–6 daily departures",
+    "firstBus": "06:00 AM",
+    "lastBus": "09:00 PM",
+    "fares": [
+      { "type": "Ordinary Lal Pari", "price": "₹485" },
+      { "type": "Semi-Luxury Hirkani", "price": "₹580" }
+    ],
+    "highlights": [
+      "Direct return from Shirdi Sai Baba temple stand to Thane CBS (Vandana)",
+      "Convenient drops at Bhiwandi Bypass, Majiwada & Thane",
+      "Verified against MSRTC portal fares (₹485 Ordinary / ₹580 Hirkani)"
+    ],
+    "description": "Return MSRTC buses from Shirdi ST Stand to Thane CBS cover 225 km via Sinnar and Kasara Ghat, with daily Ordinary and Semi-Luxury Hirkani departures from 06:00 AM to 09:00 PM."
   }
 ];
