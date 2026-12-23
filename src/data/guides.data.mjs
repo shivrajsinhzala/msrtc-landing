@@ -166,6 +166,7 @@ export const GUIDES = [
     h1: 'MSRTC bus timetable & Maharashtra ST bus schedule guide',
     bodyHtml: `
       <p>Maharashtra State Road Transport Corporation (MSRTC) is one of the largest public road transport undertakings in India, with over 14,000 buses and more than 55 lakh daily passengers (<a href="https://www.freepressjournal.in/mumbai/maharashtra-approves-1356-msrtc-bus-fare-hike-effective-july-18" target="_blank" rel="noopener noreferrer">PTI, July 2026</a>). This guide gives indicative frequencies on major corridors for planning. For exact departures, search your date on the official portal.</p>
+      <p>Already waiting? See <a href="/msrtc-bus-tracking">how to track the bus live</a>.</p>
 
       <h2>Key Intercity Travel Corridors & Schedules</h2>
       <table>
@@ -386,5 +387,27 @@ export const GUIDES = [
       { q: 'Are perishable items or liquids permitted in MSRTC cargo?', a: 'Standard commercial items, spare parts, documents, dry goods, and luggage are accepted. Perishable goods must be booked on direct non-stop routes. Hazardous or inflammable materials are strictly prohibited.' },
       { q: 'Who do I contact for MSRTC parcel delivery inquiries?', a: 'Contact the Parcel Supervisor at the respective bus depot or call the statewide MSRTC helpline at 1800-22-1250.' },
     ],
+  },
+  {
+    "slug": "msrtc-bus-tracking",
+    "navLabel": "MSRTC live bus tracking",
+    "title": "MSRTC Bus Tracking: Live ST Bus Location by Number",
+    "description": "Track an MSRTC ST bus live in the official Aapli ST app by bus number, see buses near you and arrivals at your stand, plus Shivneri and Shivshahi tracking tips.",
+    "h1": "MSRTC bus tracking: see your ST bus live",
+    "bodyHtml": "<div class=\"card\"><p style=\"margin:0 0 .5rem;font-weight:600;\">Official MSRTC passenger app</p><div class=\"call-btns\"><a href=\"https://play.google.com/store/apps/details?id=com.app.commuter\" target=\"_blank\" rel=\"noopener\">Get MSRTC Aapli ST for Android</a></div></div>\n<p>To track an ST bus, install <a href=\"https://play.google.com/store/apps/details?id=com.app.commuter\" target=\"_blank\" rel=\"noopener\">MSRTC Aapli ST (आपली एसटी)</a>, open <strong>Track Your Bus</strong> and enter the bus number. Tap <strong>More</strong> on the result to see where the bus is on the map, along with its route. This is a different app from the MSRTC Bus Reservation app used for booking tickets.</p>\n<h2>Pick the right tool in Aapli ST</h2>\n<table><tr><th>Your situation</th><th>Use this in the app</th></tr><tr><td>You know the bus number (MH plate)</td><td>Track Your Bus</td></tr><tr><td>You are at a stop and want to see what is nearby</td><td>The home map: allow location, or choose a stop, then tap a bus icon</td></tr><tr><td>You are waiting at a bus stand</td><td>Passenger Information System: expected arrival and scheduled departure for that stand</td></tr><tr><td>You know only From and To</td><td>Time Table, for example Dadar East to Swargate, Pune</td></tr><tr><td>You take the same bus every day</td><td>My Favourite, to save routes, stands and buses</td></tr></table>\n<h2>Tracking with a ticket number</h2>\n<p>When MSRTC launched the app, it was <a href=\"https://www.freepressjournal.in/amp/mumbai/maharashtra-news-msrtc-launches-aapli-st-app-for-real-time-bus-tracking\" target=\"_blank\" rel=\"noopener\">reported</a> that buses could be found by service or ticket number, and a November 2026 review also mentions the ticket number. The app listing itself describes only the bus number. If your ticket number finds nothing, use the bus number from the plate or ask the stand enquiry desk for it.</p>\n<h2>Shivneri and Shivshahi bus tracking</h2>\n<p>Shivneri and Shivshahi are MSRTC services, so start with the same app. On a busy route such as Mumbai to Pune several buses run close together, so match the number plate and not only the bus type. Timings and boarding points are in our <a href=\"/shivneri-volvo-bus-timings-booking-fare\">Shivneri guide</a> and <a href=\"/shivshahi-bus-ticket-price-time-table\">Shivshahi guide</a>.</p>\n<h2>If the ST bus is not showing</h2>\n<ol><li>Check the number again, including the letters in the middle.</li><li>Look at the arrivals board for your stand in the app instead of the single bus.</li><li>Check that the bus should have left by now: <a href=\"/routes/mumbai-to-pune-bus-time-table\">Mumbai to Pune</a>, <a href=\"/routes/pune-to-kolhapur-bus-time-table\">Pune to Kolhapur</a>, <a href=\"/routes/pune-to-shirdi-bus-time-table\">Pune to Shirdi</a>, <a href=\"/routes/mumbai-to-nashik-bus-time-table\">Mumbai to Nashik</a> or <a href=\"/routes\">all routes</a>.</li><li>Call the stand: <a href=\"/mumbai-bus-station-contact-number\">Mumbai</a>, <a href=\"/pune-bus-station-contact-number\">Pune</a>, <a href=\"/nashik-bus-station-contact-number\">Nashik</a>, <a href=\"/kolhapur-bus-station-contact-number\">Kolhapur</a> or <a href=\"/stations\">your own bus stand</a>.</li><li>Call the MSRTC helpline on <a href=\"tel:1800221250\">1800-22-1250</a> (toll free).</li></ol>\n<p>Sending a parcel? That is tracked separately; see <a href=\"/msrtc-parcel-cargo-courier-booking\">MSRTC parcel booking and tracking</a>.</p><p>This is an independent guide. We do not run a live tracker for MSRTC; live positions come only from the official app. App details checked on 23 December 2026.</p>",
+    "faq": [
+      {
+        "q": "How do I track an MSRTC bus by bus number?",
+        "a": "Open the MSRTC Aapli ST app, choose Track Your Bus, enter the bus number and tap More to see the bus on the map."
+      },
+      {
+        "q": "Can I track a Shivneri bus?",
+        "a": "Shivneri is an MSRTC service, so use Aapli ST with the number plate of your bus. If it does not appear, call the boarding stand or 1800-22-1250."
+      },
+      {
+        "q": "Is Aapli ST the same as the MSRTC booking app?",
+        "a": "No. Aapli ST is for live location, stand arrivals and timetables. Tickets are booked in the separate MSRTC Bus Reservation app or on npublic.msrtcors.com."
+      }
+    ]
   },
 ];

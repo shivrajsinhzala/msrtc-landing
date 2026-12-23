@@ -1,7 +1,7 @@
 export const SITE = 'https://msrtc.shivrajsinh.in';
 
 // Bump when page content really changes: drives visible dates, dateModified and sitemap lastmod.
-export const LAST_UPDATED = '2026-12-12';
+export const LAST_UPDATED = '2026-12-23';
 
 // Latest fare revision. Route fares in routes.data.mjs were re-priced against it on 12 Dec 2026:
 // Mumbai-Pune and Pune-Kolhapur are exact portal fares, the rest use the per-stage rates.
