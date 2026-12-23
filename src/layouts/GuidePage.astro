@@ -2,6 +2,8 @@
 import Base from './Base.astro';
 import AdSlot from '../components/AdSlot.astro';
 import AccuracyNote from '../components/AccuracyNote.astro';
+import { ROUTES } from '../data/routes.data.mjs';
+import { DEPOTS } from '../data/depots.data.mjs';
 
 interface Props {
   guide: { slug: string; title: string; description: string; h1: string; bodyHtml: string; faq?: { q: string; a: string }[] };
@@ -10,6 +12,10 @@ interface Props {
 }
 
 const { guide, path, otherGuides } = Astro.props;
+
+const isTracking = guide.slug === 'msrtc-bus-tracking';
+const trackRoutes = isTracking ? ROUTES.slice(0, 8) : [];
+const trackDepots = isTracking ? DEPOTS.slice(0, 12) : [];
 
 const jsonLd: unknown[] = [];
 
@@ -48,6 +54,29 @@ const breadcrumbs = [
     <!-- Guide Body Copy -->
     <article class="guide-content-article" style="line-height:1.75;font-size:1.02rem;color:var(--ink);margin:2rem 0;">
       <Fragment set:html={guide.bodyHtml} />
+      {isTracking && (
+        <>
+        <h2>First and last bus on popular MSRTC routes</h2>
+        <p>Before you worry about a missing bus, check that it is still due. These timings are indicative, so confirm at the counter.</p>
+        <table>
+          <thead><tr><th scope="col">Route</th><th scope="col">First bus</th><th scope="col">Last bus</th></tr></thead>
+          <tbody>
+            {trackRoutes.map((r: any) => (
+              <tr><td><a href={`/routes/${r.slug}`}>{r.originCity} to {r.destinationCity}</a></td><td>{r.firstBus}</td><td>{r.lastBus}</td></tr>
+            ))}
+          </tbody>
+        </table>
+        <p><a href="/routes">All MSRTC routes and timings</a></p>
+        <h2>Bus not showing? MSRTC bus stand enquiry numbers</h2>
+        <p>Call the stand you are boarding from and ask whether your bus has left.</p>
+        <ul>
+          {trackDepots.map((d: any) => (
+            <li><a href={`/${d.city}-bus-station-contact-number`}>{d.stands[0].label}</a>: <a href={`tel:${d.stands[0].numbers[0].replace(/[^0-9]/g, '')}`}>{d.stands[0].numbers[0]}</a></li>
+          ))}
+        </ul>
+        <p><a href="/stations">All MSRTC bus stand numbers</a></p>
+        </>
+      )}
     </article>
 
     <!-- Mid-Content High-RPM Ad Slot -->
