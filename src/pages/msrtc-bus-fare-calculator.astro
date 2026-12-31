@@ -73,7 +73,7 @@ const jsonLd = [
       Estimate one-way, round-trip, and monthly commute fares using MSRTC's <strong>6 km stage tariff</strong> (revised +13.56% effective 18 July 2026) and check savings for <strong>Mahila Samman (50%)</strong>, <strong>Senior Citizens</strong>, <strong>Student Passes (66.67% subsidy)</strong>, and <strong>Divyangjan</strong> concessions.
     </p>
 
-    <AccuracyNote fares />
+    <AccuracyNote fares checkedOn="31 December 2026 (July 2026 stage rates &amp; December 2026 portal benchmarks)" />
 
     <AdSlot slotId="2791501592" label="Sponsored Advertisement" />
 
@@ -95,7 +95,7 @@ const jsonLd = [
             <option value="200|pune-shirdi">Pune ⇄ Shirdi — 200 km</option>
             <option value="190|sambhajinagar-nashik">Chhatrapati Sambhajinagar ⇄ Nashik — 190 km</option>
             <option value="85|shirdi-nashik">Shirdi ⇄ Nashik — 85 km</option>
-            <option value="165|mumbai-nashik">Mumbai ⇄ Nashik — 165 km</option>
+            <option value="170|mumbai-nashik">Mumbai ⇄ Nashik — 170 km</option>
             <option value="710|nagpur-pune">Nagpur ⇄ Pune — 710 km</option>
           </select>
         </div>
@@ -105,6 +105,7 @@ const jsonLd = [
             One-Way Distance (km)
           </label>
           <input id="calc-km" type="number" min="6" max="1000" step="1" value="150" style="width:100%;min-height:44px;padding:0.55rem 0.75rem;border:1px solid var(--border-strong);border-radius:var(--radius-sm);background:var(--bg-surface);color:var(--ink);font-size:0.95rem;font-family:var(--font-mono);" />
+          <p id="km-error" role="alert" style="display:none;color:#b91c1c;font-size:0.82rem;font-weight:600;margin:0.35rem 0 0;"></p>
           <input id="calc-km-range" type="range" min="6" max="750" step="1" value="150" aria-label="Adjust one-way distance in kilometres" style="width:100%;margin-top:0.35rem;" />
         </div>
 
@@ -130,9 +131,9 @@ const jsonLd = [
             <option value="women">Women — Mahila Samman Yojana (50% Off)</option>
             <option value="senior75">Senior Citizen 75+ — Amrit (100% Free)</option>
             <option value="senior65">Senior Citizen 65–74 (50% Off*)</option>
-            <option value="girl_student">Girl Student up to Class 12 (100% Free Ordinary)</option>
-            <option value="student_pass">Student Monthly Pass (66.67% Subsidy, Ordinary)</option>
-            <option value="divyang">Divyangjan 40%+ (Up to 75% Off)</option>
+            <option value="girl_student">Girl Student ≤12th (Free Home–School Only, Ordinary)</option>
+            <option value="student_pass">Student Monthly Pass Estimate (66.67% Subsidy, Ordinary)</option>
+            <option value="divyang">Divyangjan UDID (Up to 75% Off — Best-Case, Class Dependent)</option>
           </select>
         </div>
 
@@ -152,11 +153,11 @@ const jsonLd = [
       <div id="calc-result-box" style="margin-top:1.5rem;padding:1.25rem;background:var(--bg-subtle);border:1px solid var(--border);border-radius:var(--radius);">
         <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(170px, 1fr));gap:1rem;">
           <div>
-            <div style="font-size:0.78rem;font-weight:700;color:var(--slate-muted);text-transform:uppercase;">Your Estimated Fare</div>
+            <div id="lbl-payable" style="font-size:0.78rem;font-weight:700;color:var(--slate-muted);text-transform:uppercase;">Your Estimated Fare</div>
             <div id="res-payable" style="font-size:1.95rem;font-weight:700;color:var(--success);font-family:var(--font-mono);margin-top:0.2rem;">₹285</div>
           </div>
           <div>
-            <div style="font-size:0.78rem;font-weight:700;color:var(--slate-muted);text-transform:uppercase;">Standard Full Fare</div>
+            <div id="lbl-full" style="font-size:0.78rem;font-weight:700;color:var(--slate-muted);text-transform:uppercase;">Standard Full Fare</div>
             <div id="res-full" style="font-size:1.45rem;font-weight:700;color:var(--ink);font-family:var(--font-mono);margin-top:0.35rem;">₹285</div>
           </div>
           <div>
@@ -178,7 +179,7 @@ const jsonLd = [
               <tr>
                 <th scope="col">Bus Class</th>
                 <th scope="col">Stage Rate</th>
-                <th scope="col">Est. Standard Fare</th>
+                <th scope="col">Base Fare (Portal / Est.)</th>
                 <th scope="col">With 50% Concession</th>
               </tr>
             </thead>
@@ -194,13 +195,13 @@ const jsonLd = [
     <section class="guide-content-article" style="margin:2.25rem 0;line-height:1.7;">
       <h2>How MSRTC Stage Fares &amp; Concessions Work</h2>
       <ul>
-        <li><strong>6 km Stage Formula:</strong> Distance is divided into 6 km stages (rounded up) and multiplied by the July 2026 per-stage rate, rounded to the nearest ₹5. Expressway tolls, bridge charges, and reservation fees can add to the ticket price.</li>
+        <li><strong>6 km Stage Formula &amp; Portal Fares:</strong> Distance is divided into 6 km stages (rounded up) and multiplied by the July 2026 per-stage rate, rounded to the nearest ₹5. Expressway tolls, bridge charges, and reservation fees can increase actual portal fares above the raw stage estimate (for example, Mumbai–Pune Shivneri is ₹615 on the portal vs ₹530 raw stage math), so popular corridor presets automatically prioritize the verified portal fare where available.</li>
         <li><strong>Maharashtra State Borders:</strong> Statutory concessions (Mahila Samman 50% for women, Amrit 75+ free travel, and 65–74 50% discount) apply only to the Maharashtra portion of a journey.</li>
-        <li><strong>NCMC Smart Card Deadline:</strong> Extended to <strong>31 March 2027</strong> for women and senior citizens (official fee ₹199 new card, ₹149 with an old ST smart card). See the <a href="/blog/msrtc-ncmc-card-women-concession-deadline">MSRTC NCMC Card Guide</a>.</li>
-        <li><strong>Student Pass &amp; Class Limits:</strong> Student monthly passes (66.67% subsidy) and the Ahilyabai Holkar free scheme (girl students up to Class 12) apply to Ordinary buses. Senior 65–74 50% concession applies to Parivartan, Hirkani, and Shivshahi services.</li>
+        <li><strong>NCMC Smart Card Deadline:</strong> Extended to <strong>31 March 2027</strong> for women and senior citizens (official fee ₹199 new card, ₹149 with an old ST smart card). See the <a href="/blog/msrtc-ncmc-card-women-concession-deadline">MSRTC NCMC Card Guide</a> and MSRTC's <a href="https://msrtc.maharashtra.gov.in/pdf/%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A5%80%20NCMC.pdf" target="_blank" rel="noopener noreferrer">official Student NCMC Card PDF</a>.</li>
+        <li><strong>Student Pass, Girl Students &amp; Divyangjan Conditions:</strong> Monthly Student Pass subsidies (66.67%) and the Ahilyabai Holkar free scheme apply strictly to <strong>home–school/college commutes</strong> on Ordinary buses (up to Class 12 for free girl-student passes, not general intercity tickets); depot monthly passes use official distance-slab rules rather than simple e-ticket multipliers. Divyangjan discounts (40%+ UDID disability) vary by disability category, escort eligibility, and bus tier — treat "up to 75%" as best-case until confirmed at the depot or reservation counter.</li>
       </ul>
       <p>Related guides: <a href="/msrtc-bus-fare">MSRTC Bus Fare Chart</a> · <a href="/msrtc-bus-pass-concessions-students-senior-citizens">MSRTC Bus Pass &amp; Concessions</a> · <a href="/e-shivneri-bus-timings-fare-booking">e-Shivneri Timings &amp; Fares</a> · <a href="/routes">All Corridor Timetables</a></p>
-      <p style="font-size:0.86rem;color:var(--slate-muted);">Source for July 2026 stage rates: <a href={FARE_REVISION.sourceUrl} target="_blank" rel="noopener noreferrer">{FARE_REVISION.sourceName}</a>; portal benchmarks checked on <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener noreferrer">npublic.msrtcors.com</a>.</p>
+      <p style="font-size:0.86rem;color:var(--slate-muted);"><strong>Sources &amp; verification:</strong> Official MSRTC booking &amp; live ticket fares checked on <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener noreferrer">npublic.msrtcors.com</a>; MSRTC circulars &amp; student NCMC notices at <a href="https://msrtc.maharashtra.gov.in/GeneralPages/CircularInDetails.aspx" target="_blank" rel="noopener noreferrer">msrtc.maharashtra.gov.in</a> (helplines: <a href="tel:1800221250">1800-22-1250</a> Passenger, <a href="tel:1800221251">1800-22-1251</a> Student). Because MSRTC's online circular archive does not host a consolidated 2026 tariff or concession PDF, per-stage rates are cited from <a href={FARE_REVISION.sourceUrl} target="_blank" rel="noopener noreferrer">{FARE_REVISION.sourceName}</a> (18 July 2026 +13.56% STA order) and cross-checked with December 2026 live portal fares; verify final concession eligibility and pass slabs at your MSRTC depot before travel.</p>
     </section>
 
     <section aria-labelledby="faq-heading" style="margin:2.5rem 0;">
@@ -232,46 +233,56 @@ const jsonLd = [
           label: 'Mumbai (Dadar) ⇄ Pune (Swargate)',
           note: 'Checked on npublic.msrtcors.com: Ordinary ₹315 · Shivshahi ~₹460 · Shivneri / e-Shivneri ₹615 (₹590 to Pune Stn).',
           href: '/routes/mumbai-to-pune-bus-time-table',
+          fares: { ordinary: 315, shivshahi_seater: 460, shivneri: 615 },
         },
         'pune-kolhapur': {
           label: 'Pune (Swargate) ⇄ Kolhapur',
-          note: 'Checked on npublic.msrtcors.com: Ordinary ₹455 · Semi-Luxury ₹540 · Shivshahi ₹570 · Shivneri ₹620 · e-Shivai ₹630.',
+          note: 'Checked on npublic.msrtcors.com: Ordinary ₹455 · Shivshahi ₹570 · Shivneri ₹620 (e-Shivai ₹630).',
           href: '/routes/pune-to-kolhapur-bus-time-table',
+          fares: { ordinary: 455, shivshahi_seater: 570, shivneri: 620 },
         },
         'pune-shirdi': {
           label: 'Pune ⇄ Shirdi',
-          note: 'Checked on npublic.msrtcors.com: Ordinary ₹395–₹405 · Semi-Luxury ₹470 · Sleeper ₹535–₹595.',
+          note: 'Listed corridor benchmark: Ordinary ₹390 · AC Shivshahi ₹485.',
           href: '/routes/pune-to-shirdi-bus-time-table',
+          fares: { ordinary: 390, shivshahi_seater: 485 },
         },
         'sambhajinagar-nashik': {
           label: 'Chhatrapati Sambhajinagar ⇄ Nashik',
-          note: 'Checked on npublic.msrtcors.com (2 Jan 2027): Ordinary ₹395–₹455 · Semi-Luxury ₹460 · Electric Bus 12 ₹520 (Samruddhi) / ₹570 (via Gangapur/Yeola).',
+          note: 'Checked on npublic.msrtcors.com (2 Jan 2027 sample): Ordinary ₹395 (CBS direct, ₹455 via Shirdi) · Semi-Luxury ₹460 · Electric Bus 12 ₹520 (Samruddhi) / ₹570 (Gangapur/Yeola).',
           href: '/routes/aurangabad-to-nashik-bus-time-table',
+          fares: { ordinary: 395, hirkani: 460 },
         },
         'shirdi-nashik': {
           label: 'Shirdi ⇄ Nashik',
-          note: 'Checked on npublic.msrtcors.com (2 Jan 2027): Ordinary ₹200 · Electric Bus 12 ₹300 (Nashik Mahamarg).',
+          note: 'Checked on npublic.msrtcors.com (2 Jan 2027 sample): Ordinary ₹200 · Electric Bus 12 ₹300 (Nashik Mahamarg).',
           href: '/routes/shirdi-to-nashik-bus-time-table',
+          fares: { ordinary: 200 },
         },
         'mumbai-nashik': {
           label: 'Mumbai ⇄ Nashik',
           note: 'Listed corridor benchmark: Ordinary ₹330 · Shivshahi AC ₹410.',
           href: '/routes/mumbai-to-nashik-bus-time-table',
+          fares: { ordinary: 330, shivshahi_seater: 410 },
         },
         'nagpur-pune': {
           label: 'Nagpur ⇄ Pune',
           note: 'Listed corridor benchmark: Ordinary ₹1,355 · Shivshahi Seater ₹1,690 · Shivshahi Sleeper ₹1,825.',
           href: '/routes/nagpur-to-pune-bus-time-table',
+          fares: { ordinary: 1355, shivshahi_seater: 1690, shivshahi_sleeper: 1825 },
         },
       };
 
       const corridorEl = document.getElementById('calc-corridor');
       const kmEl = document.getElementById('calc-km');
+      const kmErrEl = document.getElementById('km-error');
       const rangeEl = document.getElementById('calc-km-range');
       const classEl = document.getElementById('calc-class');
       const concEl = document.getElementById('calc-concession');
       const tripEl = document.getElementById('calc-trip');
 
+      const lblPayableEl = document.getElementById('lbl-payable');
+      const lblFullEl = document.getElementById('lbl-full');
       const payableEl = document.getElementById('res-payable');
       const fullEl = document.getElementById('res-full');
       const savedEl = document.getElementById('res-saved');
@@ -284,14 +295,58 @@ const jsonLd = [
       const round5 = (n) => Math.max(5, Math.round(n / 5) * 5);
       const rs = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
 
+      function syncTripOptionsForConcession(conc) {
+        const isPassOnly = conc === 'student_pass';
+        Array.from(tripEl.options).forEach((opt) => {
+          if (opt.value === 'oneway' || opt.value === 'round') {
+            opt.disabled = isPassOnly;
+          }
+        });
+        if (isPassOnly && tripEl.value !== 'monthly') {
+          tripEl.value = 'monthly';
+        }
+      }
+
       function update() {
-        let km = Math.max(6, Math.min(1000, Number(kmEl.value) || 6));
+        const conc = concEl.value;
+        syncTripOptionsForConcession(conc);
+
+        const rawKm = kmEl.value.trim();
+        const parsedKm = Number(rawKm);
+        const validKm = rawKm !== '' && Number.isFinite(parsedKm) && parsedKm >= 6 && parsedKm <= 1000;
+
+        if (!validKm) {
+          kmEl.setAttribute('aria-invalid', 'true');
+          kmErrEl.style.display = 'block';
+          kmErrEl.textContent = 'Enter a valid one-way distance between 6 km and 1000 km.';
+          lblPayableEl.textContent = 'Estimated Fare';
+          lblFullEl.textContent = 'Standard Fare';
+          payableEl.textContent = '—';
+          fullEl.textContent = '—';
+          savedEl.textContent = '—';
+          formulaEl.textContent = 'Waiting for a valid one-way distance (6–1000 km) to calculate MSRTC fare.';
+          ncmcEl.textContent = '';
+          portalEl.style.display = 'none';
+          tblKmEl.textContent = 'invalid km';
+          cmpBodyEl.innerHTML = '<tr><td colspan="4" style="text-align:center;color:var(--slate-muted);">Enter a distance from 6 to 1000 km to view class fares.</td></tr>';
+          return;
+        }
+
+        kmEl.removeAttribute('aria-invalid');
+        kmErrEl.style.display = 'none';
+        kmErrEl.textContent = '';
+
+        const km = Math.round(parsedKm);
         const stages = Math.max(1, Math.ceil(km / 6));
         const cls = CLASSES.find((c) => c.id === classEl.value) || CLASSES[0];
-        const conc = concEl.value;
         const trip = tripEl.value;
 
-        const baseOneWay = round5(stages * cls.rate);
+        const key = (corridorEl.value.split('|')[1] || '');
+        const bm = PORTAL_BENCHMARKS[key];
+        const portalFare = bm && bm.fares ? bm.fares[cls.id] : undefined;
+        const stageFare = round5(stages * cls.rate);
+        const baseOneWay = portalFare != null ? portalFare : stageFare;
+
         const mult = trip === 'round' ? 2 : trip === 'monthly' ? 52 : 1;
         const fullTotal = baseOneWay * mult;
 
@@ -313,24 +368,33 @@ const jsonLd = [
         } else if (conc === 'girl_student') {
           payRatio = cls.id === 'ordinary' ? 0 : 1;
           concNote = cls.id === 'ordinary'
-            ? 'Ahilyabai Holkar Scheme: 100% free home–school travel on Ordinary buses.'
-            : 'Note: Ahilyabai Holkar free pass applies to Ordinary buses only (switch class to Ordinary).';
+            ? 'Ahilyabai Holkar Scheme: 100% free ONLY for home–school commute up to Class 12 on Ordinary buses (not general intercity travel).'
+            : 'Note: Ahilyabai Holkar free pass applies strictly to home–school Ordinary buses up to Class 12 (switch class to Ordinary).';
         } else if (conc === 'student_pass') {
           payRatio = cls.id === 'ordinary' ? (1 - 0.6667) : 1;
           concNote = cls.id === 'ordinary'
-            ? 'Monthly Student Pass: 66.67% subsidized on Ordinary district/rural routes (student pays ~33.33%).'
-            : 'Note: Monthly Student Pass subsidy applies to Ordinary buses only (switch class to Ordinary).';
+            ? 'Monthly Student Pass Estimate (52-ride stage equivalent at 66.67% subsidy — NOT a single-trip ticket discount; actual pass tariff follows depot distance-slab rules).'
+            : 'Note: Student Monthly Pass subsidy applies to Ordinary home–school/college buses only (switch class to Ordinary).';
         } else if (conc === 'divyang') {
           payRatio = cls.id === 'shivneri' ? 1 : 0.25;
           concNote = cls.id === 'shivneri'
-            ? 'Note: Divyangjan concession applies on standard MSRTC buses (check Shivneri eligibility at depot).'
-            : 'Divyangjan (40%+ disability): up to 75% discount on standard MSRTC buses.';
+            ? 'Note: Divyangjan UDID concession varies by disability category and bus tier (confirm Shivneri rules at depot).'
+            : 'Best-case estimate (up to 75% off): actual Divyangjan concession depends on UDID disability category and eligible bus tier; confirm exact fare at depot.';
         }
 
         const singlePayable = payRatio === 0 ? 0 : Math.round(baseOneWay * payRatio);
         const payableTotal = payRatio === 0 ? 0 : Math.round(fullTotal * payRatio);
         const savedTotal = Math.max(0, fullTotal - payableTotal);
         const singleSaved = Math.max(0, baseOneWay - singlePayable);
+
+        if (conc === 'student_pass') {
+          lblPayableEl.textContent = 'Est. Monthly Pass Cost';
+        } else if (portalFare != null) {
+          lblPayableEl.textContent = conc === 'general' ? 'Portal / Listed Fare' : 'Est. Fare (Portal Base)';
+        } else {
+          lblPayableEl.textContent = 'Stage-Rate Estimate';
+        }
+        lblFullEl.textContent = portalFare != null ? 'Portal / Listed Full' : 'Stage-Rate Full';
 
         if ((conc === 'women' || conc === 'senior75' || conc === 'senior65') && singleSaved > 0) {
           const breakEven = Math.ceil(199 / singleSaved);
@@ -344,14 +408,16 @@ const jsonLd = [
         savedEl.textContent = rs(savedTotal);
 
         const tripLabel = trip === 'round' ? '× 2 (round trip)' : trip === 'monthly' ? '× 52 rides (26 round-trip days)' : '(one way)';
-        formulaEl.textContent = `${km} km ÷ 6 km = ${stages} stages × ₹${cls.rate.toFixed(2)} = ${rs(baseOneWay)} est. one-way ${tripLabel}. ${concNote} Excludes tolls & reservation fee.`;
+        if (portalFare != null) {
+          formulaEl.textContent = `Portal / listed corridor fare: ${rs(portalFare)} for ${cls.name} ${tripLabel} (raw ${stages}-stage formula: ${rs(stageFare)}; tolls/stand slabs explain difference). ${concNote}`;
+        } else {
+          formulaEl.textContent = `${km} km ÷ 6 km = ${stages} stages × ₹${cls.rate.toFixed(2)} = ${rs(stageFare)} stage est. one-way ${tripLabel}. ${concNote} Excludes tolls & reservation fee.`;
+        }
         ncmcEl.textContent = ncmcNote;
 
-        const key = (corridorEl.value.split('|')[1] || '');
-        const bm = PORTAL_BENCHMARKS[key];
         if (bm) {
           portalEl.style.display = 'block';
-          portalEl.innerHTML = `<strong>Portal / listed benchmark (${bm.label}):</strong> ${bm.note} <a href="${bm.href}" style="color:var(--primary-blue);font-weight:700;">View route timetable →</a>`;
+          portalEl.innerHTML = `<strong>Corridor reference (${bm.label}):</strong> ${bm.note} <a href="${bm.href}" style="color:var(--primary-blue);font-weight:700;">View route timetable →</a>`;
         } else {
           portalEl.style.display = 'none';
           portalEl.innerHTML = '';
@@ -359,12 +425,16 @@ const jsonLd = [
 
         tblKmEl.textContent = `${km} km · ${stages} stages`;
         cmpBodyEl.innerHTML = CLASSES.map((c) => {
-          const f = round5(stages * c.rate);
+          const pFare = bm && bm.fares ? bm.fares[c.id] : undefined;
+          const f = pFare != null ? pFare : round5(stages * c.rate);
+          const tag = pFare != null
+            ? '<span style="font-size:0.72rem;font-weight:600;color:var(--primary-blue);display:block;">Portal / listed</span>'
+            : '<span style="font-size:0.72rem;color:var(--slate-muted);display:block;">Stage est.</span>';
           const half = Math.round(f * 0.5);
           return `<tr>
             <td class="depot-name-cell"><strong>${c.name}</strong></td>
             <td style="font-family:var(--font-mono);">₹${c.rate.toFixed(2)}</td>
-            <td class="depot-number-cell" style="font-family:var(--font-mono);font-weight:700;color:var(--ink);">${rs(f)}</td>
+            <td class="depot-number-cell" style="font-family:var(--font-mono);font-weight:700;color:var(--ink);">${rs(f)}${tag}</td>
             <td style="font-family:var(--font-mono);color:var(--success);font-weight:700;">${rs(half)}</td>
           </tr>`;
         }).join('');
@@ -380,7 +450,10 @@ const jsonLd = [
       });
       kmEl.addEventListener('input', () => {
         corridorEl.value = '';
-        if (kmEl.value) rangeEl.value = Math.min(750, Math.max(6, Number(kmEl.value)));
+        const v = Number(kmEl.value);
+        if (kmEl.value.trim() !== '' && Number.isFinite(v)) {
+          rangeEl.value = Math.min(750, Math.max(6, v));
+        }
         update();
       });
       rangeEl.addEventListener('input', () => {
