@@ -5414,5 +5414,89 @@ export const ROUTES = [
       "Verified against MSRTC portal fares (₹485 Ordinary / ₹580 Hirkani)"
     ],
     "description": "Return MSRTC buses from Shirdi ST Stand to Thane CBS cover 225 km via Sinnar and Kasara Ghat, with daily Ordinary and Semi-Luxury Hirkani departures from 06:00 AM to 09:00 PM."
+  },
+  {
+    "id": "aurangabad-to-nashik",
+    "slug": "aurangabad-to-nashik-bus-time-table",
+    "stateId": "maharashtra",
+    "corporation": "MSRTC",
+    "originCity": "Chhatrapati Sambhajinagar",
+    "destinationCity": "Nashik",
+    "originDepotSlug": "chhatrapati-sambhajinagar-bus-station-contact-number",
+    "originStandName": "Central Bus Stand (CBS) & CIDCO",
+    "originStandPhone": "0240-2240184",
+    "destinationDepotSlug": "nashik-bus-station-contact-number",
+    "destinationStandName": "Nashik CBS (Thakkar Bazar) & Mahamarg",
+    "destinationStandPhone": "0253-2309308",
+    "distanceKm": 190,
+    "durationHours": "4.5 - 5 hrs",
+    "highway": "Samruddhi Mahamarg / NH-753H via Yeola & Vaijapur",
+    "frequency": "35+ reservable buses/day",
+    "firstBus": "06:00 AM",
+    "lastBus": "11:04 PM",
+    "fares": [
+      {
+        "type": "Ordinary Lal Pari (CBS direct)",
+        "price": "₹395"
+      },
+      {
+        "type": "Ordinary Express (via Shirdi)",
+        "price": "₹455"
+      },
+      {
+        "type": "Semi-Luxury (Hirkani)",
+        "price": "₹460"
+      },
+      {
+        "type": "Electric Bus 12 (via Samruddhi Mahamarg)",
+        "price": "₹520"
+      },
+      {
+        "type": "Electric Bus 12 (via Gangapur / Yeola)",
+        "price": "₹570"
+      }
+    ],
+    "highlights": [
+      "35 reservable buses from Chhatrapati Sambhajinagar CBS to Nashik CBS (06:00 AM–11:04 PM) plus 7 Ordinary buses from CIDCO (₹420–₹465) checked on npublic.msrtcors.com for 2 Jan 2027",
+      "16 Electric Bus 12 trips run hourly from 06:00 AM to 08:00 PM: ₹520 via Samruddhi Mahamarg (06:00, 07:00, 18:00, 19:00) and ₹570 via Gangapur/Yeola",
+      "On npublic.msrtcors.com, search 'SAMBHAJI' (CSNGR / CSNGRCD) instead of 'AURANGABAD', and pick 'NASHIK CBS' (NSKCBS)"
+    ],
+    "description": "MSRTC runs frequent Ordinary, Semi-Luxury, and Electric Bus 12 services from Chhatrapati Sambhajinagar (Aurangabad) CBS and CIDCO to Nashik CBS across ~190 km. Checked on npublic.msrtcors.com for 2 January 2027: CBS to Nashik CBS lists 35 buses (06:00 AM to 11:04 PM), with Ordinary fares from ₹395 (₹395–₹420 direct, ₹455 via Shirdi), Semi-Luxury at ₹460, and Electric Bus 12 at ₹520 via Samruddhi Mahamarg or ₹570 via Gangapur/Yeola."
+  },
+  {
+    "id": "shirdi-to-nashik",
+    "slug": "shirdi-to-nashik-bus-time-table",
+    "stateId": "maharashtra",
+    "corporation": "MSRTC",
+    "originCity": "Shirdi",
+    "destinationCity": "Nashik",
+    "originDepotSlug": "shirdi-bus-station-contact-number",
+    "originStandName": "Shirdi ST Bus Stand (Near Sai Baba Temple)",
+    "originStandPhone": "02423-255222",
+    "destinationDepotSlug": "nashik-bus-station-contact-number",
+    "destinationStandName": "Nashik CBS & Mahamarg Bus Stand",
+    "destinationStandPhone": "0253-2309308",
+    "distanceKm": 85,
+    "durationHours": "2.2 - 3 hrs",
+    "highway": "Nashik-Shirdi Highway via Sinnar",
+    "frequency": "6 reservable buses (06:45 AM–01:00 PM) + unreserved stand buses",
+    "firstBus": "06:45 AM",
+    "lastBus": "01:00 PM",
+    "fares": [
+      {
+        "type": "Ordinary Express (to Nashik CBS / Mahamarg)",
+        "price": "₹200"
+      },
+      {
+        "type": "Electric Bus 12 (to Nashik Mahamarg)",
+        "price": "₹300"
+      }
+    ],
+    "highlights": [
+      "Portal (npublic.msrtcors.com, checked for 2 Jan 2027) lists 4 Ordinary departures to Nashik CBS (06:45, 10:42, 12:24, 13:00 at ₹200) and 2 departures to Nashik Mahamarg (08:17 Electric Bus 12 at ₹300, 09:30 Ordinary at ₹200)",
+      "Online booking only covers morning/early-afternoon slots; later unreserved ST buses depart directly from Shirdi stand via Sinnar",
+      "On npublic.msrtcors.com, search 'SRDI' to 'NASHIK CBS' (NSKCBS) or 'NASHIK MAHAMARG' (NSKMRG) — generic 'NASIK' returns no results"
+    ],
+    "description": "MSRTC buses from Shirdi ST Bus Stand (SRDI) to Nashik cover ~85 km via Sinnar in about 2 hours 15 minutes to 3 hours. Checked on npublic.msrtcors.com for 2 January 2027: 6 reservable departures run between 06:45 AM and 01:00 PM (Ordinary at ₹200 to Nashik CBS or Mahamarg, and an 08:17 AM Electric Bus 12 at ₹300 to Nashik Mahamarg), while additional unreserved buses operate from the Shirdi stand through the day."
   }
 ];

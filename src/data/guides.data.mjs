@@ -294,7 +294,7 @@ export const GUIDES = [
         <li><strong>Mumbai &amp; Thane Terminals:</strong> Dadar Asiad Stand (near Pritam Hotel), Borivali Sukurwadi, Thane Vandana ST Stand, and Mumbai Central.</li>
         <li><strong>Pune Terminals:</strong> Swargate Bus Station, Pune Railway Station (Platform 1 Shivneri Stand), Wakad Ginger Hotel Stand, and Hinjawadi Bridge.</li>
       </ul>
-      <p>Need route-level timings and return schedules? See our full <a href="/blog/mumbai-pune-shivneri-shivshahi-bus-guide">Mumbai–Pune Shivneri &amp; Shivshahi travel guide</a> or call the 24×7 MSRTC helpline at <strong>1800-22-1250</strong>.</p>`,
+      <p>Need route-level timings and return schedules? See our dedicated <a href="/e-shivneri-bus-timings-fare-booking">e-Shivneri electric bus timings &amp; fare guide</a>, the full <a href="/blog/mumbai-pune-shivneri-shivshahi-bus-guide">Mumbai–Pune Shivneri &amp; Shivshahi travel guide</a>, or call the 24×7 MSRTC helpline at <strong>1800-22-1250</strong>.</p>`,
     faq: [
       { q: 'How can I do Shivneri bus booking online between Mumbai and Pune?', a: 'Book directly on npublic.msrtcors.com or the MSRTC Bus Reservation app by selecting your exact boarding stand (Dadar East/Asiad, Thane Vandana, Borivali, Swargate, or Pune Station) and filtering for AC Shivneri or e-Shivneri.' },
       { q: 'What is the difference between Shivneri and e-Shivneri?', a: 'Both are MSRTC AC 2x2 luxury services on the Mumbai–Pune Expressway with the same ₹615 Dadar–Swargate fare. Shivneri runs diesel Volvo/Scania coaches, while e-Shivneri uses 12-metre electric AC buses with a quieter cabin, USB-C charging, CCTV, and SOS buttons.' },
@@ -425,5 +425,92 @@ export const GUIDES = [
         "a": "It may not be covered or may not have started. Check the arrivals board, then call 1800-22-1250 or your bus stand."
       }
     ]
+  },
+  {
+    slug: 'e-shivneri-bus-timings-fare-booking',
+    navLabel: 'MSRTC e-Shivneri electric bus timings & fares',
+    title: 'MSRTC e-Shivneri Bus Timings, Fares & Online Booking Guide',
+    description: 'Check MSRTC e-Shivneri electric AC bus routes, portal fares (₹590–₹705), Dadar, Thane & Borivali to Pune schedules, EVM trip codes & npublic.msrtcors.com booking tips.',
+    h1: 'MSRTC e-Shivneri Electric Bus: Timings, Fares &amp; Online Booking Guide',
+    bodyHtml: `
+      <p><strong>e-Shivneri</strong> is MSRTC's 12-metre zero-emission electric AC luxury bus service running on the Mumbai Metropolitan Region–Pune Expressway network. Launched on 1 May 2023 on the Pune–Dadar corridor, e-Shivneri runs alongside diesel Volvo/Scania Shivneri coaches at the exact same ticket fare.</p>
+
+      <div class="card" style="border-left:4px solid var(--primary-blue);margin:1.25rem 0;">
+        <p style="margin:0 0 .35rem;font-weight:700;color:var(--ink);">How to spot e-Shivneri on npublic.msrtcors.com</p>
+        <p style="margin:0;font-size:0.93rem;color:var(--slate);">The official reservation portal <strong>does not list a separate "E-SHIVNERI" bus class</strong>. Instead, electric Shivneri departures appear under the <strong>AC-SHIVNERI</strong> category—several explicitly carry <strong><code>EVM*</code></strong> trip numbers (for example <code>EVM6001/0</code> or <code>EVM6011/0</code>). Other electric 12m buses outside Shivneri corridors appear as <strong>ELECTRIC BUS 12</strong>.</p>
+      </div>
+
+      <h2>Verified Mumbai/Thane–Pune AC-Shivneri &amp; e-Shivneri Timings &amp; Fares</h2>
+      <p>Checked on <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener noreferrer">npublic.msrtcors.com</a> for <strong>Saturday, 2 January 2027</strong> (all e-Shivneri and diesel Shivneri trips share the same <code>AC-SHIVNERI</code> fare on each corridor):</p>
+      <table>
+        <thead>
+          <tr><th>Corridor (Portal Stand Codes)</th><th>AC-Shivneri Trips</th><th>First – Last Bus</th><th>Portal Fare</th><th>Explicit <code>EVM*</code> Electric Trips</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong><a href="/routes/dadar-to-pune-bus-time-table">Dadar East (<code>DDRE</code>) → Swargate (<code>SWR</code>)</a></strong></td>
+            <td>47 buses</td>
+            <td>05:00 – 22:30</td>
+            <td><strong>₹615</strong></td>
+            <td>Combined under <code>AC-SHIVNERI</code> (same ₹615 fare)</td>
+          </tr>
+          <tr>
+            <td><strong>Dadar East (<code>DDRE</code>) → Pune Rly. Stn. (<code>PNESTN</code>)</strong></td>
+            <td>58 buses</td>
+            <td>05:15 – 23:01</td>
+            <td><strong>₹590</strong></td>
+            <td>Combined under <code>AC-SHIVNERI</code> (same ₹590 fare)</td>
+          </tr>
+          <tr>
+            <td><strong><a href="/routes/thane-to-pune-bus-time-table">Thane Vandana (<code>THNVND</code>) → Swargate (<code>SWR</code>)</a></strong></td>
+            <td>43 buses</td>
+            <td>05:00 – 22:30</td>
+            <td><strong>₹615</strong></td>
+            <td>3 explicit <code>EVM*</code> trips: 06:15 (<code>EVM6011/0</code>), 12:15 (<code>EVM6015/0</code>), 18:15 (<code>EVM6013/0</code>) via Capgemini Knowledge Park</td>
+          </tr>
+          <tr>
+            <td><strong>Thane Vandana (<code>THNVND</code>) → Pune Rly. Stn. (<code>PNESTN</code>)</strong></td>
+            <td>6 buses</td>
+            <td>06:15 – 19:15</td>
+            <td><strong>₹590</strong></td>
+            <td>Combined under <code>AC-SHIVNERI</code></td>
+          </tr>
+          <tr>
+            <td><strong>Borivali Nancy Colony (<code>BVINC</code>) → Swargate (<code>SWR</code>)</strong></td>
+            <td>33 buses</td>
+            <td>05:00 – 19:45</td>
+            <td><strong>₹705</strong></td>
+            <td>5 explicit <code>EVM*</code> trips: 07:30 (<code>EVM6001/0</code>), 08:30 (<code>EVM6003/0</code>), 09:30 (<code>EVM6005/0</code>), 10:30 (<code>EVM6007/0</code>), 13:15 (<code>EVM6009/1</code>) via Sion</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="font-size:0.88rem;color:var(--slate-muted);"><strong>Portal search notes:</strong> Searching <em>Thane CBS</em> (<code>THNCBS</code>) to Pune, <em>Thane Vandana</em> to <em>Shivajinagar</em> (<code>SNGR</code>), or <em>Borivali</em> to <em>Pune Railway Station</em> (<code>PNESTN</code>) returned no reservable buses on 2 January 2027. For Wakad directly from Borivali, <code>BVINC → WKD</code> listed 6 <code>ELECTRIC BUS 12</code> Satara-bound services (05:00–21:00) at ₹475.</p>
+
+      <h2>e-Shivneri vs Diesel Shivneri vs e-Shivai</h2>
+      <table>
+        <thead><tr><th>Feature</th><th>e-Shivneri (Electric AC)</th><th>Shivneri (Diesel Volvo / Scania)</th><th>e-Shivai / Electric Bus 12</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Routes</strong></td><td>Mumbai Dadar, Thane Vandana &amp; Borivali ↔ Pune</td><td>Mumbai Dadar, Thane, Borivali ↔ Pune; Pune ↔ Kolhapur</td><td>Intercity corridors (e.g., Sambhajinagar–Nashik, Pune–Mahabaleshwar, Borivali–Satara)</td></tr>
+          <tr><td><strong>Coach &amp; Comfort</strong></td><td>12m electric AC bus, quieter cabin, 2×2 reclining seats, USB-C ports, CCTV, SOS buttons</td><td>Multi-axle diesel AC coach, 2×2 reclining seats, charging ports, CCTV</td><td>12m electric AC coach, 2×2 pushback seating</td></tr>
+          <tr><td><strong>Pricing</strong></td><td>Shivneri tariff (₹590–₹705 on MMR–Pune)</td><td>Identical to e-Shivneri on Mumbai–Pune</td><td>Lower stage tariff (~₹15.15/stage reported vs ₹21.25 for Shivneri)</td></tr>
+        </tbody>
+      </table>
+
+      <h2>How to Book an e-Shivneri Ticket Online</h2>
+      <ol>
+        <li>Open <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener noreferrer">npublic.msrtcors.com</a> or the MSRTC Bus Reservation app.</li>
+        <li>Select exact stand codes: <strong><code>DDRE</code> (Dadar East)</strong>, <strong><code>THNVND</code> (Thane Vandana)</strong>, or <strong><code>BVINC</code> (Borivali Nancy Colony)</strong> to <strong><code>SWR</code> (Swargate)</strong> or <strong><code>PNESTN</code> (Pune Railway Station)</strong>.</li>
+        <li>Filter results by <strong><code>AC-SHIVNERI</code></strong>. Look for <strong><code>EVM*</code></strong> trip IDs where listed for confirmed electric coaches on Thane and Borivali runs.</li>
+        <li>Select your seat, apply any eligible concession (women get 50% off within Maharashtra; NCMC Smart Card deadline extended to <strong>31 March 2027</strong>), and pay via UPI or card.</li>
+      </ol>
+      <p>Also see our main <a href="/shivneri-volvo-bus-timings-booking-fare">Shivneri booking &amp; timings guide</a>, <a href="/routes/mumbai-to-pune-bus-time-table">Mumbai to Pune timetable</a>, and <a href="/msrtc-bus-tracking">MSRTC Aapli ST live tracking guide</a>, or call <strong><a href="tel:1800221250">1800-22-1250</a></strong>.</p>`,
+    faq: [
+      { q: 'How do I identify an e-Shivneri bus on npublic.msrtcors.com?', a: 'The official MSRTC portal lists electric Shivneri buses under the AC-SHIVNERI class rather than a separate E-SHIVNERI filter. On Thane Vandana and Borivali Nancy Colony to Swargate routes, explicit electric coaches carry EVM* trip numbers (such as EVM6001/0 or EVM6011/0).' },
+      { q: 'What is the e-Shivneri ticket fare from Mumbai and Thane to Pune?', a: 'Checked on npublic.msrtcors.com for 2 January 2027, AC-Shivneri (including e-Shivneri) costs ₹590 to Pune Railway Station and ₹615 to Swargate from Dadar East or Thane Vandana, and ₹705 from Borivali Nancy Colony to Swargate.' },
+      { q: 'Is e-Shivneri cheaper than the diesel Volvo Shivneri?', a: 'No. MSRTC charges the exact same AC-Shivneri fare for both electric e-Shivneri and diesel Volvo/Scania Shivneri coaches on the Mumbai–Pune Expressway.' },
+      { q: 'Which Thane stand do e-Shivneri buses depart from?', a: 'Departures run from Thane Vandana Bus Station (THNVND), not Thane CBS (THNCBS). On 2 January 2027, the portal listed 43 AC-Shivneri buses to Swargate (including 3 explicit EVM* trips at 06:15, 12:15, and 18:15) and 6 to Pune Railway Station.' },
+      { q: 'Can women use the 50% Mahila Samman discount on e-Shivneri?', a: 'Yes, women travelling within Maharashtra get 50% off MSRTC fares including Shivneri and e-Shivneri. The last date to get the NCMC Smart Card for concessions has been extended to 31 March 2027.' },
+      { q: 'What is the difference between e-Shivneri and e-Shivai?', a: 'Both are 12-metre electric AC buses operated by MSRTC, but e-Shivneri operates on the Mumbai–Pune Expressway at the premium Shivneri fare, while e-Shivai (or Electric Bus 12) runs on other intercity corridors at a lower stage tariff.' },
+    ],
   },
 ];
