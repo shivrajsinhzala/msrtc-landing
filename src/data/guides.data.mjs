@@ -92,7 +92,7 @@ export const GUIDES = [
         <li><strong>Senior Citizens (65–74 Years):</strong> <strong>50% fare concession</strong> on eligible buses.</li>
         <li><strong>Students &amp; Divyangjan:</strong> Up to <strong>66.67% subsidized monthly student passes</strong> and up to <strong>75% discount</strong> for certified Divyangjan passengers.</li>
       </ul>
-      <p>For the full eligibility table and application steps, read our <a href="/msrtc-bus-pass-concessions-students-senior-citizens">MSRTC Bus Pass &amp; Concessions 2026 Guide</a>.</p>
+      <p>For the full eligibility table and application steps, read our <a href="/msrtc-bus-pass-concessions-students-senior-citizens">MSRTC Bus Pass &amp; Concessions 2026 Guide</a> or try the interactive <a href="/msrtc-bus-fare-calculator">MSRTC Bus Fare &amp; Pass Calculator</a>.</p>
 
       <h2>How to Check Exact Live Fares Before Travelling</h2>
       <p>Point-to-point ticket prices vary slightly by exact boarding stand (for example, Dadar East vs Thane CBS or Swargate vs Shivajinagar) and toll updates. Check live fares on <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener">npublic.msrtcors.com</a> or follow our <a href="/msrtc-online-ticket-booking">MSRTC online ticket booking guide</a>. For route-wise schedules, browse the <a href="/routes">Maharashtra ST route directory</a> or call the 24×7 helpline at <a href="tel:1800221250">1800-22-1250</a>.</p>`,
@@ -346,7 +346,7 @@ export const GUIDES = [
         <li><strong>Attach Documents:</strong> Include Aadhaar photocopy, bona fide student certificate / school ID, and two passport-size photographs.</li>
         <li><strong>Submit &amp; Collect Smart Pass:</strong> Deposit the verified form and subsidized monthly or quarterly fee at the depot pass window to receive your MSRTC Student Pass.</li>
       </ol>
-      <p>Want to calculate what 50% off saves on your corridor? Check our <a href="/msrtc-bus-fare">MSRTC Bus Fare 2026 Chart</a> or find your local depot counter phone in the <a href="/stations">Maharashtra Bus Station Directory</a>.</p>`,
+      <p>Want to calculate what 50% off saves on your corridor? Try the <a href="/msrtc-bus-fare-calculator">MSRTC Bus Fare &amp; Pass Calculator</a>, check our <a href="/msrtc-bus-fare">MSRTC Bus Fare 2026 Chart</a>, or find your local depot counter phone in the <a href="/stations">Maharashtra Bus Station Directory</a>.</p>`,
     faq: [
       { q: 'Is the MSRTC NCMC Smart Card mandatory for the 50% Mahila Samman women concession?', a: 'Not yet. The last date for women and senior citizens to get the card was extended to 31 March 2027 on 17 December 2026. The announcement does not say how conductors will treat passengers without a card from 1 April 2027, so register before then.' },
       { q: 'How much does the MSRTC NCMC Smart Card cost?', a: 'The official fee is ₹199 (including GST) for a new NCMC Smart Card, or ₹149 if you surrender an old ST smart card. There is no separate activation fee; report overcharging on 1800-22-1250.' },
