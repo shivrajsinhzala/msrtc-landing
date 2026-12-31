@@ -433,7 +433,7 @@ export const GUIDES = [
     description: 'Check MSRTC e-Shivneri electric AC bus routes, portal fares (₹590–₹705), Dadar, Thane & Borivali to Pune schedules, EVM trip codes & npublic.msrtcors.com booking tips.',
     h1: 'MSRTC e-Shivneri Electric Bus: Timings, Fares &amp; Online Booking Guide',
     bodyHtml: `
-      <p><strong>e-Shivneri</strong> is MSRTC's 12-metre zero-emission electric AC luxury bus service running on the Mumbai Metropolitan Region–Pune Expressway network. Launched on 1 May 2023 on the Pune–Dadar corridor, e-Shivneri runs alongside diesel Volvo/Scania Shivneri coaches at the exact same ticket fare.</p>
+      <p><strong>e-Shivneri</strong> is MSRTC's 12-metre zero-emission electric AC luxury bus service running on the Mumbai Metropolitan Region–Pune Expressway network. Launched on 1 May 2023 on the Pune–Dadar corridor, e-Shivneri runs under the <code>AC-SHIVNERI</code> booking category at the same posted portal fare as diesel Shivneri on the Mumbai/Thane–Pune corridors checked below.</p>
 
       <div class="card" style="border-left:4px solid var(--primary-blue);margin:1.25rem 0;">
         <p style="margin:0 0 .35rem;font-weight:700;color:var(--ink);">How to spot e-Shivneri on npublic.msrtcors.com</p>
@@ -441,7 +441,7 @@ export const GUIDES = [
       </div>
 
       <h2>Verified Mumbai/Thane–Pune AC-Shivneri &amp; e-Shivneri Timings &amp; Fares</h2>
-      <p>Checked on <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener noreferrer">npublic.msrtcors.com</a> for <strong>Saturday, 2 January 2027</strong> (all e-Shivneri and diesel Shivneri trips share the same <code>AC-SHIVNERI</code> fare on each corridor):</p>
+      <p>Sample checked on <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener noreferrer">npublic.msrtcors.com</a> on <strong>31 December 2026 for Saturday, 2 January 2027 travel</strong> (counts and times can vary by date; in that sample, e-Shivneri and diesel Shivneri shared the same <code>AC-SHIVNERI</code> fare on each corridor listed below):</p>
       <table>
         <thead>
           <tr><th>Corridor (Portal Stand Codes)</th><th>AC-Shivneri Trips</th><th>First – Last Bus</th><th>Portal Fare</th><th>Explicit <code>EVM*</code> Electric Trips</th></tr>
@@ -492,7 +492,7 @@ export const GUIDES = [
         <tbody>
           <tr><td><strong>Routes</strong></td><td>Mumbai Dadar, Thane Vandana &amp; Borivali ↔ Pune</td><td>Mumbai Dadar, Thane, Borivali ↔ Pune; Pune ↔ Kolhapur</td><td>Intercity corridors (e.g., Sambhajinagar–Nashik, Pune–Mahabaleshwar, Borivali–Satara)</td></tr>
           <tr><td><strong>Coach &amp; Comfort</strong></td><td>12m electric AC bus, quieter cabin, 2×2 reclining seats, USB-C ports, CCTV, SOS buttons</td><td>Multi-axle diesel AC coach, 2×2 reclining seats, charging ports, CCTV</td><td>12m electric AC coach, 2×2 pushback seating</td></tr>
-          <tr><td><strong>Pricing</strong></td><td>Shivneri tariff (₹590–₹705 on MMR–Pune)</td><td>Identical to e-Shivneri on Mumbai–Pune</td><td>Lower stage tariff (~₹15.15/stage reported vs ₹21.25 for Shivneri)</td></tr>
+          <tr><td><strong>Pricing</strong></td><td>Shivneri tariff (₹590–₹705 on MMR–Pune in 2 Jan 2027 sample)</td><td>Same <code>AC-SHIVNERI</code> portal tariff on the Mumbai–Pune corridors checked</td><td>Lower stage tariff (~₹15.15/stage reported vs ₹21.25 for Shivneri)</td></tr>
         </tbody>
       </table>
 
@@ -507,7 +507,7 @@ export const GUIDES = [
     faq: [
       { q: 'How do I identify an e-Shivneri bus on npublic.msrtcors.com?', a: 'The official MSRTC portal lists electric Shivneri buses under the AC-SHIVNERI class rather than a separate E-SHIVNERI filter. On Thane Vandana and Borivali Nancy Colony to Swargate routes, explicit electric coaches carry EVM* trip numbers (such as EVM6001/0 or EVM6011/0).' },
       { q: 'What is the e-Shivneri ticket fare from Mumbai and Thane to Pune?', a: 'Checked on npublic.msrtcors.com for 2 January 2027, AC-Shivneri (including e-Shivneri) costs ₹590 to Pune Railway Station and ₹615 to Swargate from Dadar East or Thane Vandana, and ₹705 from Borivali Nancy Colony to Swargate.' },
-      { q: 'Is e-Shivneri cheaper than the diesel Volvo Shivneri?', a: 'No. MSRTC charges the exact same AC-Shivneri fare for both electric e-Shivneri and diesel Volvo/Scania Shivneri coaches on the Mumbai–Pune Expressway.' },
+      { q: 'Is e-Shivneri cheaper than the diesel Volvo Shivneri?', a: 'No. On the Mumbai/Thane–Pune corridors checked on npublic.msrtcors.com for 2 January 2027, both electric e-Shivneri and diesel Volvo/Scania Shivneri coaches carried the same AC-SHIVNERI fare.' },
       { q: 'Which Thane stand do e-Shivneri buses depart from?', a: 'Departures run from Thane Vandana Bus Station (THNVND), not Thane CBS (THNCBS). On 2 January 2027, the portal listed 43 AC-Shivneri buses to Swargate (including 3 explicit EVM* trips at 06:15, 12:15, and 18:15) and 6 to Pune Railway Station.' },
       { q: 'Can women use the 50% Mahila Samman discount on e-Shivneri?', a: 'Yes, women travelling within Maharashtra get 50% off MSRTC fares including Shivneri and e-Shivneri. The last date to get the NCMC Smart Card for concessions has been extended to 31 March 2027.' },
       { q: 'What is the difference between e-Shivneri and e-Shivai?', a: 'Both are 12-metre electric AC buses operated by MSRTC, but e-Shivneri operates on the Mumbai–Pune Expressway at the premium Shivneri fare, while e-Shivai (or Electric Bus 12) runs on other intercity corridors at a lower stage tariff.' },

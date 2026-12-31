@@ -5431,9 +5431,10 @@ export const ROUTES = [
     "distanceKm": 190,
     "durationHours": "4.5 - 5 hrs",
     "highway": "Samruddhi Mahamarg / NH-753H via Yeola & Vaijapur",
-    "frequency": "35+ reservable buses/day",
+    "frequency": "35+ reservable buses (Jan 2 portal sample)",
     "firstBus": "06:00 AM",
     "lastBus": "11:04 PM",
+    "portalCheckedOn": "31 December 2026 (for 2 January 2027 travel)",
     "fares": [
       {
         "type": "Ordinary Lal Pari (CBS direct)",
@@ -5479,9 +5480,11 @@ export const ROUTES = [
     "distanceKm": 85,
     "durationHours": "2.2 - 3 hrs",
     "highway": "Nashik-Shirdi Highway via Sinnar",
-    "frequency": "6 reservable buses (06:45 AM–01:00 PM) + unreserved stand buses",
+    "frequency": "6 online-reservable buses (Jan 2 sample) + unreserved stand buses",
     "firstBus": "06:45 AM",
     "lastBus": "01:00 PM",
+    "lastBusLabel": "Last Online-Reservable (Jan 2)",
+    "portalCheckedOn": "31 December 2026 (for 2 January 2027 travel)",
     "fares": [
       {
         "type": "Ordinary Express (to Nashik CBS / Mahamarg)",

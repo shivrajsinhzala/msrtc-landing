@@ -27,6 +27,8 @@ interface RouteInfo {
   frequency: string;
   firstBus: string;
   lastBus: string;
+  lastBusLabel?: string;
+  portalCheckedOn?: string;
   fares: RouteFare[];
   highlights: string[];
   description: string;
@@ -48,6 +50,8 @@ const {
   frequency,
   firstBus,
   lastBus,
+  lastBusLabel,
+  portalCheckedOn,
   fares,
   highlights,
   description,
@@ -83,11 +87,39 @@ const rawTitle = hasSambhajinagar
 const title = rawTitle.length <= 65
   ? rawTitle
   : `${originCity} to ${destinationCity} Bus Time Table & 2026 Fare`;
-const fullDesc = `Check MSRTC ${originDisplay} to ${destDisplay} 2026 ST bus timings: first & last bus (${firstBus}–${lastBus}), Lal Pari, Hirkani & AC fares, duration & stand phone.`;
+const comfortLabel = (type: string): string => {
+  const t = type.toLowerCase();
+  if (t.includes('electric') || t.includes('e-shivai') || t.includes('e-bus')) {
+    return 'AC 2x2 Electric Coach (e-Shivai / 12m)';
+  }
+  if (t.includes('sleeper')) {
+    return 'Sleeper Berth / Coach';
+  }
+  if (t.includes('semi-luxury') || t.includes('semi luxury') || t.includes('hirkani')) {
+    return '2x2 Pushback Non-AC Semi-Luxury (Hirkani)';
+  }
+  if (t.includes('volvo') || t.includes('shivneri')) {
+    return 'AC 2x2 Pushback, Multi-Axle, Charging Ports, Expressway Non-Stop';
+  }
+  if (t.includes('shivshahi')) {
+    return 'AC 2x2 Air-Suspension Luxury Coach';
+  }
+  return 'Standard 3x2 Parivartan Express Seating';
+};
+
+const lastBusPhrase = lastBusLabel
+  ? `${lastBusLabel.toLowerCase()} at ${lastBus}`
+  : `last at ${lastBus}`;
+
+const fullDesc = lastBusLabel
+  ? `Check MSRTC ${originDisplay} to ${destDisplay} bus timings: ${firstBus}–${lastBus} online-reservable departures, Lal Pari & Electric fares, duration & stand phone.`
+  : `Check MSRTC ${originDisplay} to ${destDisplay} 2026 ST bus timings: first & last bus (${firstBus}–${lastBus}), Lal Pari, Hirkani & AC fares, duration & stand phone.`;
 const metaDesc = fullDesc.length <= 160
   ? fullDesc
-  : `Check MSRTC ${originDisplay} to ${destDisplay} 2026 bus timings (${firstBus}–${lastBus}), ST ticket fares, duration (${durationHours}) & stand phone.`;
-const quickAnswer = `${originDisplay} to ${destDisplay} is about ${distanceKm} km by MSRTC bus and takes ${durationHours} via ${highway}. Buses run ${frequency.toLowerCase()}, with first departure at ${firstBus} and last at ${lastBus}. Fares start from ${startingPrice}. Official helpline: 1800-22-1250.`;
+  : `Check MSRTC ${originDisplay} to ${destDisplay} bus timings (${firstBus}–${lastBus}), ST ticket fares, duration (${durationHours}) & stand phone.`;
+const quickAnswer = portalCheckedOn
+  ? `${originDisplay} to ${destDisplay} is about ${distanceKm} km by MSRTC bus and takes ${durationHours} via ${highway}. Buses run ${frequency.toLowerCase()}, with first listed departure at ${firstBus} and ${lastBusPhrase} (portal sample checked ${portalCheckedOn}). Fares start from ${startingPrice}. Official helpline: 1800-22-1250.`
+  : `${originDisplay} to ${destDisplay} is about ${distanceKm} km by MSRTC bus and takes ${durationHours} via ${highway}. Buses run ${frequency.toLowerCase()}, with first departure at ${firstBus} and last at ${lastBus}. Fares start from ${startingPrice}. Official helpline: 1800-22-1250.`;
 
 const breadcrumbs = [
   { label: 'Routes & Timetables', href: '/routes' },
@@ -97,11 +129,15 @@ const breadcrumbs = [
 const faqs = [
   {
     q: `How often do buses run from ${originDisplay} to ${destDisplay}?`,
-    a: `MSRTC buses on the ${originDisplay} to ${destDisplay} route run ${frequency.toLowerCase()}, as an indicative guide. The first listed departure from ${originDisplay} is ${firstBus} and the last is ${lastBus}. Confirm exact departures on the MSRTC portal or helpline.`,
+    a: portalCheckedOn
+      ? `Indicative departures on the ${originDisplay} to ${destDisplay} route run ${frequency.toLowerCase()} (portal sample checked ${portalCheckedOn}). The first listed departure from ${originDisplay} is ${firstBus} and the ${lastBusLabel ? lastBusLabel.toLowerCase() : 'last listed departure'} is ${lastBus}. Schedules vary by day, so confirm exact departures on the MSRTC portal or helpline.`
+      : `MSRTC buses on the ${originDisplay} to ${destDisplay} route run ${frequency.toLowerCase()}, as an indicative guide. The first listed departure from ${originDisplay} is ${firstBus} and the last is ${lastBus}. Confirm exact departures on the MSRTC portal or helpline.`,
   },
   {
     q: `What is the ticket fare for ${originDisplay} to ${destDisplay} MSRTC buses?`,
-    a: `Indicative fares run from about ${fares[0].price} for ${fares[0].type} to about ${fares[fares.length - 1].price} for ${fares[fares.length - 1].type}. These may not include the latest fare revision, so check the MSRTC portal for the current price. Women passengers can get a 50% concession under Mahila Samman Yojana.`,
+    a: portalCheckedOn
+      ? `Fares checked on the MSRTC portal (${portalCheckedOn}) ran from ${fares[0].price} for ${fares[0].type} to ${fares[fares.length - 1].price} for ${fares[fares.length - 1].type}. Reservation charges, tolls, and boarding stand can change the final ticket price, so check the portal for your travel date. Women passengers can get a 50% concession under Mahila Samman Yojana.`
+      : `Indicative fares run from about ${fares[0].price} for ${fares[0].type} to about ${fares[fares.length - 1].price} for ${fares[fares.length - 1].type}. These may not include the latest fare revision, so check the MSRTC portal for the current price. Women passengers can get a 50% concession under Mahila Samman Yojana.`,
   },
   {
     q: `What is the travel distance and duration between ${originDisplay} and ${destDisplay}?`,
@@ -217,7 +253,7 @@ const jsonLd = [
           <div class="route-spec-value">{firstBus}</div>
         </div>
         <div class="route-spec-cell">
-          <div class="route-spec-label">Last Bus</div>
+          <div class="route-spec-label">{lastBusLabel || 'Last Bus'}</div>
           <div class="route-spec-value">{lastBus}</div>
         </div>
         <div class="route-spec-cell">
@@ -261,7 +297,7 @@ const jsonLd = [
       <p class="section-subtitle" style="margin-bottom:1rem;">
         Indicative one-way fares by MSRTC service class on this corridor:
       </p>
-      <AccuracyNote fares />
+      <AccuracyNote fares checkedOn={portalCheckedOn} />
 
       <!-- Desktop Table -->
       <div class="desktop-table-only table-container">
@@ -284,11 +320,7 @@ const jsonLd = [
                   <span style="font-size:1.1rem;font-weight:700;color:var(--success);">{f.price}</span>
                 </td>
                 <td style="font-size:0.85rem;color:var(--slate-muted);">
-                  {f.type.toLowerCase().includes('volvo') || f.type.toLowerCase().includes('shivneri')
-                    ? 'AC 2x2 Pushback, Multi-Axle, Charging Ports, Expressway Non-Stop'
-                    : f.type.toLowerCase().includes('shivshahi')
-                    ? 'AC 2x2 Air-Suspension Luxury Coach'
-                    : 'Standard 3x2 Parivartan Express Seating'}
+                  {comfortLabel(f.type)}
                 </td>
                 <td>
                   <a class="btn-dial secondary" href="https://npublic.msrtcors.com" target="_blank" rel="noopener noreferrer" style="padding:0.35rem 0.75rem;font-size:0.78rem;">
@@ -310,11 +342,7 @@ const jsonLd = [
               <span style="font-size:1.2rem;font-weight:700;color:var(--success);">{f.price}</span>
             </div>
             <p style="font-size:0.82rem;color:var(--slate-muted);margin-bottom:0.75rem;">
-              {f.type.toLowerCase().includes('volvo') || f.type.toLowerCase().includes('shivneri')
-                ? 'AC 2x2 Pushback, Multi-Axle, Charging Ports, Expressway Non-Stop'
-                : f.type.toLowerCase().includes('shivshahi')
-                ? 'AC 2x2 Air-Suspension Luxury Coach'
-                : 'Standard 3x2 Parivartan Express Seating'}
+              {comfortLabel(f.type)}
             </p>
             <a class="btn-dial secondary" href="https://npublic.msrtcors.com" target="_blank" rel="noopener noreferrer" style="width:100%;justify-content:center;font-size:0.82rem;">
               Book on MSRTC Official Portal
