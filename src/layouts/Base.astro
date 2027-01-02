@@ -12,6 +12,8 @@ interface Props {
   breadcrumbs?: { label: string; href: string }[];
   /** Overrides the site-wide date for a page that was changed later. */
   updated?: string;
+  /** Error pages: do not load AdSense. */
+  noAds?: boolean;
 }
 
 const {
@@ -23,6 +25,7 @@ const {
   htmlLang = 'en-IN',
   breadcrumbs = [],
   updated = LAST_UPDATED,
+  noAds = false,
 } = Astro.props;
 
 const AD_CLIENT = SITE_CONFIG.adClient;
@@ -117,7 +120,7 @@ const baseJsonLd: unknown[] = [
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
 <!-- AdSense Script -->
-<script is:inline>
+{!noAds && <script is:inline>
   // AdSense loads only on the production host: no ad requests from localhost, dev hosts,
   // *.pages.dev previews, translate proxies or the server IP (invalid-traffic risk, wasted impressions).
   (function () {
@@ -129,7 +132,7 @@ const baseJsonLd: unknown[] = [
     s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7164999486301748';
     document.head.appendChild(s);
   })();
-</script>
+</script>}
 
 <link rel="canonical" href={canonical} />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
