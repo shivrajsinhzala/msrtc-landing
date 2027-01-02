@@ -10,6 +10,8 @@ interface Props {
   jsonLd?: unknown[];
   htmlLang?: string;
   breadcrumbs?: { label: string; href: string }[];
+  /** Overrides the site-wide date for a page that was changed later. */
+  updated?: string;
 }
 
 const {
@@ -19,7 +21,8 @@ const {
   path,
   jsonLd = [],
   htmlLang = 'en-IN',
-  breadcrumbs = []
+  breadcrumbs = [],
+  updated = LAST_UPDATED,
 } = Astro.props;
 
 const AD_CLIENT = SITE_CONFIG.adClient;
@@ -72,7 +75,7 @@ const baseJsonLd: unknown[] = [
     name: title,
     description,
     inLanguage: htmlLang,
-    dateModified: LAST_UPDATED,
+    dateModified: updated,
     isPartOf: { '@id': `${SITE}/#website` },
     publisher: { '@id': `${SITE}/#publisher` },
     about: msrtcEntity,

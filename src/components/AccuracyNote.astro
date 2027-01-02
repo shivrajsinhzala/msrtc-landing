@@ -6,11 +6,13 @@ interface Props {
   fares?: boolean;
   /** Optional route-specific portal verification date overriding the site-wide default. */
   checkedOn?: string;
+  /** When this one page was last rewritten, if later than the site-wide date. */
+  updated?: string;
 }
 
-const { fares = false, checkedOn } = Astro.props;
+const { fares = false, checkedOn, updated = LAST_UPDATED } = Astro.props;
 const fareCheckDate = checkedOn || FARE_REVISION.checkedOn;
-const displayDate = new Date(`${LAST_UPDATED}T00:00:00Z`).toLocaleDateString('en-IN', {
+const displayDate = new Date(`${updated}T00:00:00Z`).toLocaleDateString('en-IN', {
   day: 'numeric',
   month: 'long',
   year: 'numeric',
@@ -19,7 +21,7 @@ const displayDate = new Date(`${LAST_UPDATED}T00:00:00Z`).toLocaleDateString('en
 ---
 
 <aside class="card" style="margin:1.25rem 0;font-size:0.88rem;line-height:1.6;color:var(--slate);" aria-label="Accuracy note">
-  <p style="margin:0 0 0.35rem;"><strong>Last updated <time datetime={LAST_UPDATED}>{displayDate}</time>.</strong> This is an independent guide, not an MSRTC website. Numbers and timings can change, so confirm them on the <a href={SITE_CONFIG.bookingPortal} target="_blank" rel="noopener noreferrer">MSRTC reservation portal</a> or on the helpline <a href="tel:1800221250">1800-22-1250</a> before you travel. <a href="/about">How this site is compiled</a>.</p>
+  <p style="margin:0 0 0.35rem;"><strong>Last updated <time datetime={updated}>{displayDate}</time>.</strong> This is an independent guide, not an MSRTC website. Numbers and timings can change, so confirm them on the <a href={SITE_CONFIG.bookingPortal} target="_blank" rel="noopener noreferrer">MSRTC reservation portal</a> or on the helpline <a href="tel:1800221250">1800-22-1250</a> before you travel. <a href="/about">How this site is compiled</a>.</p>
   {fares && (
     <p style="margin:0;"><strong>Fares are indicative.</strong> They follow the {FARE_REVISION.label} (<a href={FARE_REVISION.sourceUrl} target="_blank" rel="noopener noreferrer">{FARE_REVISION.sourceName}</a>), worked out from the per-stage rates and checked against fares on the MSRTC reservation portal on {fareCheckDate}. Reservation charges, tolls and the exact boarding stand can change the price, and the portal shows the current fare for your date.</p>
   )}

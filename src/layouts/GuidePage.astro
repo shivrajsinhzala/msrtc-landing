@@ -6,7 +6,7 @@ import { ROUTES } from '../data/routes.data.mjs';
 import { DEPOTS } from '../data/depots.data.mjs';
 
 interface Props {
-  guide: { slug: string; title: string; description: string; h1: string; bodyHtml: string; faq?: { q: string; a: string }[] };
+  guide: { slug: string; title: string; description: string; h1: string; bodyHtml: string; updated?: string; faq?: { q: string; a: string }[] };
   path: string;
   otherGuides: { href: string; label: string }[];
 }
@@ -36,7 +36,7 @@ const breadcrumbs = [
 ];
 ---
 
-<Base title={guide.title} description={guide.description} path={path} jsonLd={jsonLd} breadcrumbs={breadcrumbs}>
+<Base title={guide.title} description={guide.description} path={path} jsonLd={jsonLd} breadcrumbs={breadcrumbs} updated={guide.updated}>
 
   <div class="wrap" style="padding-top:1.5rem;padding-bottom:3rem;max-width:840px;">
 
@@ -46,7 +46,7 @@ const breadcrumbs = [
 
     <h1 class="section-title" style="font-size:2.2rem;margin-bottom:1rem;" set:html={guide.h1} />
 
-    <AccuracyNote fares={guide.slug === 'msrtc-bus-fare' || guide.slug === 'msrtc-bus-timetable'} />
+    <AccuracyNote fares={guide.slug === 'msrtc-bus-fare' || guide.slug === 'msrtc-bus-timetable'} updated={guide.updated} />
 
     <!-- Above-The-Fold Top Banner Ad Slot -->
     <AdSlot slotId="2791501592" label="Sponsored Advertisement" />

@@ -253,55 +253,94 @@ export const GUIDES = [
   },
   {
     slug: 'shivneri-volvo-bus-timings-booking-fare',
+    updated: '2027-01-02',
     navLabel: 'Shivneri bus booking, timings & fares',
-    title: 'Shivneri Bus Booking Online: 2026 Timings, Fare & e-Shivneri',
-    description: 'Book MSRTC Shivneri & e-Shivneri AC Volvo buses online on npublic.msrtcors.com. Check 24x7 Mumbai Dadar–Pune Swargate timings, 2026 fares & boarding points.',
-    h1: 'Shivneri Bus Booking Online: MSRTC Volvo & e-Shivneri Timings & Fare',
+    title: 'Shivneri Bus Booking: Fare, Timings & Bus Stops (2027)',
+    description: 'Shivneri bus booking online: Dadar–Pune ₹590 or ₹615, Thane from ₹590, Borivali ₹705, Kolhapur ₹620. Timings, the right stand names and booking steps.',
+    h1: 'Shivneri bus booking: fares, timings and the right stand to choose',
     bodyHtml: `
-      <p><strong>MSRTC Shivneri</strong> (शिवनेरी बस) is Maharashtra State Road Transport Corporation's flagship AC luxury bus service running non-stop along the Mumbai–Pune Expressway. Use this guide for online <strong>Shivneri bus booking</strong>, comparing diesel <strong>Shivneri Volvo</strong> vs electric <strong>e-Shivneri</strong> coaches, checking 24×7 departure frequencies, and confirming 2026 ticket fares.</p>
+      <p>You can book a <strong>Shivneri</strong> (शिवनेरी) seat on MSRTC's own site, <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener">npublic.msrtcors.com</a>. A seat between Mumbai and Pune costs <strong>₹590 to ₹705</strong>, depending on which stand you use. We checked every fare and time below on that site on 2 January 2027, for travel on Wednesday 6 January 2027.</p>
 
-      <h2>Shivneri vs e-Shivneri: Key Differences</h2>
+      <h2>Shivneri fares and first and last bus</h2>
       <table>
-        <tr><th>Feature</th><th>Shivneri (Volvo / Scania)</th><th>e-Shivneri (Electric AC)</th></tr>
-        <tr><td><strong>Powertrain</strong></td><td>Diesel multi-axle luxury coach</td><td>12m zero-emission electric AC bus</td></tr>
-        <tr><td><strong>Dadar – Swargate Fare</strong></td><td>₹615 (checked Dec 2026)</td><td>₹615 (same fare as Volvo)</td></tr>
-        <tr><td><strong>Seating Layout</strong></td><td>2×2 AC reclining pushback seats</td><td>2×2 AC pushback seats, quieter cabin</td></tr>
-        <tr><td><strong>Charging &amp; Safety</strong></td><td>AC power / USB ports, CCTV</td><td>USB-C fast charging, CCTV, panic SOS buttons</td></tr>
-        <tr><td><strong>Primary Corridors</strong></td><td>Mumbai–Pune, Pune–Kolhapur</td><td>Dadar–Swargate, Thane–Pune, Borivali–Pune</td></tr>
+        <tr><th>Route</th><th>Fare</th><th>First and last</th><th>Buses</th></tr>
+        <tr><td><strong><a href="/routes/dadar-to-pune-bus-time-table">Dadar → Swargate</a></strong></td><td>₹615</td><td>5:00&nbsp;AM<br>10:30&nbsp;PM</td><td>33</td></tr>
+        <tr><td><strong>Swargate → Dadar</strong></td><td>₹615</td><td>5:00&nbsp;AM<br>10:30&nbsp;PM</td><td>37</td></tr>
+        <tr><td><strong>Dadar → Pune Station</strong></td><td>₹590</td><td>5:15&nbsp;AM<br>11:01&nbsp;PM</td><td>52</td></tr>
+        <tr><td><strong>Pune Station → Dadar</strong></td><td>₹590</td><td>5:15&nbsp;AM<br>11:01&nbsp;PM</td><td>50+</td></tr>
+        <tr><td><strong><a href="/routes/thane-to-pune-bus-time-table">Thane → Swargate</a></strong></td><td>₹615</td><td>5:00&nbsp;AM<br>10:30&nbsp;PM</td><td>43</td></tr>
+        <tr><td><strong>Swargate → Thane</strong></td><td>₹590</td><td>5:00&nbsp;AM<br>10:30&nbsp;PM</td><td>43</td></tr>
+        <tr><td><strong>Borivali → Swargate</strong></td><td>₹705</td><td>5:00&nbsp;AM<br>7:45&nbsp;PM</td><td>33</td></tr>
+        <tr><td><strong>Swargate → Borivali</strong></td><td>₹705</td><td>5:00&nbsp;AM<br>7:45&nbsp;PM</td><td>30</td></tr>
+        <tr><td><strong><a href="/routes/pune-to-kolhapur-bus-time-table">Swargate → Kolhapur</a></strong></td><td>₹620</td><td>5:00&nbsp;AM<br>11:30&nbsp;PM</td><td>13</td></tr>
+        <tr><td><strong>Kolhapur → Swargate</strong></td><td>₹620</td><td>5:30&nbsp;AM<br>4:00&nbsp;PM</td><td>13</td></tr>
       </table>
+      <p>These are the buses open for online booking on one weekday. Times change by date, so search your own day before you travel. Women pay half on Shivneri within Maharashtra; see the <a href="/msrtc-bus-pass-concessions-students-senior-citizens">concession and card rules</a>.</p>
 
-      <h2>Shivneri Timings, Frequency &amp; 2026 Ticket Fares</h2>
-      <table>
-        <tr><th>Route</th><th>Service Type</th><th>Frequency</th><th>Indicative Fare</th></tr>
-        <tr><td><strong><a href="/routes/mumbai-to-pune-bus-time-table">Mumbai (Dadar) ⇄ Pune (Swargate)</a></strong></td><td>Shivneri Volvo / e-Shivneri AC</td><td>Every 15–20 mins (24×7)</td><td>₹615</td></tr>
-        <tr><td><strong><a href="/routes/thane-to-pune-bus-time-table">Thane (Vandana) ⇄ Pune (Station)</a></strong></td><td>Shivneri Volvo / e-Shivneri AC</td><td>Every 30 mins</td><td>Check portal</td></tr>
-        <tr><td><strong>Borivali (Sukurwadi) ⇄ Pune (Wakad / Swargate)</strong></td><td>Shivneri Volvo / e-Shivneri AC</td><td>Every 30–45 mins</td><td>Check portal</td></tr>
-        <tr><td><strong><a href="/routes/pune-to-kolhapur-bus-time-table">Pune ⇄ Kolhapur Central</a></strong></td><td>Shivneri Volvo Multi-Axle</td><td>Every 60 mins</td><td>₹620</td></tr>
-      </table>
+      <h2>Going to Pune? Station or Swargate</h2>
+      <p>From Dadar you can choose either. <strong>Pune Station</strong> is ₹25 cheaper, has more buses (52 against 33) and is listed 15 minutes quicker, at 3 h 15 min. Choose <strong>Swargate</strong> if you are going to the south side of the city or changing to a Satara or Kolhapur bus.</p>
 
-      <h2>How to Do Shivneri Bus Booking Online (Step-by-Step)</h2>
+      <h2>How to book a Shivneri bus online</h2>
       <ol>
-        <li>Open the official MSRTC reservation portal <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener">npublic.msrtcors.com</a> or the MSRTC Bus Reservation mobile app.</li>
-        <li>Enter your exact boarding stand name—use <strong>DADAR EAST</strong> (Pritam Hotel / Asiad stand), <strong>THANE CBS</strong> / Vandana, <strong>SWARGATE</strong>, or <strong>PUNE STATION</strong>.</li>
-        <li>Pick your travel date and filter bus type by <strong>AC Shivneri</strong> or <strong>E-Shivneri</strong> to see live seat availability.</li>
-        <li>Select your seat on the 2×2 chart, enter passenger details, and pay via UPI, debit/credit card, or net banking.</li>
-        <li>Show the SMS / PDF e-ticket along with a valid government ID at the boarding bay—no printout is required.</li>
+        <li>Open <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener">npublic.msrtcors.com</a>. Type the stand name and pick it from the list that drops down. If you only type it, the search will not run.</li>
+        <li>Choose the travel date and press <strong>Search</strong>.</li>
+        <li>Look for <strong>AC-SHIVNERI</strong> in the results. On the Kolhapur route the same service is listed as <strong>AJ-SHIVNERI</strong>. Cheaper Ordinary and Semi Luxury buses are mixed into the same list.</li>
+        <li>Press <strong>Select Trip</strong>, choose your seat, then fill in the passenger details and pay.</li>
+        <li>Keep the ticket message and a photo ID with you for the journey.</li>
       </ol>
+      <p>New to the site, or did a payment fail? Our <a href="/msrtc-online-ticket-booking">MSRTC online booking guide</a> covers login, cancellation and refunds.</p>
 
-      <h2>Shivneri Bus Boarding Points (Mumbai &amp; Pune)</h2>
-      <p>Shivneri and e-Shivneri buses operate round-the-clock from dedicated expressway stands:</p>
-      <ul>
-        <li><strong>Mumbai &amp; Thane Terminals:</strong> Dadar Asiad Stand (near Pritam Hotel), Borivali Sukurwadi, Thane Vandana ST Stand, and Mumbai Central.</li>
-        <li><strong>Pune Terminals:</strong> Swargate Bus Station, Pune Railway Station (Platform 1 Shivneri Stand), Wakad Ginger Hotel Stand, and Hinjawadi Bridge.</li>
-      </ul>
-      <p>Need route-level timings and return schedules? See our dedicated <a href="/e-shivneri-bus-timings-fare-booking">e-Shivneri electric bus timings &amp; fare guide</a>, the full <a href="/blog/mumbai-pune-shivneri-shivshahi-bus-guide">Mumbai–Pune Shivneri &amp; Shivshahi travel guide</a>, or call the 24×7 MSRTC helpline at <strong>1800-22-1250</strong>.</p>`,
+      <h2>Stand names that work on the booking site</h2>
+      <p>Choosing a similar name is the usual reason for an empty result.</p>
+      <table>
+        <tr><th>You want</th><th>Choose this</th><th>Code</th></tr>
+        <tr><td><strong>Dadar</strong></td><td>DADAR EAST, MUMBAI (not Dadar West)</td><td>DDRE</td></tr>
+        <tr><td><strong>Thane</strong></td><td>THANE VANDANA (Thane CBS showed no Pune buses)</td><td>THNVND</td></tr>
+        <tr><td><strong>Borivali</strong></td><td>BORIVALI NANCY COLONY</td><td>BVINC</td></tr>
+        <tr><td><strong>Swargate</strong></td><td>SWARGATE, PUNE</td><td>SWR</td></tr>
+        <tr><td><strong>Pune Station</strong></td><td>PUNE RLY. STN.</td><td>PNESTN</td></tr>
+        <tr><td><strong>Kolhapur</strong></td><td>KOLHAPUR, KARVIR</td><td>KLPCBS</td></tr>
+      </table>
+      <p>You can type the code instead of the name. It is quicker, and it brings up only the stand you want.</p>
+
+      <h2>Dadar to Pune Shivneri timings</h2>
+      <p><strong>Dadar to Pune Station (₹590):</strong> from 5:15 AM to 11:01 PM, with two or three buses in most hours. They usually leave at about :01, :15 and :31 past the hour. After 7:30 PM there is one every 30 minutes.</p>
+      <p><strong>Dadar to Swargate (₹615):</strong> 5:00 AM, 5:30 AM, 6:00 AM, 6:15 AM, 6:30 AM, 7:00 AM, 8:00 AM, 8:30 AM, 9:00 AM, 9:30 AM, 10:00 AM, 10:30 AM, 11:00 AM, 11:45 AM, 12:00 PM, 12:30 PM, 12:45 PM, 1:00 PM, 1:45 PM, 2:00 PM, 2:30 PM, 2:45 PM, 3:00 PM, 4:00 PM, 4:30 PM, 5:00 PM, 5:30 PM, 6:00 PM, 6:30 PM, 7:30 PM, 8:30 PM, 9:30 PM, 10:30 PM.</p>
+      <p><strong>Swargate to Dadar (₹615):</strong> 5:00 AM, 5:30 AM, 6:00 AM, 6:15 AM, 6:30 AM, 7:00 AM, 7:15 AM, 7:30 AM, 8:00 AM, 8:15 AM, 8:30 AM, 9:00 AM, 9:15 AM, 9:30 AM, 10:00 AM, 11:00 AM, 11:30 AM, 11:45 AM, 12:30 PM, 12:45 PM, 1:30 PM, 1:45 PM, 2:00 PM, 2:30 PM, 2:45 PM, 3:00 PM, 3:30 PM, 4:30 PM, 5:00 PM, 6:00 PM, 6:30 PM, 7:00 PM, 7:30 PM, 8:00 PM, 9:00 PM, 10:00 PM, 10:30 PM.</p>
+
+      <h2>Thane to Pune Shivneri timings</h2>
+      <p>Buses leave Thane Vandana for Swargate at least every 30 minutes from 5:00 AM to 10:30 PM, apart from one 45-minute gap after 3:45 PM. Extra buses run at 6:15 and 6:45 AM, 12:15 and 12:45 PM, and 4:45, 6:15 and 6:45 PM. The trip is listed at 3 h 15 min. From Swargate to Thane the pattern is similar, and the site charged ₹25 less in that direction on the day we checked.</p>
+
+      <h2>Borivali to Pune Shivneri timings</h2>
+      <p>Borivali buses stop earlier in the evening than Dadar or Thane ones. The last Shivneri leaves at 7:45 PM from both ends, and the trip takes about 3 h 45 min.</p>
+      <p><strong>Borivali to Swargate (₹705):</strong> 5:00 AM, 5:30 AM, 6:00 AM, 6:15 AM, 6:30 AM, 7:00 AM, 7:30 AM, 7:45 AM, 8:00 AM, 8:30 AM, 9:00 AM, 9:30 AM, 10:00 AM, 10:30 AM, 11:00 AM, 11:15 AM, 11:30 AM, 12:00 PM, 12:15 PM, 12:30 PM, 1:00 PM, 1:15 PM, 1:30 PM, 2:00 PM, 3:00 PM, 3:30 PM, 4:00 PM, 5:00 PM, 5:30 PM, 6:00 PM, 6:30 PM, 6:45 PM, 7:45 PM.</p>
+      <p><strong>Swargate to Borivali (₹705):</strong> 5:00 AM, 5:30 AM, 6:00 AM, 6:30 AM, 7:00 AM, 7:30 AM, 8:00 AM, 9:00 AM, 10:00 AM, 11:00 AM, 11:30 AM, 12:00 PM, 12:30 PM, 12:45 PM, 1:00 PM, 1:15 PM, 1:30 PM, 2:00 PM, 2:30 PM, 3:00 PM, 3:30 PM, 4:00 PM, 4:30 PM, 5:00 PM, 5:30 PM, 6:00 PM, 6:15 PM, 6:30 PM, 7:30 PM, 7:45 PM.</p>
+      <p>A Semi Luxury bus covers the same route for ₹430, twelve times a day each way.</p>
+
+      <h2>Pune to Kolhapur Shivneri timings</h2>
+      <p>The timetable suits one direction at a time. From Pune there are three early buses and then none until 3:30 PM. From Kolhapur, the last one leaves at 4:00 PM.</p>
+      <p><strong>Swargate to Kolhapur (₹620):</strong> 5:00 AM, 6:00 AM, 7:00 AM, 3:30 PM, 4:30 PM, 5:30 PM, 6:30 PM, 7:30 PM, 8:00 PM, 8:30 PM, 9:30 PM, 10:30 PM, 11:30 PM.</p>
+      <p><strong>Kolhapur to Swargate (₹620):</strong> 5:30 AM, 6:30 AM, 7:30 AM, 8:30 AM, 9:30 AM, 10:30 AM, 11:30 AM, 12:30 PM, 1:00 PM, 1:30 PM, 2:00 PM, 3:00 PM, 4:00 PM.</p>
+      <p>When there is no Shivneri, look for <strong>Electric Shivai</strong> or <strong>Electric Bus 12</strong>. They are AC electric buses at ₹630, and they fill most of those gaps. The Ordinary bus is about ₹455.</p>
+
+      <h2>Is there a Shivneri between Pune and Nashik?</h2>
+      <p>We found none to book. For 6 January 2027, Pune Shivajinagar to Nashik showed two reserved buses, both Ordinary at ₹430, at 9:00 and 10:00 AM. Other buses may be sold only at the stand. See the <a href="/routes/pune-to-nashik-bus-time-table">Pune to Nashik bus page</a> for the other options.</p>
+
+      <h2>Shivneri or e-Shivneri?</h2>
+      <p>The booking site does not list e-Shivneri as a separate class. Diesel and electric buses both appear as AC-SHIVNERI, at the same fare. On the Thane and Borivali routes, a trip number that starts with <strong>EVM</strong> is an electric one. Our <a href="/e-shivneri-bus-timings-fare-booking">e-Shivneri guide</a> lists those trips. For traffic, food stops and what the journey is like, read <a href="/blog/mumbai-pune-shivneri-shivshahi-bus-guide">Mumbai to Pune by Shivneri and Shivshahi</a>.</p>
+
+      <div lang="mr">
+      <h2>शिवनेरी बस बुकिंग: भाडे आणि वेळ</h2>
+      <p>शिवनेरी बसचे बुकिंग <a href="https://npublic.msrtcors.com" target="_blank" rel="noopener">npublic.msrtcors.com</a> या एसटीच्या अधिकृत संकेतस्थळावर करता येते. दादर ते पुणे स्टेशन भाडे ₹590, दादर ते स्वारगेट ₹615, ठाणे ते स्वारगेट ₹615, बोरीवली ते स्वारगेट ₹705 आणि स्वारगेट ते कोल्हापूर ₹620 आहे. दादरहून पुणे स्टेशनसाठी पहिली बस पहाटे 5:15 वाजता आणि शेवटची रात्री 11:01 वाजता आहे. हे भाडे आणि वेळ 2 जानेवारी 2027 रोजी तपासले आहेत. प्रवासापूर्वी तुमच्या तारखेची वेळ पुन्हा पाहा.</p>
+      </div>`,
     faq: [
-      { q: 'How can I do Shivneri bus booking online between Mumbai and Pune?', a: 'Book directly on npublic.msrtcors.com or the MSRTC Bus Reservation app by selecting your exact boarding stand (Dadar East/Asiad, Thane Vandana, Borivali, Swargate, or Pune Station) and filtering for AC Shivneri or e-Shivneri.' },
-      { q: 'What is the difference between Shivneri and e-Shivneri?', a: 'Both are MSRTC AC 2x2 luxury services on the Mumbai–Pune Expressway with the same ₹615 Dadar–Swargate fare. Shivneri runs diesel Volvo/Scania coaches, while e-Shivneri uses 12-metre electric AC buses with a quieter cabin, USB-C charging, CCTV, and SOS buttons.' },
-      { q: 'How frequent are Shivneri buses between Mumbai Dadar and Pune Swargate?', a: 'Shivneri and e-Shivneri buses depart every 15 to 20 minutes round-the-clock (24 hours a day, 7 days a week) between Dadar and Swargate via the Mumbai–Pune Expressway.' },
-      { q: 'What is the ticket price of a Shivneri bus from Mumbai to Pune?', a: 'Shivneri and e-Shivneri from Mumbai Dadar to Pune Swargate cost ₹615 (verified on the MSRTC reservation portal in December 2026, after the 18 July 2026 fare revision). Fares from Thane or Borivali differ slightly, so check npublic.msrtcors.com for your stand.' },
-      { q: 'Does Shivneri bus stop for refreshments?', a: 'Yes, Shivneri buses operating on the Mumbai–Pune Expressway stop for a designated 15–20 minute food break at expressway food courts.' },
-      { q: 'Can I buy a current Shivneri bus ticket at Dadar or Swargate without advance booking?', a: 'Yes, current counter tickets are issued at Dadar Asiad and Swargate stands subject to seat availability, though advance Shivneri bus booking online is recommended on Friday evenings, weekends, and holidays.' },
+      { q: 'How do I book a Shivneri bus online?', a: 'Go to npublic.msrtcors.com, pick your two stands from the drop-down list, choose the date and search. Shivneri buses are marked AC-SHIVNERI, or AJ-SHIVNERI on the Pune to Kolhapur route. Press Select Trip, choose a seat and pay.' },
+      { q: 'What is the Shivneri bus fare from Mumbai to Pune?', a: 'From Dadar it is ₹590 to Pune Station and ₹615 to Swargate. Thane to Swargate is ₹615 and Borivali to Swargate is ₹705. These fares were on the MSRTC booking site on 2 January 2027.' },
+      { q: 'What time is the last Shivneri from Dadar to Pune?', a: 'The last one open for online booking leaves Dadar at 11:01 PM for Pune Station. For Swargate, the last is at 10:30 PM.' },
+      { q: 'Do Shivneri buses run all night?', a: 'The online list we checked had no Shivneri between 11:01 PM and 5:00 AM on the Mumbai to Pune routes. Ask at the stand or call MSRTC on 1800-22-1250 about late-night buses.' },
+      { q: 'Why does the booking site show no buses from Thane to Pune?', a: 'You may have picked Thane CBS. Shivneri buses for Pune are listed from Thane Vandana, so choose THANE VANDANA (code THNVND) instead.' },
+      { q: 'What is AJ-Shivneri?', a: 'AJ-SHIVNERI is the name the booking site uses for the Shivneri between Pune and Kolhapur. On the Mumbai, Thane and Borivali routes it is called AC-SHIVNERI.' },
+      { q: 'Can I get a Shivneri ticket without booking online?', a: 'Yes, tickets are also sold at the stand if seats are left. Book ahead for Friday evenings, weekends and holidays.' },
     ],
   },
   {
